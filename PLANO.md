@@ -6,6 +6,21 @@
 
 **Regra principal:** o portal oficial continua sendo a referência. O projeto analisa os dados, mas não substitui as informações oficiais.
 
+## Arquitetura sem custo
+
+```text
+GitHub Actions roda 1 vez por dia
+→ baixa e valida os dados
+→ atualiza os arquivos Parquet
+→ gera JSONs para o site
+→ publica o site estático no GitHub Pages
+```
+
+- **Armazenamento:** arquivos Parquet no repositório
+- **Consultas:** DuckDB durante o pipeline, quando precisar de SQL
+- **Site:** React com Vite, lendo JSONs estáticos
+- **Servidor:** nenhum sempre ligado
+
 ## Como usar este plano
 
 1. Trabalhe em uma tarefa por vez, em uma branch própria.
@@ -48,11 +63,12 @@
 
 **Pronto quando:** rodar a coleta duas vezes não duplicar dados.
 
-## Fase 3: Modelar e validar os dados (6 a 8 h)
+## Fase 3: Modelar e validar os dados (5 a 7 h)
 
-- [ ] Criar as migrações do PostgreSQL
-- [ ] Criar as tabelas `acude`, `medicao`, `chuva_regiao` e `execucao_coleta`
-- [ ] Carregar os dados com chave única por açude e data
+- [ ] Definir o esquema dos arquivos `acudes`, `medicoes`, `chuva_regiao` e `execucoes_coleta`
+- [ ] Separar os dados em `data/raw/` e `data/processed/`
+- [ ] Gerar arquivos Parquet com chave única por açude e data
+- [ ] Criar consultas de análise com DuckDB
 - [ ] Detectar lacunas, duplicados e sequências de valores repetidos
 - [ ] Detectar volumes acima da capacidade e mudanças bruscas
 - [ ] Definir o conjunto fixo de açudes usado nas comparações anuais
@@ -63,17 +79,20 @@
 ## Fase 4: Automatizar a coleta (3 a 4 h)
 
 - [ ] Criar a coleta diária no GitHub Actions
+- [ ] Salvar novos dados somente se a validação passar
+- [ ] Manter a última versão válida quando houver falha
 - [ ] Rodar testes em cada pull request
 - [ ] Guardar segredos no GitHub, nunca no código
 - [ ] Criar alerta para coleta com falha ou dados atrasados
+- [ ] Confirmar que os commits diários mantêm o agendamento ativo após 60 dias
 - [ ] Documentar como recuperar uma coleta com falha
 
 **Pronto quando:** a coleta rodar sozinha por sete dias seguidos.
 
-## Fase 5: API e site (8 a 10 h)
+## Fase 5: Dados do site e interface (7 a 9 h)
 
-- [ ] Criar endpoints para açudes, histórico, bacias e situação atual
-- [ ] Mostrar fonte e data da última atualização nas respostas
+- [ ] Gerar `situacao-atual.json`, um JSON por açude e um JSON por bacia
+- [ ] Incluir fonte e data da última atualização nos JSONs
 - [ ] Criar o mapa com as faixas oficiais de volume
 - [ ] Criar a página do açude, com histórico e comparação entre anos
 - [ ] Criar a página da bacia, com ritmo de perda de água
@@ -97,9 +116,11 @@
 
 ## Fase 7: Publicação e portfólio (3 a 4 h)
 
-- [ ] Publicar banco, API e site
-- [ ] Configurar monitoramento básico
+- [ ] Tornar o repositório público
+- [ ] Publicar o site no GitHub Pages pelo GitHub Actions
+- [ ] Mostrar no site a data da última atualização
 - [ ] Escrever o README com link, arquitetura, decisões e limitações
+- [ ] Explicar por que uma arquitetura estática foi suficiente
 - [ ] Citar Cogerh, Funceme e ANA, e explicar a frequência de atualização
 - [ ] Pedir para três pessoas testarem e corrigir os principais problemas
 - [ ] Escrever um artigo curto com os principais achados
@@ -118,6 +139,7 @@ Use o Claude Code para acelerar, mas escreva ou revise com atenção:
 
 ## Fica para depois
 
+- PostgreSQL e API online, se surgir uma necessidade real
 - dbt
 - Docker
 - Alertas para usuários
