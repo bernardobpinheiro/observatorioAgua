@@ -48,7 +48,7 @@ GitHub Actions roda 1 vez por dia
 - [x] Comparar portal e ANA nos mesmos dias
 - [x] Anotar limites de uso, lacunas e diferenças de unidade
 - [x] Registrar as decisões em `docs/fontes.md`
-- [ ] Escrever o `SPEC.md`
+- [x] Escrever o `SPEC.md`
 
 **Pronto quando:** as três fontes estiverem definidas ou houver um plano B documentado.
 
