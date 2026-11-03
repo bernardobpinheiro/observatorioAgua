@@ -47,7 +47,34 @@ Registro das fontes testadas na Fase 1, com URL, data da coleta e decisões. Est
 
 ## SAR (ANA)
 
-- **Status:** ainda não testado.
+- **Status:** testado em 2026-11-03, aprovado com ressalvas importantes.
+- **Formato:** CSV exportado manualmente (`;` como separador, vírgula decimal, datas `dd/mm/yyyy`) — ainda falta confirmar a URL exata da exportação dentro do site do SAR.
+- **Amostra salva:** `data/samples/ana-reservatorios-2026-11-03.csv` (155 reservatórios do Ceará + 1 linha `TOTAL`).
+
+### Achados da validação
+
+- **Não é um snapshot único:** cada reservatório tem sua própria `Data de Referência` — a maioria é 29/10/2026 (114 linhas), mas algumas vão até 23/10/2026 (11 dias "velhas" em relação à data da exportação) e outras são 02/11 ou 03/11. Diferente do Portal Hidrológico, que dá o mesmo dia pra todos.
+- **Valores especiais em vez de número:** 45 reservatórios com `S/INF` (sem informação), 6 com `Seco`, 8 com `Cheio` nas colunas Cota/Volume/Volume(%) — qualquer parser precisa tratar essas strings antes de converter pra número.
+- **8 reservatórios sem bacia** (campo `-`).
+- **Soma de capacidade bate exatamente** com a linha TOTAL (18.848,60 hm³). A soma de volume não bate sozinha (7.986,13 calculado vs 8.029,74 no TOTAL) porque o cálculo do TOTAL aparentemente trata `Cheio` como volume = capacidade e/ou `Seco` como 0 — precisa confirmar essa regra antes de reproduzir o total.
+- **Cobertura:** 155 reservatórios no ANA vs 144 no Portal Hidrológico. Comparando os nomes, pelo menos 19 só aparecem no ANA (ex.: Ayres de Sousa, Umari, Pirabibu) — pode ser cobertura real diferente ou só diferença de grafia; não confirmado ainda.
+
+### Comparação direta Portal × ANA (mesma data, 2026-10-29)
+
+| Açude | Campo | Portal Hidrológico | ANA | Igual? |
+|---|---|---|---|---|
+| Castanhão | capacidade (hm³) | 6700,00 | 6.700,00 | ✅ |
+| Castanhão | nível / volume / % | 89,64 / 1869,77 / 27,91% | 89,64 / 1.869,77 / 27,91% | ✅ exato |
+| Orós | capacidade (hm³) | **1752,36** | **1.940,00** | ❌ diferem 10,7% |
+| Orós | nível / volume | 198,23 / 1522,50 | 198,23 / 1.522,50 | ✅ exato |
+| Orós | volume % | 86,88% | 78,48% | ❌ (decorre só da capacidade diferente) |
+| Tijuquinha | capacidade (hm³) | **0,50** | **0,97** | ❌ quase o dobro |
+| Tijuquinha | nível / volume | 351,34 / 0,41 | 351,34 / 0,41 | ✅ exato |
+| Tijuquinha | volume % | 82,31% | 42,27% | ❌ (decorre só da capacidade diferente) |
+
+**Conclusão da comparação:** as medições brutas (nível, volume em hm³) são **idênticas** entre as duas fontes nas três amostras — ambas parecem puxar do mesmo monitoramento de base. A diferença real está na **capacidade cadastrada** de cada açude, que o Portal e o ANA registram de forma diferente para Orós e Tijuquinha (não para Castanhão). Isso é coerente com o fato conhecido de que a capacidade nominal de açudes pode ser revisada ao longo do tempo (ex.: Orós teve estudo de batimetria que reduziu a capacidade efetiva por assoreamento) — uma fonte pode estar com o valor de projeto antigo e a outra com o valor revisado.
+
+**Implicação prática:** o campo "volume %" de qualquer fonte só é confiável se a gente souber qual capacidade foi usada para calculá-lo. Para o Observatório, provavelmente faz mais sentido manter uma **tabela própria de capacidade por açude** (decidindo uma fonte de verdade por açude) e calcular o percentual nós mesmos a partir do volume em hm³, em vez de confiar no campo "%" de qualquer uma das duas fontes diretamente.
 
 ## Chuva por região/sub-bacia
 
@@ -55,4 +82,6 @@ Registro das fontes testadas na Fase 1, com URL, data da coleta e decisões. Est
 
 ## Decisão final
 
-- Pendente até testar SAR e a fonte de chuva.
+- **Fonte principal do histórico e coleta diária (proposta, a confirmar):** Portal Hidrológico — snapshot único por dia, cobre 144 açudes, schema limpo, sem valores especiais em string.
+- **Fonte de checagem (proposta, a confirmar):** SAR/ANA — útil como segunda fonte independente, mas exige tratamento de datas por reservatório e de valores especiais (`S/INF`/`Seco`/`Cheio`), e tem pelo menos 2 capacidades cadastradas diferentes do Portal nesta amostra.
+- **Pendente:** testar a fonte de chuva, confirmar a URL de exportação do ANA, e decidir a tabela de capacidade de referência por açude (Portal, ANA, ou outra fonte ainda a verificar).

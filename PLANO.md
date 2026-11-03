@@ -42,12 +42,12 @@ GitHub Actions roda 1 vez por dia
 **Decisão a tomar:** escolher a fonte principal do histórico, a fonte da coleta diária e a fonte de checagem.
 
 - [x] Baixar dados de Castanhão, Orós e um açude pequeno no Portal Hidrológico
-- [ ] Testar a consulta dos mesmos açudes no SAR, da ANA
+- [x] Testar a consulta dos mesmos açudes no SAR, da ANA
 - [ ] Testar a fonte de chuva por região ou sub-bacia
 - [x] Salvar amostras em `data/samples/`, com fonte, URL e data da coleta
-- [ ] Comparar portal e ANA nos mesmos dias
-- [x] Anotar limites de uso, lacunas e diferenças de unidade (Portal Hidrológico; falta SAR)
-- [ ] Registrar as decisões em `docs/fontes.md` (seção do Portal Hidrológico já preenchida; falta SAR, chuva e decisão final)
+- [x] Comparar portal e ANA nos mesmos dias
+- [x] Anotar limites de uso, lacunas e diferenças de unidade
+- [ ] Registrar as decisões em `docs/fontes.md` (falta só a fonte de chuva e fechar a decisão final)
 - [ ] Escrever o `SPEC.md`
 
 **Pronto quando:** as três fontes estiverem definidas ou houver um plano B documentado.
