@@ -1,0 +1,203 @@
+{
+  "data": {
+    "list": [
+      {
+        "data": "2026-10-01",
+        "nivel": 198.62,
+        "volume": 1591.19,
+        "volume_perc": 90.8
+      },
+      {
+        "data": "2026-10-02",
+        "nivel": 198.61,
+        "volume": 1589.43,
+        "volume_perc": 90.7
+      },
+      {
+        "data": "2026-10-03",
+        "nivel": 198.59,
+        "volume": 1585.91,
+        "volume_perc": 90.5
+      },
+      {
+        "data": "2026-10-04",
+        "nivel": 198.58,
+        "volume": 1584.14,
+        "volume_perc": 90.4
+      },
+      {
+        "data": "2026-10-05",
+        "nivel": 198.56,
+        "volume": 1580.62,
+        "volume_perc": 90.2
+      },
+      {
+        "data": "2026-10-06",
+        "nivel": 198.55,
+        "volume": 1578.86,
+        "volume_perc": 90.1
+      },
+      {
+        "data": "2026-10-07",
+        "nivel": 198.54,
+        "volume": 1577.1,
+        "volume_perc": 90.0
+      },
+      {
+        "data": "2026-10-08",
+        "nivel": 198.53,
+        "volume": 1575.34,
+        "volume_perc": 89.9
+      },
+      {
+        "data": "2026-10-09",
+        "nivel": 198.52,
+        "volume": 1573.58,
+        "volume_perc": 89.8
+      },
+      {
+        "data": "2026-10-10",
+        "nivel": 198.5,
+        "volume": 1570.05,
+        "volume_perc": 89.6
+      },
+      {
+        "data": "2026-10-11",
+        "nivel": 198.48,
+        "volume": 1566.53,
+        "volume_perc": 89.4
+      },
+      {
+        "data": "2026-10-12",
+        "nivel": 198.47,
+        "volume": 1564.77,
+        "volume_perc": 89.29
+      },
+      {
+        "data": "2026-10-13",
+        "nivel": 198.46,
+        "volume": 1563.01,
+        "volume_perc": 89.19
+      },
+      {
+        "data": "2026-10-14",
+        "nivel": 198.45,
+        "volume": 1561.25,
+        "volume_perc": 89.09
+      },
+      {
+        "data": "2026-10-15",
+        "nivel": 198.43,
+        "volume": 1557.72,
+        "volume_perc": 88.89
+      },
+      {
+        "data": "2026-10-16",
+        "nivel": 198.42,
+        "volume": 1555.96,
+        "volume_perc": 88.79
+      },
+      {
+        "data": "2026-10-17",
+        "nivel": 198.4,
+        "volume": 1552.44,
+        "volume_perc": 88.59
+      },
+      {
+        "data": "2026-10-18",
+        "nivel": 198.39,
+        "volume": 1550.68,
+        "volume_perc": 88.49
+      },
+      {
+        "data": "2026-10-19",
+        "nivel": 198.38,
+        "volume": 1548.92,
+        "volume_perc": 88.39
+      },
+      {
+        "data": "2026-10-20",
+        "nivel": 198.37,
+        "volume": 1547.16,
+        "volume_perc": 88.29
+      },
+      {
+        "data": "2026-10-21",
+        "nivel": 198.35,
+        "volume": 1543.63,
+        "volume_perc": 88.09
+      },
+      {
+        "data": "2026-10-22",
+        "nivel": 198.34,
+        "volume": 1541.87,
+        "volume_perc": 87.99
+      },
+      {
+        "data": "2026-10-23",
+        "nivel": 198.32,
+        "volume": 1538.35,
+        "volume_perc": 87.79
+      },
+      {
+        "data": "2026-10-24",
+        "nivel": 198.31,
+        "volume": 1536.59,
+        "volume_perc": 87.69
+      },
+      {
+        "data": "2026-10-25",
+        "nivel": 198.3,
+        "volume": 1534.83,
+        "volume_perc": 87.59
+      },
+      {
+        "data": "2026-10-26",
+        "nivel": 198.28,
+        "volume": 1531.31,
+        "volume_perc": 87.39
+      },
+      {
+        "data": "2026-10-27",
+        "nivel": 198.26,
+        "volume": 1527.78,
+        "volume_perc": 87.18
+      },
+      {
+        "data": "2026-10-28",
+        "nivel": 198.25,
+        "volume": 1526.02,
+        "volume_perc": 87.08
+      },
+      {
+        "data": "2026-10-29",
+        "nivel": 198.23,
+        "volume": 1522.5,
+        "volume_perc": 86.88
+      },
+      {
+        "data": "2026-11-01",
+        "nivel": 198.2,
+        "volume": 1517.21,
+        "volume_perc": 86.58
+      },
+      {
+        "data": "2026-11-02",
+        "nivel": 198.18,
+        "volume": 1513.69,
+        "volume_perc": 86.38
+      }
+    ]
+  },
+  "meta": {
+    "cache": {
+      "cached_at": {
+        "date": "2026-11-03 11:48:56.344612",
+        "timezone": "America/Fortaleza",
+        "timezone_type": 3
+      },
+      "from_cache": false,
+      "queued_at": null
+    }
+  }
+}
