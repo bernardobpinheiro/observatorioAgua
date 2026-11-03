@@ -28,13 +28,13 @@ Checklist para validar um arquivo (CSV/JSON) ou resposta de API antes de integr�
    - Verificar linhas duplicadas (mesma chave, ex.: estação + data).
    - Verificar valores fora de faixa plausível quando houver uma faixa conhecida (ex.: pH entre 0 e 14, percentuais entre 0 e 100).
 
-6. **Resumir o resultado**
-   - Apresentar um resumo objetivo: fonte aprovada, aprovada com ressalvas, ou reprovada — com a lista de problemas encontrados, cada um com exemplo concreto (linha/campo/valor).
-   - Não prosseguir com a integração da fonte se houver falhas críticas (campos obrigatórios ausentes ou schema incompatível) sem confirmar com o usuário.
-
-7. **Checar regras dos açudes**
+6. **Checar regras dos açudes**
    - Comparar uma amostra entre Portal Hidrológico e ANA.
    - Verificar sequências de valores repetidos e lacunas de datas.
    - Verificar se o volume ultrapassa a capacidade do açude.
    - Registrar fonte, URL, data da coleta e unidades.
    - Guardar a amostra original para usar nos testes.
+
+7. **Resumir o resultado**
+   - Apresentar um resumo objetivo: fonte aprovada, aprovada com ressalvas, ou reprovada — com a lista de problemas encontrados, cada um com exemplo concreto (linha/campo/valor).
+   - Não prosseguir com a integração da fonte se houver falhas críticas (campos obrigatórios ausentes ou schema incompatível) sem confirmar com o usuário.

@@ -34,8 +34,8 @@ GitHub Actions roda 1 vez por dia
 - [x] Criar o repositório Git
 - [x] Criar a skill `validar-fonte-dados`
 - [x] Ativar o estilo Learning
-- [ ] Mover a etapa "Checar regras dos açudes" para antes de "Resumir o resultado" na skill
-- [ ] Criar o repositório no GitHub e enviar o primeiro commit
+- [x] Mover a etapa "Checar regras dos açudes" para antes de "Resumir o resultado" na skill
+- [x] Criar o repositório no GitHub e enviar o primeiro commit
 
 ## Fase 1: Validar as fontes (2 a 4 h)
 
