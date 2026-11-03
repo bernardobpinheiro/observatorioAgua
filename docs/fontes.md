@@ -88,13 +88,50 @@ Pesquisa (2026-11-03) confirmou que essa divergência é um caso conhecido, não
 
 **Decisão:** usar o **Portal Hidrológico (Cogerh/Funceme) como fonte de capacidade de referência**, por refletir o estudo de batimetria mais recente. O ANA/SAR fica como fonte de checagem para nível e volume (que bateram exatamente), não para capacidade.
 
-## Chuva por região/sub-bacia
+## Chuva por região/sub-bacia (Funceme)
 
-- **Status:** ainda não testado.
+- **Status:** testado em 2026-11-03, aprovado com uma ressalva importante sobre dados recentes.
+- **Base URL:** `https://api1.funceme.br/rpc/v1/calendario`
+- **Tipo:** API JSON **não documentada publicamente** — encontrada por inspeção do JavaScript/Network do site da Funceme, igual ao Portal Hidrológico. Pode mudar sem aviso, não é um contrato estável.
+- **Não usamos nenhuma credencial encontrada no JavaScript do site** — todas as consultas abaixo funcionam com uma requisição GET simples, sem header especial e sem autenticação.
+
+### Parâmetros e endpoints testados
+
+`GET /rpc/v1/calendario?produto={regioes|sub-bacias}&periodo={dia|mes}&metrica=media&ano=AAAA&mes=M[&dia=D]`
+
+- `produto=regioes`: 12 regiões hidrográficas.
+- `produto=sub-bacias`: 39 sub-bacias.
+- `periodo=dia` (com `dia=D`): chuva do dia. `normal` e `desvio` sempre vêm como `0` (não calculados nessa granularidade); tem o campo `npostos` (quantidade de postos pluviométricos usados na média Thiessen daquele dia).
+- `periodo=mes` (sem `dia`): chuva acumulada do mês, com `normal` e `desvio` preenchidos de verdade; **não tem** `npostos`.
+- `metrica=media` corresponde à média Thiessen (confirmado no código-fonte do site pelo usuário).
+- Resposta sempre no formato `{"meta": {}, "data": {"data_processamento": "...", "list": [{"id", "nome", "min", "max", "observado", "normal", "desvio", "npostos"?}]}}`.
+
+### Amostras salvas
+
+| Arquivo | Consulta |
+|---|---|
+| `data/samples/funceme-chuva-regioes-dia-2026-04-15.json` | regiões, dia, 15/04/2026 |
+| `data/samples/funceme-chuva-subbacias-dia-2026-04-15.json` | sub-bacias, dia, 15/04/2026 |
+| `data/samples/funceme-chuva-regioes-mes-2026-04.json` | regiões, mês, 04/2026 (com normal/desvio) |
+| `data/samples/funceme-chuva-regioes-dia-2026-11-03-preliminar.json` | regiões, dia, **hoje** — exemplo de dado preliminar (ver ressalva abaixo) |
+
+### Validação
+
+- ✅ Testado via `curl` **e** via Python (`urllib`, biblioteca padrão) fora do navegador, sem nenhum header especial — confirma que dá pra automatizar na Fase 4 sem precisar simular browser.
+- ✅ Contagens batem com o que foi observado manualmente: 12 regiões, 39 sub-bacias.
+- ✅ Sem nulos em `id`/`nome`/`observado`, sem ids duplicados, nas amostras testadas.
+- ✅ Histórico disponível pelo menos desde 2002 (testado 2002, 2015, 2026 no mesmo dia 15/04) — útil pra Fase 2/6, que precisam de anos secos e chuvosos antigos.
+- ⚠️ **Dado do dia atual é preliminar e fica incompleto por um tempo.** Comparando o dia 15/04/2026 (já consolidado, `npostos` de 27 a 78 por região) com o dia de hoje (03/11/2026, mesmo dia da consulta: `npostos` de 1 a 11 por região, `observado=0` quase em toda região) — isso não significa "não choveu", significa que poucos postos pluviométricos já reportaram. **Regra para o pipeline:** nunca tratar os dados de hoje/ontem como definitivos; re-buscar datas recentes por alguns dias até `npostos` estabilizar, antes de considerar o valor final.
+- ℹ️ `min`/`max` parecem ser extremos históricos para aquele dia/mês do calendário (variam entre anos e entre dia/mês), não limites de validação fixos — tratar como informativo, não como regra de plausibilidade por enquanto.
+
+### Coleta histórica (fica para a Fase 2, não feita agora)
+
+Conforme pedido: a coleta em massa do histórico (todas as datas, todas regiões/sub-bacias) deve ter cache local, pausa entre requisições e retomada em caso de falha — isso é trabalho da Fase 2 (coletor com repetição), não desta validação.
 
 ## Decisão final
 
 - **Fonte principal do histórico e coleta diária:** Portal Hidrológico — snapshot único por dia, cobre 144 açudes, schema limpo, sem valores especiais em string, e usa capacidade revisada por batimetria.
 - **Fonte de capacidade de referência:** Portal Hidrológico (ver seção acima — o Dnocs/ANA usa capacidade de projeto antiga, sem ajuste por assoreamento).
 - **Fonte de checagem:** SAR/ANA (https://www.ana.gov.br/sar/nordeste-e-semiarido/ceara) — útil para checar nível e volume (bateram exatamente nas 3 amostras), não para capacidade. Exige tratamento de datas por reservatório e de valores especiais (`S/INF`/`Seco`/`Cheio`).
-- **Pendente:** testar a fonte de chuva; achar o endpoint JSON real por trás da exportação do ANA (hoje é exportação manual em CSV).
+- **Fonte de chuva:** API da Funceme (`api1.funceme.br/rpc/v1/calendario`) — regiões e sub-bacias, diário e mensal, histórico desde pelo menos 2002. Regra obrigatória: tratar o(s) último(s) dia(s) como preliminar até `npostos` estabilizar.
+- **Pendente:** achar o endpoint JSON real por trás da exportação do ANA (hoje é exportação manual em CSV) — não bloqueia o resto da Fase 1.

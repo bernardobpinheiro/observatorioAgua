@@ -43,11 +43,11 @@ GitHub Actions roda 1 vez por dia
 
 - [x] Baixar dados de Castanhão, Orós e um açude pequeno no Portal Hidrológico
 - [x] Testar a consulta dos mesmos açudes no SAR, da ANA
-- [ ] Testar a fonte de chuva por região ou sub-bacia
+- [x] Testar a fonte de chuva por região ou sub-bacia
 - [x] Salvar amostras em `data/samples/`, com fonte, URL e data da coleta
 - [x] Comparar portal e ANA nos mesmos dias
 - [x] Anotar limites de uso, lacunas e diferenças de unidade
-- [x] Registrar as decisões em `docs/fontes.md` (açudes decididos; falta só a fonte de chuva)
+- [x] Registrar as decisões em `docs/fontes.md`
 - [ ] Escrever o `SPEC.md`
 
 **Pronto quando:** as três fontes estiverem definidas ou houver um plano B documentado.
