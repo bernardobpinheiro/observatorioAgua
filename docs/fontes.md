@@ -48,7 +48,8 @@ Registro das fontes testadas na Fase 1, com URL, data da coleta e decisões. Est
 ## SAR (ANA)
 
 - **Status:** testado em 2026-11-03, aprovado com ressalvas importantes.
-- **Formato:** CSV exportado manualmente (`;` como separador, vírgula decimal, datas `dd/mm/yyyy`) — ainda falta confirmar a URL exata da exportação dentro do site do SAR.
+- **URL:** https://www.ana.gov.br/sar/nordeste-e-semiarido/ceara
+- **Formato:** CSV exportado manualmente (`;` como separador, vírgula decimal, datas `dd/mm/yyyy`). Ainda falta achar o endpoint JSON/XHR real por trás da página (como fizemos com o Portal Hidrológico) para poder automatizar na Fase 2.
 - **Amostra salva:** `data/samples/ana-reservatorios-2026-11-03.csv` (155 reservatórios do Ceará + 1 linha `TOTAL`).
 
 ### Achados da validação
@@ -74,7 +75,18 @@ Registro das fontes testadas na Fase 1, com URL, data da coleta e decisões. Est
 
 **Conclusão da comparação:** as medições brutas (nível, volume em hm³) são **idênticas** entre as duas fontes nas três amostras — ambas parecem puxar do mesmo monitoramento de base. A diferença real está na **capacidade cadastrada** de cada açude, que o Portal e o ANA registram de forma diferente para Orós e Tijuquinha (não para Castanhão). Isso é coerente com o fato conhecido de que a capacidade nominal de açudes pode ser revisada ao longo do tempo (ex.: Orós teve estudo de batimetria que reduziu a capacidade efetiva por assoreamento) — uma fonte pode estar com o valor de projeto antigo e a outra com o valor revisado.
 
-**Implicação prática:** o campo "volume %" de qualquer fonte só é confiável se a gente souber qual capacidade foi usada para calculá-lo. Para o Observatório, provavelmente faz mais sentido manter uma **tabela própria de capacidade por açude** (decidindo uma fonte de verdade por açude) e calcular o percentual nós mesmos a partir do volume em hm³, em vez de confiar no campo "%" de qualquer uma das duas fontes diretamente.
+**Implicação prática:** o campo "volume %" de qualquer fonte só é confiável se a gente souber qual capacidade foi usada para calculá-lo. Para o Observatório, faz mais sentido manter uma **tabela própria de capacidade por açude** e calcular o percentual nós mesmos a partir do volume em hm³, em vez de confiar no campo "%" de qualquer uma das duas fontes diretamente.
+
+### Por que a capacidade diverge (confirmado por reportagem, não é só suspeita)
+
+Pesquisa (2026-11-03) confirmou que essa divergência é um caso conhecido, não um erro de uma das fontes:
+
+- A Cogerh (que roda o Portal Hidrológico) recalculou a capacidade de alguns açudes a partir de estudos de **batimetria** (medição do fundo do reservatório), que leva em conta o assoreamento (acúmulo de sedimento) ao longo dos anos.
+- O **Dnocs** (órgão federal que historicamente projetou essas barragens) continua usando a **capacidade de projeto original**, sem ajuste por assoreamento. O SAR/ANA aparenta herdar esses valores mais antigos/de projeto.
+- Caso documentado: na sangria do Orós em 2026, "o Portal Hidrológico da Cogerh informa que o Açude Orós está com 88,93% da capacidade total, enquanto o Dnocs aponta que o reservatório já atingiu 99,58% do volume" (mesma água, dois percentuais, porque cada um usa uma capacidade de referência diferente). [Fonte: Diário do Nordeste](https://diariodonordeste.verdesmares.com.br/ceara/oros-vai-sangrar-cogerh-se-reune-com-dnocs-para-definir-real-volume-do-2-maior-acude-do-ce-1.3757251)
+- Para o Tijuquinha, reportagens de 2023–2026 citam capacidade de 0,48 hm³ (perto do valor do Portal: 0,50), enquanto reportagens de 2017–2019 citam ~0,88 hm³ (perto do valor do ANA: 0,97) — mesmo padrão: Portal com o valor revisado/recente, ANA com o valor antigo.
+
+**Decisão:** usar o **Portal Hidrológico (Cogerh/Funceme) como fonte de capacidade de referência**, por refletir o estudo de batimetria mais recente. O ANA/SAR fica como fonte de checagem para nível e volume (que bateram exatamente), não para capacidade.
 
 ## Chuva por região/sub-bacia
 
@@ -82,6 +94,7 @@ Registro das fontes testadas na Fase 1, com URL, data da coleta e decisões. Est
 
 ## Decisão final
 
-- **Fonte principal do histórico e coleta diária (proposta, a confirmar):** Portal Hidrológico — snapshot único por dia, cobre 144 açudes, schema limpo, sem valores especiais em string.
-- **Fonte de checagem (proposta, a confirmar):** SAR/ANA — útil como segunda fonte independente, mas exige tratamento de datas por reservatório e de valores especiais (`S/INF`/`Seco`/`Cheio`), e tem pelo menos 2 capacidades cadastradas diferentes do Portal nesta amostra.
-- **Pendente:** testar a fonte de chuva, confirmar a URL de exportação do ANA, e decidir a tabela de capacidade de referência por açude (Portal, ANA, ou outra fonte ainda a verificar).
+- **Fonte principal do histórico e coleta diária:** Portal Hidrológico — snapshot único por dia, cobre 144 açudes, schema limpo, sem valores especiais em string, e usa capacidade revisada por batimetria.
+- **Fonte de capacidade de referência:** Portal Hidrológico (ver seção acima — o Dnocs/ANA usa capacidade de projeto antiga, sem ajuste por assoreamento).
+- **Fonte de checagem:** SAR/ANA (https://www.ana.gov.br/sar/nordeste-e-semiarido/ceara) — útil para checar nível e volume (bateram exatamente nas 3 amostras), não para capacidade. Exige tratamento de datas por reservatório e de valores especiais (`S/INF`/`Seco`/`Cheio`).
+- **Pendente:** testar a fonte de chuva; achar o endpoint JSON real por trás da exportação do ANA (hoje é exportação manual em CSV).
