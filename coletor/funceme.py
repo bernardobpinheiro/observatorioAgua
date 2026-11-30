@@ -13,7 +13,7 @@ import certifi
 from .erros import ErroColeta
 
 BASE_URL = "https://api1.funceme.br/rpc/v1/calendario"
-TIMEOUT_SEGUNDOS = 15
+TIMEOUT_SEGUNDOS = 30
 USER_AGENT = "observatorio-agua-ce (coleta de dados publicos, uso nao comercial)"
 
 _CONTEXTO_SSL = ssl.create_default_context(cafile=certifi.where())
