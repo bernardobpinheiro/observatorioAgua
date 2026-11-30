@@ -39,7 +39,7 @@ Registro das fontes testadas na Fase 1, com URL, data da coleta e decisões. Est
 
 ### Achados da validação
 
-- **Lacuna sistemática em 2026-10-30**: ausente nas três séries testadas ao mesmo tempo — indica falha de coleta do portal naquele dia, não um problema de um açude isolado. Precisa confirmar se se repete em outras janelas antes de decidir como tratar lacunas no pipeline (Fase 3).
+- **Lacuna em 2026-10-30**: ausente nas três séries testadas ao mesmo tempo (Castanhão, Orós, Tijuquinha). **Atualização (Fase 3, com os 144 açudes):** não é uma lacuna de todo o portal como suspeitado — só 4 dos 144 açudes faltam nessa data. O padrão de falha realmente sistêmica (dezenas de açudes faltando no mesmo dia) aparece em outro período: dezembro de 2003 tem dias com até 59 dos 144 açudes faltando ao mesmo tempo, consistente com uma indisponibilidade real do portal/fonte naquela época, não um problema de um açude isolado.
 - **`volume` com baixa resolução em açudes pequenos**: no Tijuquinha (capacidade 0,5 hm³), o campo `volume` fica igual por vários dias por arredondamento de 2 casas decimais, enquanto `nivel` muda suavemente. Não é sensor travado — é falta de precisão do campo. Preferir `nivel` ou `volume_perc` para detectar mudança real em açudes pequenos.
 - **`volume > capacidade` é esperado quando `sangrando: true`** (ex.: açude Caldeirões, capacidade 1,24 hm³, volume 1,28 hm³). A regra de plausibilidade da Fase 3 precisa tolerar isso, não marcar como erro.
 - **Nenhum nulo** em campos-chave (`capacidade`, `latitude`, `longitude`, `nome`) nos 144 reservatórios do snapshot.

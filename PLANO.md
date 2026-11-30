@@ -69,9 +69,9 @@ GitHub Actions roda 1 vez por dia
 - [x] Definir o esquema dos arquivos `acudes`, `medicoes`, `chuva_regiao`, `chuva_subbacia` e `execucoes_coleta` (`docs/esquema.md`)
 - [x] Separar os dados em `data/raw/` e `data/processed/`
 - [x] Gerar arquivos Parquet com chave única por açude e data (`processamento/`, confirmado: 1.110.860 linhas = 1.110.860 combinações distintas de açude+data)
-- [ ] Criar consultas de análise com DuckDB (feitas algumas ad-hoc pra validar os Parquet; ainda não existe um módulo reutilizável)
-- [ ] Detectar lacunas, duplicados e sequências de valores repetidos
-- [ ] Detectar volumes acima da capacidade e mudanças bruscas (`acima_capacidade` já calculado em `medicoes`; mudanças bruscas ainda não)
+- [x] Criar consultas de análise com DuckDB (`processamento/qualidade.py`)
+- [x] Detectar lacunas, duplicados e sequências de valores repetidos — rodado contra os dados reais: 67.765 dias de lacuna (bem distribuídos, não concentrados num só dia — ver correção em `docs/fontes.md`), 0 duplicados, 18.571 sequências de valor repetido ≥5 dias
+- [ ] Detectar volumes acima da capacidade e mudanças bruscas (`acima_capacidade` já calculado em `medicoes`; `mudancas_bruscas` em `processamento/qualidade.py` tem a estrutura pronta, falta o limiar — decisão para implementar pessoalmente)
 - [ ] Definir o conjunto fixo de açudes usado nas comparações anuais
 - [ ] Calcular o percentual por bacia com soma de volumes e capacidades
 
