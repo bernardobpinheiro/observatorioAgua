@@ -50,9 +50,15 @@ Calculado como `volume_hm3 > capacidade_hm3` em cada linha de `medicoes`
 Caldeirões (capacidade 1,24 hm³) aparece com `acima_capacidade = true`
 em novembro de 2026, mesmo caso citado em `docs/fontes.md`.
 
-**Mudanças bruscas dia a dia:** checagem ainda não implementada —
-`processamento/qualidade.py::mudancas_bruscas` tem a estrutura pronta,
-falta decidir o limiar (pendente, Learn by Doing em aberto).
+**Mudanças bruscas dia a dia:** `mudancas_bruscas()` encontrou **1.821**
+casos em que `volume_perc` mudou mais que o limiar em relação ao dia
+anterior, com limiar por faixa de capacidade (20pp para açudes
+< 1 hm³, 10pp para 1-50 hm³, 3pp para > 50 hm³ — a motivação é a mesma
+das sequências repetidas: açudes pequenos variam mais rápido em %).
+São candidatos a revisão, não erros confirmados — o maior caso
+(açude 36, +69pp em um dia em 2004-01-26) é plausível como enchimento
+rápido após chuva forte num açude pequeno, não necessariamente um erro
+de sensor.
 
 ## Conjunto fixo de açudes para comparações anuais
 
@@ -80,7 +86,5 @@ nenhuma distorção nesses pontos de referência.
 
 ## O que ainda falta na Fase 3
 
-- `mudancas_bruscas()`: decisão de limiar pendente (deixada para
-  implementação pessoal, Learn by Doing).
 - Cálculo do percentual por bacia: reservado para implementação
   pessoal, conforme `PLANO.md` ("O que implementar pessoalmente").

@@ -17,6 +17,17 @@ def _conexao_com_medicoes(linhas: list[dict]) -> duckdb.DuckDBPyConnection:
     return con
 
 
+def _conexao_com_medicoes_e_acudes(
+    linhas_medicoes: list[dict], capacidades: dict[int, float]
+) -> duckdb.DuckDBPyConnection:
+    con = _conexao_com_medicoes(linhas_medicoes)
+    tabela_acudes = pa.Table.from_pylist(
+        [{"id": acude_id, "capacidade_hm3": cap} for acude_id, cap in capacidades.items()]
+    )
+    con.sql("CREATE TABLE acudes AS SELECT * FROM tabela_acudes")
+    return con
+
+
 class TestLacunas(unittest.TestCase):
     def test_detecta_dia_faltando_no_meio_da_serie(self):
         linhas = [
@@ -79,6 +90,41 @@ class TestSequenciasRepetidas(unittest.TestCase):
         ]
         achados = qualidade.sequencias_repetidas(_conexao_com_medicoes(linhas), min_dias=2)
         self.assertEqual(achados, [])
+
+
+class TestMudancasBruscas(unittest.TestCase):
+    def test_primeiro_dia_do_acude_nunca_e_mudanca_brusca(self):
+        linhas = [{"acude_id": 1, "data": "2026-01-01", "volume_hm3": 100.0, "volume_perc": 50.0}]
+        con = _conexao_com_medicoes_e_acudes(linhas, {1: 200.0})
+        self.assertEqual(qualidade.mudancas_bruscas(con), [])
+
+    def test_acude_grande_com_variacao_pequena_nao_e_flagrada(self):
+        linhas = [
+            {"acude_id": 194, "data": "2026-01-01", "volume_hm3": 1800.0, "volume_perc": 26.0},
+            {"acude_id": 194, "data": "2026-01-02", "volume_hm3": 1820.0, "volume_perc": 27.0},  # +1pp
+        ]
+        con = _conexao_com_medicoes_e_acudes(linhas, {194: 6700.0})
+        self.assertEqual(qualidade.mudancas_bruscas(con), [])
+
+    def test_acude_grande_com_variacao_grande_e_flagrada(self):
+        linhas = [
+            {"acude_id": 194, "data": "2026-01-01", "volume_hm3": 1800.0, "volume_perc": 26.0},
+            {"acude_id": 194, "data": "2026-01-02", "volume_hm3": 2100.0, "volume_perc": 31.0},  # +5pp
+        ]
+        con = _conexao_com_medicoes_e_acudes(linhas, {194: 6700.0})
+        achados = qualidade.mudancas_bruscas(con)
+        self.assertEqual(len(achados), 1)
+        self.assertAlmostEqual(achados[0]["variacao_pp"], 5.0)
+
+    def test_acude_pequeno_com_a_mesma_variacao_nao_e_flagrada(self):
+        # mesma variação de 5pp que foi flagrada no açude grande, mas o
+        # limiar pro açude pequeno (capacidade < 1 hm³) é mais tolerante
+        linhas = [
+            {"acude_id": 132, "data": "2026-01-01", "volume_hm3": 0.40, "volume_perc": 80.0},
+            {"acude_id": 132, "data": "2026-01-02", "volume_hm3": 0.425, "volume_perc": 85.0},  # +5pp
+        ]
+        con = _conexao_com_medicoes_e_acudes(linhas, {132: 0.5})
+        self.assertEqual(qualidade.mudancas_bruscas(con), [])
 
 
 if __name__ == "__main__":

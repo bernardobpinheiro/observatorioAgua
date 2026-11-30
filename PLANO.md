@@ -71,11 +71,11 @@ GitHub Actions roda 1 vez por dia
 - [x] Gerar arquivos Parquet com chave única por açude e data (`processamento/`, confirmado: 1.110.860 linhas = 1.110.860 combinações distintas de açude+data)
 - [x] Criar consultas de análise com DuckDB (`processamento/qualidade.py`)
 - [x] Detectar lacunas, duplicados e sequências de valores repetidos — rodado contra os dados reais: 67.765 dias de lacuna (bem distribuídos, não concentrados num só dia — ver correção em `docs/fontes.md`), 0 duplicados, 18.571 sequências de valor repetido ≥5 dias
-- [ ] Detectar volumes acima da capacidade e mudanças bruscas (`acima_capacidade` já calculado em `medicoes`; `mudancas_bruscas` em `processamento/qualidade.py` tem a estrutura pronta, falta o limiar — decisão para implementar pessoalmente)
+- [x] Detectar volumes acima da capacidade e mudanças bruscas (`acima_capacidade` em `medicoes`; `mudancas_bruscas()` com limiar por faixa de capacidade — 1.821 casos encontrados, candidatos a revisão, não erros confirmados)
 - [x] Definir o conjunto fixo de açudes usado nas comparações anuais (`processamento/conjunto_fixo.py`: 97 de 144, 90,3% da capacidade, 12/12 bacias — `data/processed/conjunto_fixo_acudes.json`)
 - [ ] Calcular o percentual por bacia com soma de volumes e capacidades — **reservado para implementação pessoal** (ver "O que implementar pessoalmente" abaixo)
 
-**Pronto quando:** existir um relatório de qualidade e os totais conferirem com uma amostra oficial. ✅ `docs/qualidade.md`; Castanhão/Orós/Tijuquinha em 2026-10-29 batem exatamente com a tabela oficial da Fase 1. **Resta:** o limiar de `mudancas_bruscas()` (Learn by Doing em aberto) e o cálculo por bacia (pessoal).
+**Pronto quando:** existir um relatório de qualidade e os totais conferirem com uma amostra oficial. ✅ `docs/qualidade.md`; Castanhão/Orós/Tijuquinha em 2026-10-29 batem exatamente com a tabela oficial da Fase 1. **Resta só:** o cálculo por bacia (reservado para implementação pessoal).
 
 ## Fase 4: Automatizar a coleta (3 a 4 h)
 

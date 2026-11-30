@@ -86,20 +86,51 @@ def sequencias_repetidas(con: duckdb.DuckDBPyConnection, min_dias: int = 5) -> l
     )
 
 
-def mudancas_bruscas(con: duckdb.DuckDBPyConnection, limite_pp: float) -> list[dict]:
-    """Dias em que volume_perc mudou mais que `limite_pp` pontos
-    percentuais em relação ao dia anterior do mesmo açude (o primeiro
-    dia de cada açude não conta — não existe "dia anterior" pra ele).
+def mudancas_bruscas(
+    con: duckdb.DuckDBPyConnection,
+    limite_pequeno_pp: float = 20.0,
+    limite_medio_pp: float = 10.0,
+    limite_grande_pp: float = 3.0,
+    corte_pequeno_hm3: float = 1.0,
+    corte_medio_hm3: float = 50.0,
+) -> list[dict]:
+    """Dias em que volume_perc mudou mais que o limite em relação ao dia
+    anterior do mesmo açude (o primeiro dia de cada açude não conta —
+    não existe "dia anterior" pra ele).
 
-    Decisões que ficam para você (há mais de uma abordagem válida):
-    - Que valor de `limite_pp` faz sentido? Um valor fixo tende a gerar
-      falso alarme em açudes pequenos (que naturalmente variam mais
-      rápido em %, ver docs/fontes.md) e não pegar nada em açudes
-      grandes como o Castanhão.
-    - Vale a pena um limiar diferente por faixa de capacidade, em vez de
-      um único valor fixo para os 144 açudes?
+    Limiar por faixa de capacidade, não um valor único: açudes pequenos
+    (capacidade < `corte_pequeno_hm3`) naturalmente variam mais rápido em
+    % (ver docs/fontes.md, caso Tijuquinha) e teriam falso alarme num
+    limiar pensado pra um açude grande como o Castanhão. Os valores
+    (20 / 10 / 3 pp, cortes em 1 e 50 hm³) são um ponto de partida —
+    ajuste quando o relatório contra dado real mostrar muito ruído ou
+    pouca sensibilidade numa faixa.
     """
-    # TODO(human): implemente a comparação com o dia anterior por açude
-    # (LAG() OVER (PARTITION BY acude_id ORDER BY data) é o caminho natural
-    # em SQL) e o filtro pelo limite.
-    raise NotImplementedError
+    return _linhas(
+        con.sql(
+            f"""
+            WITH com_dia_anterior AS (
+                SELECT
+                    m.acude_id, m.data, m.volume_perc,
+                    lag(m.volume_perc) OVER (PARTITION BY m.acude_id ORDER BY m.data) AS volume_perc_anterior,
+                    a.capacidade_hm3
+                FROM medicoes m JOIN acudes a ON a.id = m.acude_id
+            ),
+            com_limite AS (
+                SELECT *,
+                    abs(volume_perc - volume_perc_anterior) AS variacao_pp,
+                    CASE
+                        WHEN capacidade_hm3 < {corte_pequeno_hm3} THEN {limite_pequeno_pp}
+                        WHEN capacidade_hm3 < {corte_medio_hm3} THEN {limite_medio_pp}
+                        ELSE {limite_grande_pp}
+                    END AS limite_pp
+                FROM com_dia_anterior
+                WHERE volume_perc_anterior IS NOT NULL
+            )
+            SELECT acude_id, data, volume_perc_anterior, volume_perc, variacao_pp, limite_pp
+            FROM com_limite
+            WHERE variacao_pp > limite_pp
+            ORDER BY variacao_pp DESC
+            """
+        )
+    )

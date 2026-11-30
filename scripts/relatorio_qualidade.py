@@ -17,10 +17,12 @@ if __name__ == "__main__":
     achados_lacunas = qualidade.lacunas(con)
     achados_duplicados = qualidade.duplicados(con)
     achados_sequencias = qualidade.sequencias_repetidas(con, min_dias=5)
+    achados_bruscas = qualidade.mudancas_bruscas(con)
 
     print(f"lacunas: {len(achados_lacunas)} dias faltando")
     print(f"duplicados: {len(achados_duplicados)} (deveria ser 0)")
     print(f"sequências de valor repetido (>=5 dias): {len(achados_sequencias)}")
+    print(f"mudanças bruscas (limiar por faixa de capacidade): {len(achados_bruscas)}")
 
     if achados_lacunas:
         datas = sorted({a["data"] for a in achados_lacunas})
