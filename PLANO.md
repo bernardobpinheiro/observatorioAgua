@@ -54,14 +54,15 @@ GitHub Actions roda 1 vez por dia
 
 ## Fase 2: Montar o histórico (4 a 6 h)
 
-- [ ] Montar a lista dos 144 açudes com código, nome, município, bacia, capacidade e coordenadas
-- [ ] Criar o coletor do histórico, com repetição em caso de falha
-- [ ] Baixar dez anos de dados em blocos menores
-- [ ] Guardar os arquivos originais sem alteração
-- [ ] Registrar sucesso, falha e quantidade de linhas de cada coleta
-- [ ] Criar testes com as amostras salvas
+- [x] Montar a lista dos 144 açudes com código, nome, município, bacia, capacidade e coordenadas (`data/acudes.json`, gerado do snapshot real do portal)
+- [x] Criar o coletor do histórico, com repetição em caso de falha (`coletor/historico.py` + `coletor/retry.py`, backoff exponencial)
+- [x] Baixar dez anos de dados em blocos menores — baixado desde 2002 (mais que 10 anos) em blocos de 5 anos: 144/144 açudes, ~1,1 milhão de linhas, 0 falhas
+- [x] Guardar os arquivos originais sem alteração (`data/raw/portal/serie/`, `data/raw/portal/snapshot/`)
+- [x] Registrar sucesso, falha e quantidade de linhas de cada coleta (`data/raw/execucoes_coleta.jsonl`)
+- [x] Criar testes com as amostras salvas (20 testes em `tests/`)
+- [x] *(extra, adiantado da pendência registrada em `docs/fontes.md`)* Coletor da chuva histórica mensal da Funceme (regiões + sub-bacias), mesmo padrão — 598 meses baixados desde 2002, 1 falha transitória (502) recuperada na repetição manual
 
-**Pronto quando:** rodar a coleta duas vezes não duplicar dados.
+**Pronto quando:** rodar a coleta duas vezes não duplicar dados. ✅ Confirmado (testado com Castanhão, Orós e Tijuquinha: segunda rodada leu tudo do cache, sem repetir requisição).
 
 ## Fase 3: Modelar e validar os dados (5 a 7 h)
 
