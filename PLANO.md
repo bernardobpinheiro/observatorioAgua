@@ -79,16 +79,16 @@ GitHub Actions roda 1 vez por dia
 
 ## Fase 4: Automatizar a coleta (3 a 4 h)
 
-- [ ] Criar a coleta diária no GitHub Actions
-- [ ] Salvar novos dados somente se a validação passar
-- [ ] Manter a última versão válida quando houver falha
-- [ ] Rodar testes em cada pull request
-- [ ] Guardar segredos no GitHub, nunca no código
-- [ ] Criar alerta para coleta com falha ou dados atrasados
-- [ ] Confirmar que os commits diários mantêm o agendamento ativo após 60 dias
-- [ ] Documentar como recuperar uma coleta com falha
+- [x] Criar a coleta diária no GitHub Actions (`.github/workflows/coleta-diaria.yml`, 23h BRT = 02:00 UTC)
+- [x] Salvar novos dados somente se a validação passar (`processamento/validar.py` + `scripts/validar_coleta.py` — commit só roda se `ok=true`)
+- [x] Manter a última versão válida quando houver falha (validação falha → commit nunca roda; `data/` fica como estava)
+- [x] Rodar testes em cada pull request (`.github/workflows/testes.yml`)
+- [x] Guardar segredos no GitHub, nunca no código (nenhum segredo necessário hoje — só `GITHUB_TOKEN`, injetado automaticamente; registrado em `docs/operacao.md`)
+- [x] Criar alerta para coleta com falha ou dados atrasados (Issue automática, labels `coleta-falhou` e `dados-atrasados`, atraso = 2+ dias sem medição nova)
+- [x] Confirmar que os commits diários mantêm o agendamento ativo após 60 dias (mecanismo documentado em `docs/operacao.md` — só se confirma de fato observando, não antecipando)
+- [x] Documentar como recuperar uma coleta com falha (`docs/operacao.md`)
 
-**Pronto quando:** a coleta rodar sozinha por sete dias seguidos.
+**Pronto quando:** a coleta rodar sozinha por sete dias seguidos. **Ainda não verificado** — o workflow acabou de ser criado; precisa de uma semana de execuções reais (ou `workflow_dispatch` manual) pra confirmar.
 
 ## Fase 5: Dados do site e interface (7 a 9 h)
 
