@@ -102,7 +102,7 @@ Pesquisa (2026-11-03) confirmou que essa divergência é um caso conhecido, não
 - `produto=regioes`: 12 regiões hidrográficas.
 - `produto=sub-bacias`: 39 sub-bacias.
 - `periodo=dia` (com `dia=D`): chuva do dia. `normal` e `desvio` sempre vêm como `0` (não calculados nessa granularidade); tem o campo `npostos` (quantidade de postos pluviométricos usados na média Thiessen daquele dia).
-- `periodo=mes` (sem `dia`): chuva acumulada do mês, com `normal` e `desvio` preenchidos de verdade; **não tem** `npostos`.
+- `periodo=mes` (sem `dia`): chuva acumulada do mês, com `normal` e `desvio` preenchidos de verdade. **Correção (Fase 3, ao baixar o histórico completo):** isso só vale para `produto=regioes` — todos os meses de `produto=sub-bacias` baixados (2002-2026) vieram **com** `npostos`. A validação original da Fase 1 só tinha testado `regioes` no modo mensal.
 - `metrica=media` corresponde à média Thiessen (confirmado no código-fonte do site pelo usuário).
 - Resposta sempre no formato `{"meta": {}, "data": {"data_processamento": "...", "list": [{"id", "nome", "min", "max", "observado", "normal", "desvio", "npostos"?}]}}`.
 

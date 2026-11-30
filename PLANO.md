@@ -66,12 +66,12 @@ GitHub Actions roda 1 vez por dia
 
 ## Fase 3: Modelar e validar os dados (5 a 7 h)
 
-- [ ] Definir o esquema dos arquivos `acudes`, `medicoes`, `chuva_regiao` e `execucoes_coleta`
-- [ ] Separar os dados em `data/raw/` e `data/processed/`
-- [ ] Gerar arquivos Parquet com chave única por açude e data
-- [ ] Criar consultas de análise com DuckDB
+- [x] Definir o esquema dos arquivos `acudes`, `medicoes`, `chuva_regiao`, `chuva_subbacia` e `execucoes_coleta` (`docs/esquema.md`)
+- [x] Separar os dados em `data/raw/` e `data/processed/`
+- [x] Gerar arquivos Parquet com chave única por açude e data (`processamento/`, confirmado: 1.110.860 linhas = 1.110.860 combinações distintas de açude+data)
+- [ ] Criar consultas de análise com DuckDB (feitas algumas ad-hoc pra validar os Parquet; ainda não existe um módulo reutilizável)
 - [ ] Detectar lacunas, duplicados e sequências de valores repetidos
-- [ ] Detectar volumes acima da capacidade e mudanças bruscas
+- [ ] Detectar volumes acima da capacidade e mudanças bruscas (`acima_capacidade` já calculado em `medicoes`; mudanças bruscas ainda não)
 - [ ] Definir o conjunto fixo de açudes usado nas comparações anuais
 - [ ] Calcular o percentual por bacia com soma de volumes e capacidades
 
