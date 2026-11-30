@@ -5,7 +5,7 @@ não resolveria, como uma resposta com formato inesperado.
 import time
 from typing import Callable, TypeVar
 
-from .portal_hidrologico import ErroPortal
+from .erros import ErroColeta
 
 T = TypeVar("T")
 
@@ -15,7 +15,8 @@ def com_repeticao(
     max_tentativas: int = 3,
     espera_base_segundos: float = 1.0,
 ) -> T:
-    """Executa `chamada()`, tentando de novo se ela levantar `ErroPortal`.
+    """Executa `chamada()`, tentando de novo se ela levantar `ErroColeta`
+    (ou qualquer subclasse — `ErroPortal`, `ErroFunceme`).
 
     Decisões que ficam para você (há mais de uma abordagem válida):
     - Quanto esperar entre uma tentativa e outra: um valor fixo
@@ -24,7 +25,7 @@ def com_repeticao(
     - Se todas as `max_tentativas` falharem, o erro deve propagar
       (falha visível) em vez de ser engolido em silêncio — ver o risco
       documentado no SPEC.md sobre o coletor precisar falhar de forma visível.
-    - Só `ErroPortal` deveria entrar nessa repetição; qualquer outra
+    - Só `ErroColeta` deveria entrar nessa repetição; qualquer outra
       exceção (ex.: `json.JSONDecodeError`, se o formato da resposta mudar)
       indica um problema que tentar de novo não resolve — deixe propagar
       na primeira ocorrência.
@@ -32,7 +33,7 @@ def com_repeticao(
     for tentativa in range(1, max_tentativas + 1):
         try:
             return chamada()
-        except ErroPortal:
+        except ErroColeta:
             if tentativa == max_tentativas:
                 raise
             time.sleep(espera_base_segundos * 2 ** (tentativa - 1))

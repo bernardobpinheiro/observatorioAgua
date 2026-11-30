@@ -1,5 +1,6 @@
 import unittest
 
+from coletor.funceme import ErroFunceme
 from coletor.portal_hidrologico import ErroPortal
 from coletor.retry import com_repeticao
 
@@ -27,6 +28,23 @@ class TestComRepeticao(unittest.TestCase):
 
         with self.assertRaises(ErroPortal):
             com_repeticao(chamada, max_tentativas=2, espera_base_segundos=0.01)
+
+    def test_tambem_repete_erro_de_rede_de_outra_fonte(self):
+        # regressão: com_repeticao precisa pegar qualquer ErroColeta, não
+        # só ErroPortal — isso quebrou de verdade na Fase 4 quando a
+        # chamada da Funceme em scripts/coletar_diario.py foi embrulhada
+        # em com_repeticao mas ErroFunceme não era subclasse de ErroPortal.
+        tentativas = {"n": 0}
+
+        def chamada():
+            tentativas["n"] += 1
+            if tentativas["n"] < 2:
+                raise ErroFunceme("timeout simulado")
+            return "ok"
+
+        resultado = com_repeticao(chamada, max_tentativas=2, espera_base_segundos=0.01)
+        self.assertEqual(resultado, "ok")
+        self.assertEqual(tentativas["n"], 2)
 
     def test_nao_repete_erros_que_nao_sao_de_rede(self):
         tentativas = {"n": 0}

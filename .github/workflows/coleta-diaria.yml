@@ -32,14 +32,14 @@ jobs:
         run: echo "contagem=$(python3 scripts/contar_medicoes.py)" >> "$GITHUB_OUTPUT"
 
       - name: Coletar dados do dia
-        run: python3 scripts/coletar_diario.py
+        run: python3 -u scripts/coletar_diario.py
 
       - name: Gerar Parquet
-        run: python3 scripts/processar_dados.py
+        run: python3 -u scripts/processar_dados.py
 
       - name: Validar
         id: validar
-        run: python3 scripts/validar_coleta.py ${{ steps.antes.outputs.contagem }}
+        run: python3 -u scripts/validar_coleta.py ${{ steps.antes.outputs.contagem }}
 
       - name: Commitar dados
         if: success() && steps.validar.outputs.ok == 'true'

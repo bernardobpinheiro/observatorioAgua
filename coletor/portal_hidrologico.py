@@ -11,6 +11,8 @@ import urllib.request
 
 import certifi
 
+from .erros import ErroColeta
+
 BASE_URL = "https://www.hidro.ce.gov.br"
 TIMEOUT_SEGUNDOS = 15
 USER_AGENT = "observatorio-agua-ce (coleta de dados publicos, uso nao comercial)"
@@ -21,7 +23,7 @@ USER_AGENT = "observatorio-agua-ce (coleta de dados publicos, uso nao comercial)
 _CONTEXTO_SSL = ssl.create_default_context(cafile=certifi.where())
 
 
-class ErroPortal(Exception):
+class ErroPortal(ErroColeta):
     """Falha de rede/HTTP ao falar com o Portal Hidrológico (transitória)."""
 
 
