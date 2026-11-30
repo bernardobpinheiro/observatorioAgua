@@ -1,0 +1,204 @@
+{"acude_id": 194, "nome": "Castanhão", "data_ini": "2026-10-01", "data_fim": "2026-11-02", "coletado_em": "2026-11-23T15:25:55.489865+00:00", "sucesso": true, "linhas": 32}
+{"acude_id": 9, "nome": "Orós", "data_ini": "2026-10-01", "data_fim": "2026-11-02", "coletado_em": "2026-11-23T15:25:57.444932+00:00", "sucesso": true, "linhas": 33}
+{"acude_id": 132, "nome": "Tijuquinha", "data_ini": "2026-10-01", "data_fim": "2026-11-02", "coletado_em": "2026-11-23T15:25:59.446587+00:00", "sucesso": true, "linhas": 33}
+{"acude_id": 194, "nome": "Castanhão", "data_ini": "2026-10-01", "data_fim": "2026-11-02", "coletado_em": "2026-11-23T15:26:14.967168+00:00", "sucesso": true, "linhas": 32}
+{"acude_id": 9, "nome": "Orós", "data_ini": "2026-10-01", "data_fim": "2026-11-02", "coletado_em": "2026-11-23T15:26:14.967422+00:00", "sucesso": true, "linhas": 33}
+{"acude_id": 132, "nome": "Tijuquinha", "data_ini": "2026-10-01", "data_fim": "2026-11-02", "coletado_em": "2026-11-23T15:26:14.967500+00:00", "sucesso": true, "linhas": 33}
+{"acude_id": 1, "nome": "Acaraú Mirim", "data_ini": "2002-01-01", "data_fim": "2006-12-30", "coletado_em": "2026-11-30T16:24:42.518090+00:00", "sucesso": true, "linhas": 1801}
+{"acude_id": 1, "nome": "Acaraú Mirim", "data_ini": "2006-12-31", "data_fim": "2011-12-29", "coletado_em": "2026-11-30T16:24:45.254491+00:00", "sucesso": true, "linhas": 1762}
+{"acude_id": 1, "nome": "Acaraú Mirim", "data_ini": "2011-12-30", "data_fim": "2016-12-27", "coletado_em": "2026-11-30T16:24:48.017124+00:00", "sucesso": true, "linhas": 1824}
+{"acude_id": 1, "nome": "Acaraú Mirim", "data_ini": "2016-12-28", "data_fim": "2021-12-26", "coletado_em": "2026-11-30T16:24:50.636723+00:00", "sucesso": true, "linhas": 1819}
+{"acude_id": 1, "nome": "Acaraú Mirim", "data_ini": "2021-12-27", "data_fim": "2026-11-30", "coletado_em": "2026-11-30T16:24:53.376775+00:00", "sucesso": true, "linhas": 1792}
+{"acude_id": 2, "nome": "Banabuiú", "data_ini": "2002-01-01", "data_fim": "2006-12-30", "coletado_em": "2026-11-30T16:24:56.131914+00:00", "sucesso": true, "linhas": 1792}
+{"acude_id": 2, "nome": "Banabuiú", "data_ini": "2006-12-31", "data_fim": "2011-12-29", "coletado_em": "2026-11-30T16:24:59.023893+00:00", "sucesso": true, "linhas": 1824}
+{"acude_id": 2, "nome": "Banabuiú", "data_ini": "2011-12-30", "data_fim": "2016-12-27", "coletado_em": "2026-11-30T16:25:01.671139+00:00", "sucesso": true, "linhas": 1823}
+{"acude_id": 2, "nome": "Banabuiú", "data_ini": "2016-12-28", "data_fim": "2021-12-26", "coletado_em": "2026-11-30T16:25:04.265300+00:00", "sucesso": true, "linhas": 1825}
+{"acude_id": 2, "nome": "Banabuiú", "data_ini": "2021-12-27", "data_fim": "2026-11-30", "coletado_em": "2026-11-30T16:25:07.005840+00:00", "sucesso": true, "linhas": 1800}
+{"acude_id": 3, "nome": "Caxitoré", "data_ini": "2002-01-01", "data_fim": "2006-12-30", "coletado_em": "2026-11-30T16:25:09.515459+00:00", "sucesso": true, "linhas": 1825}
+{"acude_id": 3, "nome": "Caxitoré", "data_ini": "2006-12-31", "data_fim": "2011-12-29", "coletado_em": "2026-11-30T16:25:12.252091+00:00", "sucesso": true, "linhas": 1820}
+{"acude_id": 3, "nome": "Caxitoré", "data_ini": "2011-12-30", "data_fim": "2016-12-27", "coletado_em": "2026-11-30T16:25:15.277571+00:00", "sucesso": true, "linhas": 1824}
+{"acude_id": 3, "nome": "Caxitoré", "data_ini": "2016-12-28", "data_fim": "2021-12-26", "coletado_em": "2026-11-30T16:25:17.919627+00:00", "sucesso": true, "linhas": 1825}
+{"acude_id": 3, "nome": "Caxitoré", "data_ini": "2021-12-27", "data_fim": "2026-11-30", "coletado_em": "2026-11-30T16:25:20.774295+00:00", "sucesso": true, "linhas": 1797}
+{"acude_id": 4, "nome": "Cedro", "data_ini": "2002-01-01", "data_fim": "2006-12-30", "coletado_em": "2026-11-30T16:25:23.498508+00:00", "sucesso": true, "linhas": 1534}
+{"acude_id": 4, "nome": "Cedro", "data_ini": "2006-12-31", "data_fim": "2011-12-29", "coletado_em": "2026-11-30T16:25:26.012358+00:00", "sucesso": true, "linhas": 1824}
+{"acude_id": 4, "nome": "Cedro", "data_ini": "2011-12-30", "data_fim": "2016-12-27", "coletado_em": "2026-11-30T16:25:28.761457+00:00", "sucesso": true, "linhas": 1824}
+{"acude_id": 4, "nome": "Cedro", "data_ini": "2016-12-28", "data_fim": "2021-12-26", "coletado_em": "2026-11-30T16:25:31.395962+00:00", "sucesso": true, "linhas": 1823}
+{"acude_id": 4, "nome": "Cedro", "data_ini": "2021-12-27", "data_fim": "2026-11-30", "coletado_em": "2026-11-30T16:25:34.269093+00:00", "sucesso": true, "linhas": 1726}
+{"acude_id": 5, "nome": "Edson Queiroz", "data_ini": "2002-01-01", "data_fim": "2006-12-30", "coletado_em": "2026-11-30T16:25:36.775854+00:00", "sucesso": true, "linhas": 1645}
+{"acude_id": 5, "nome": "Edson Queiroz", "data_ini": "2006-12-31", "data_fim": "2011-12-29", "coletado_em": "2026-11-30T16:25:39.278376+00:00", "sucesso": true, "linhas": 1392}
+{"acude_id": 5, "nome": "Edson Queiroz", "data_ini": "2011-12-30", "data_fim": "2016-12-27", "coletado_em": "2026-11-30T16:25:41.856982+00:00", "sucesso": true, "linhas": 1820}
+{"acude_id": 5, "nome": "Edson Queiroz", "data_ini": "2016-12-28", "data_fim": "2021-12-26", "coletado_em": "2026-11-30T16:25:44.636889+00:00", "sucesso": true, "linhas": 1821}
+{"acude_id": 5, "nome": "Edson Queiroz", "data_ini": "2021-12-27", "data_fim": "2026-11-30", "coletado_em": "2026-11-30T16:25:47.574768+00:00", "sucesso": true, "linhas": 1799}
+{"acude_id": 7, "nome": "General Sampaio", "data_ini": "2002-01-01", "data_fim": "2006-12-30", "coletado_em": "2026-11-30T16:25:50.196644+00:00", "sucesso": true, "linhas": 1401}
+{"acude_id": 7, "nome": "General Sampaio", "data_ini": "2006-12-31", "data_fim": "2011-12-29", "coletado_em": "2026-11-30T16:25:52.703867+00:00", "sucesso": true, "linhas": 1815}
+{"acude_id": 7, "nome": "General Sampaio", "data_ini": "2011-12-30", "data_fim": "2016-12-27", "coletado_em": "2026-11-30T16:25:55.449041+00:00", "sucesso": true, "linhas": 1820}
+{"acude_id": 7, "nome": "General Sampaio", "data_ini": "2016-12-28", "data_fim": "2021-12-26", "coletado_em": "2026-11-30T16:25:57.935655+00:00", "sucesso": true, "linhas": 1824}
+{"acude_id": 7, "nome": "General Sampaio", "data_ini": "2021-12-27", "data_fim": "2026-11-30", "coletado_em": "2026-11-30T16:26:00.678273+00:00", "sucesso": true, "linhas": 1797}
+{"acude_id": 8, "nome": "Manoel Balbino", "data_ini": "2002-01-01", "data_fim": "2006-12-30", "coletado_em": "2026-11-30T16:26:03.326232+00:00", "sucesso": true, "linhas": 1675}
+{"acude_id": 8, "nome": "Manoel Balbino", "data_ini": "2006-12-31", "data_fim": "2011-12-29", "coletado_em": "2026-11-30T16:26:06.134029+00:00", "sucesso": true, "linhas": 1789}
+{"acude_id": 8, "nome": "Manoel Balbino", "data_ini": "2011-12-30", "data_fim": "2016-12-27", "coletado_em": "2026-11-30T16:26:09.117007+00:00", "sucesso": true, "linhas": 1825}
+{"acude_id": 8, "nome": "Manoel Balbino", "data_ini": "2016-12-28", "data_fim": "2021-12-26", "coletado_em": "2026-11-30T16:26:12.028498+00:00", "sucesso": true, "linhas": 1712}
+{"acude_id": 8, "nome": "Manoel Balbino", "data_ini": "2021-12-27", "data_fim": "2026-11-30", "coletado_em": "2026-11-30T16:26:14.769225+00:00", "sucesso": true, "linhas": 1791}
+{"acude_id": 9, "nome": "Orós", "data_ini": "2002-01-01", "data_fim": "2006-12-30", "coletado_em": "2026-11-30T16:26:17.514160+00:00", "sucesso": true, "linhas": 1662}
+{"acude_id": 9, "nome": "Orós", "data_ini": "2006-12-31", "data_fim": "2011-12-29", "coletado_em": "2026-11-30T16:26:20.136425+00:00", "sucesso": true, "linhas": 1822}
+{"acude_id": 9, "nome": "Orós", "data_ini": "2011-12-30", "data_fim": "2016-12-27", "coletado_em": "2026-11-30T16:26:22.749004+00:00", "sucesso": true, "linhas": 1819}
+{"acude_id": 9, "nome": "Orós", "data_ini": "2016-12-28", "data_fim": "2021-12-26", "coletado_em": "2026-11-30T16:26:25.381667+00:00", "sucesso": true, "linhas": 1825}
+{"acude_id": 9, "nome": "Orós", "data_ini": "2021-12-27", "data_fim": "2026-11-30", "coletado_em": "2026-11-30T16:26:27.991241+00:00", "sucesso": true, "linhas": 1800}
+{"acude_id": 10, "nome": "Patu", "data_ini": "2002-01-01", "data_fim": "2006-12-30", "coletado_em": "2026-11-30T16:26:30.623061+00:00", "sucesso": true, "linhas": 1691}
+{"acude_id": 10, "nome": "Patu", "data_ini": "2006-12-31", "data_fim": "2011-12-29", "coletado_em": "2026-11-30T16:26:33.238062+00:00", "sucesso": true, "linhas": 1824}
+{"acude_id": 10, "nome": "Patu", "data_ini": "2011-12-30", "data_fim": "2016-12-27", "coletado_em": "2026-11-30T16:26:36.023409+00:00", "sucesso": true, "linhas": 1824}
+{"acude_id": 10, "nome": "Patu", "data_ini": "2016-12-28", "data_fim": "2021-12-26", "coletado_em": "2026-11-30T16:26:38.645872+00:00", "sucesso": true, "linhas": 1815}
+{"acude_id": 10, "nome": "Patu", "data_ini": "2021-12-27", "data_fim": "2026-11-30", "coletado_em": "2026-11-30T16:26:41.372421+00:00", "sucesso": true, "linhas": 1797}
+{"acude_id": 11, "nome": "Pedras Brancas", "data_ini": "2002-01-01", "data_fim": "2006-12-30", "coletado_em": "2026-11-30T16:26:44.133969+00:00", "sucesso": true, "linhas": 1676}
+{"acude_id": 11, "nome": "Pedras Brancas", "data_ini": "2006-12-31", "data_fim": "2011-12-29", "coletado_em": "2026-11-30T16:26:46.758651+00:00", "sucesso": true, "linhas": 1825}
+{"acude_id": 11, "nome": "Pedras Brancas", "data_ini": "2011-12-30", "data_fim": "2016-12-27", "coletado_em": "2026-11-30T16:26:49.395213+00:00", "sucesso": true, "linhas": 1823}
+{"acude_id": 11, "nome": "Pedras Brancas", "data_ini": "2016-12-28", "data_fim": "2021-12-26", "coletado_em": "2026-11-30T16:26:52.000498+00:00", "sucesso": true, "linhas": 1825}
+{"acude_id": 11, "nome": "Pedras Brancas", "data_ini": "2021-12-27", "data_fim": "2026-11-30", "coletado_em": "2026-11-30T16:26:54.630812+00:00", "sucesso": true, "linhas": 1800}
+{"acude_id": 12, "nome": "Pentecoste", "data_ini": "2002-01-01", "data_fim": "2006-12-30", "coletado_em": "2026-11-30T16:26:57.262324+00:00", "sucesso": true, "linhas": 1824}
+{"acude_id": 12, "nome": "Pentecoste", "data_ini": "2006-12-31", "data_fim": "2011-12-29", "coletado_em": "2026-11-30T16:26:59.985240+00:00", "sucesso": true, "linhas": 1825}
+{"acude_id": 12, "nome": "Pentecoste", "data_ini": "2011-12-30", "data_fim": "2016-12-27", "coletado_em": "2026-11-30T16:27:02.757693+00:00", "sucesso": true, "linhas": 1825}
+{"acude_id": 12, "nome": "Pentecoste", "data_ini": "2016-12-28", "data_fim": "2021-12-26", "coletado_em": "2026-11-30T16:27:05.622360+00:00", "sucesso": true, "linhas": 1825}
+{"acude_id": 12, "nome": "Pentecoste", "data_ini": "2021-12-27", "data_fim": "2026-11-30", "coletado_em": "2026-11-30T16:27:09.075061+00:00", "sucesso": true, "linhas": 1797}
+{"acude_id": 13, "nome": "Pompeu Sobrinho", "data_ini": "2002-01-01", "data_fim": "2006-12-30", "coletado_em": "2026-11-30T16:27:11.675171+00:00", "sucesso": true, "linhas": 1387}
+{"acude_id": 13, "nome": "Pompeu Sobrinho", "data_ini": "2006-12-31", "data_fim": "2011-12-29", "coletado_em": "2026-11-30T16:27:14.164466+00:00", "sucesso": true, "linhas": 1823}
+{"acude_id": 13, "nome": "Pompeu Sobrinho", "data_ini": "2011-12-30", "data_fim": "2016-12-27", "coletado_em": "2026-11-30T16:27:16.915041+00:00", "sucesso": true, "linhas": 1825}
+{"acude_id": 13, "nome": "Pompeu Sobrinho", "data_ini": "2016-12-28", "data_fim": "2021-12-26", "coletado_em": "2026-11-30T16:27:19.539921+00:00", "sucesso": true, "linhas": 1816}
+{"acude_id": 13, "nome": "Pompeu Sobrinho", "data_ini": "2021-12-27", "data_fim": "2026-11-30", "coletado_em": "2026-11-30T16:27:22.160720+00:00", "sucesso": true, "linhas": 1798}
+{"acude_id": 14, "nome": "Prazeres", "data_ini": "2002-01-01", "data_fim": "2006-12-30", "coletado_em": "2026-11-30T16:27:24.780370+00:00", "sucesso": true, "linhas": 1760}
+{"acude_id": 14, "nome": "Prazeres", "data_ini": "2006-12-31", "data_fim": "2011-12-29", "coletado_em": "2026-11-30T16:27:27.639193+00:00", "sucesso": true, "linhas": 1769}
+{"acude_id": 14, "nome": "Prazeres", "data_ini": "2011-12-30", "data_fim": "2016-12-27", "coletado_em": "2026-11-30T16:27:30.389389+00:00", "sucesso": true, "linhas": 1804}
+{"acude_id": 14, "nome": "Prazeres", "data_ini": "2016-12-28", "data_fim": "2021-12-26", "coletado_em": "2026-11-30T16:27:33.169189+00:00", "sucesso": true, "linhas": 1737}
+{"acude_id": 14, "nome": "Prazeres", "data_ini": "2021-12-27", "data_fim": "2026-11-30", "coletado_em": "2026-11-30T16:27:35.900509+00:00", "sucesso": true, "linhas": 1797}
+{"acude_id": 15, "nome": "Quixabinha", "data_ini": "2002-01-01", "data_fim": "2006-12-30", "coletado_em": "2026-11-30T16:27:38.535473+00:00", "sucesso": true, "linhas": 791}
+{"acude_id": 15, "nome": "Quixabinha", "data_ini": "2006-12-31", "data_fim": "2011-12-29", "coletado_em": "2026-11-30T16:27:40.780929+00:00", "sucesso": true, "linhas": 1490}
+{"acude_id": 15, "nome": "Quixabinha", "data_ini": "2011-12-30", "data_fim": "2016-12-27", "coletado_em": "2026-11-30T16:27:43.383334+00:00", "sucesso": true, "linhas": 1771}
+{"acude_id": 15, "nome": "Quixabinha", "data_ini": "2016-12-28", "data_fim": "2021-12-26", "coletado_em": "2026-11-30T16:27:46.010011+00:00", "sucesso": true, "linhas": 1099}
+{"acude_id": 15, "nome": "Quixabinha", "data_ini": "2021-12-27", "data_fim": "2026-11-30", "coletado_em": "2026-11-30T16:27:48.610709+00:00", "sucesso": true, "linhas": 1765}
+{"acude_id": 16, "nome": "Quixeramobim", "data_ini": "2002-01-01", "data_fim": "2006-12-30", "coletado_em": "2026-11-30T16:27:51.239170+00:00", "sucesso": true, "linhas": 1673}
+{"acude_id": 16, "nome": "Quixeramobim", "data_ini": "2006-12-31", "data_fim": "2011-12-29", "coletado_em": "2026-11-30T16:27:53.865645+00:00", "sucesso": true, "linhas": 1824}
+{"acude_id": 16, "nome": "Quixeramobim", "data_ini": "2011-12-30", "data_fim": "2016-12-27", "coletado_em": "2026-11-30T16:27:56.607211+00:00", "sucesso": true, "linhas": 1825}
+{"acude_id": 16, "nome": "Quixeramobim", "data_ini": "2016-12-28", "data_fim": "2021-12-26", "coletado_em": "2026-11-30T16:27:59.230618+00:00", "sucesso": true, "linhas": 1824}
+{"acude_id": 16, "nome": "Quixeramobim", "data_ini": "2021-12-27", "data_fim": "2026-11-30", "coletado_em": "2026-11-30T16:28:01.997273+00:00", "sucesso": true, "linhas": 1799}
+{"acude_id": 17, "nome": "Riacho do Sangue", "data_ini": "2002-01-01", "data_fim": "2006-12-30", "coletado_em": "2026-11-30T16:28:04.625025+00:00", "sucesso": true, "linhas": 1627}
+{"acude_id": 17, "nome": "Riacho do Sangue", "data_ini": "2006-12-31", "data_fim": "2011-12-29", "coletado_em": "2026-11-30T16:28:07.244090+00:00", "sucesso": true, "linhas": 1802}
+{"acude_id": 17, "nome": "Riacho do Sangue", "data_ini": "2011-12-30", "data_fim": "2016-12-27", "coletado_em": "2026-11-30T16:28:09.869585+00:00", "sucesso": true, "linhas": 1821}
+{"acude_id": 17, "nome": "Riacho do Sangue", "data_ini": "2016-12-28", "data_fim": "2021-12-26", "coletado_em": "2026-11-30T16:28:12.492800+00:00", "sucesso": true, "linhas": 1617}
+{"acude_id": 17, "nome": "Riacho do Sangue", "data_ini": "2021-12-27", "data_fim": "2026-11-30", "coletado_em": "2026-11-30T16:28:14.949465+00:00", "sucesso": true, "linhas": 1800}
+{"acude_id": 18, "nome": "Salão", "data_ini": "2002-01-01", "data_fim": "2006-12-30", "coletado_em": "2026-11-30T16:28:17.565320+00:00", "sucesso": true, "linhas": 1038}
+{"acude_id": 18, "nome": "Salão", "data_ini": "2006-12-31", "data_fim": "2011-12-29", "coletado_em": "2026-11-30T16:28:19.982567+00:00", "sucesso": true, "linhas": 1686}
+{"acude_id": 18, "nome": "Salão", "data_ini": "2011-12-30", "data_fim": "2016-12-27", "coletado_em": "2026-11-30T16:28:22.454431+00:00", "sucesso": true, "linhas": 1819}
+{"acude_id": 18, "nome": "Salão", "data_ini": "2016-12-28", "data_fim": "2021-12-26", "coletado_em": "2026-11-30T16:28:25.073702+00:00", "sucesso": true, "linhas": 1825}
+{"acude_id": 18, "nome": "Salão", "data_ini": "2021-12-27", "data_fim": "2026-11-30", "coletado_em": "2026-11-30T16:28:27.809725+00:00", "sucesso": true, "linhas": 1797}
+{"acude_id": 19, "nome": "Santo Antônio de Russas", "data_ini": "2002-01-01", "data_fim": "2006-12-30", "coletado_em": "2026-11-30T16:28:30.466255+00:00", "sucesso": true, "linhas": 1610}
+{"acude_id": 19, "nome": "Santo Antônio de Russas", "data_ini": "2006-12-31", "data_fim": "2011-12-29", "coletado_em": "2026-11-30T16:28:33.062567+00:00", "sucesso": true, "linhas": 1800}
+{"acude_id": 19, "nome": "Santo Antônio de Russas", "data_ini": "2011-12-30", "data_fim": "2016-12-27", "coletado_em": "2026-11-30T16:28:35.569057+00:00", "sucesso": true, "linhas": 1825}
+{"acude_id": 19, "nome": "Santo Antônio de Russas", "data_ini": "2016-12-28", "data_fim": "2021-12-26", "coletado_em": "2026-11-30T16:28:38.176541+00:00", "sucesso": true, "linhas": 1753}
+{"acude_id": 19, "nome": "Santo Antônio de Russas", "data_ini": "2021-12-27", "data_fim": "2026-11-30", "coletado_em": "2026-11-30T16:28:40.811188+00:00", "sucesso": true, "linhas": 1799}
+{"acude_id": 20, "nome": "São Mateus", "data_ini": "2002-01-01", "data_fim": "2006-12-30", "coletado_em": "2026-11-30T16:28:43.427322+00:00", "sucesso": true, "linhas": 1285}
+{"acude_id": 20, "nome": "São Mateus", "data_ini": "2006-12-31", "data_fim": "2011-12-29", "coletado_em": "2026-11-30T16:28:45.885052+00:00", "sucesso": true, "linhas": 1590}
+{"acude_id": 20, "nome": "São Mateus", "data_ini": "2011-12-30", "data_fim": "2016-12-27", "coletado_em": "2026-11-30T16:28:48.380524+00:00", "sucesso": true, "linhas": 1773}
+{"acude_id": 20, "nome": "São Mateus", "data_ini": "2016-12-28", "data_fim": "2021-12-26", "coletado_em": "2026-11-30T16:28:51.010167+00:00", "sucesso": true, "linhas": 1803}
+{"acude_id": 20, "nome": "São Mateus", "data_ini": "2021-12-27", "data_fim": "2026-11-30", "coletado_em": "2026-11-30T16:28:53.750743+00:00", "sucesso": true, "linhas": 1797}
+{"fonte": "funceme", "produto": "regioes", "ano": 2002, "mes": 1, "coletado_em": "2026-11-30T16:28:47.340851+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2002, "mes": 2, "coletado_em": "2026-11-30T16:28:49.426410+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2002, "mes": 3, "coletado_em": "2026-11-30T16:28:51.358101+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2002, "mes": 4, "coletado_em": "2026-11-30T16:28:53.284477+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2002, "mes": 5, "coletado_em": "2026-11-30T16:28:55.261425+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2002, "mes": 6, "coletado_em": "2026-11-30T16:28:57.222696+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2002, "mes": 7, "coletado_em": "2026-11-30T16:28:59.197446+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2002, "mes": 8, "coletado_em": "2026-11-30T16:29:01.142871+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2002, "mes": 9, "coletado_em": "2026-11-30T16:29:03.111425+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2002, "mes": 10, "coletado_em": "2026-11-30T16:29:05.092150+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2002, "mes": 11, "coletado_em": "2026-11-30T16:29:07.404849+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2002, "mes": 12, "coletado_em": "2026-11-30T16:29:09.412740+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2003, "mes": 1, "coletado_em": "2026-11-30T16:29:11.379820+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2003, "mes": 2, "coletado_em": "2026-11-30T16:29:13.319467+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2003, "mes": 3, "coletado_em": "2026-11-30T16:29:15.402766+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2003, "mes": 4, "coletado_em": "2026-11-30T16:29:17.398840+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2003, "mes": 5, "coletado_em": "2026-11-30T16:29:19.401098+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2003, "mes": 6, "coletado_em": "2026-11-30T16:29:21.385624+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2003, "mes": 7, "coletado_em": "2026-11-30T16:29:23.337184+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2003, "mes": 8, "coletado_em": "2026-11-30T16:29:25.362945+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2003, "mes": 9, "coletado_em": "2026-11-30T16:29:27.360922+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2003, "mes": 10, "coletado_em": "2026-11-30T16:29:29.336615+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2003, "mes": 11, "coletado_em": "2026-11-30T16:29:31.311839+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2003, "mes": 12, "coletado_em": "2026-11-30T16:29:33.245919+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2004, "mes": 1, "coletado_em": "2026-11-30T16:29:35.204120+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2004, "mes": 2, "coletado_em": "2026-11-30T16:29:37.197940+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2004, "mes": 3, "coletado_em": "2026-11-30T16:29:39.190715+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2004, "mes": 4, "coletado_em": "2026-11-30T16:29:41.125892+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2004, "mes": 5, "coletado_em": "2026-11-30T16:29:43.090927+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2004, "mes": 6, "coletado_em": "2026-11-30T16:29:45.081927+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2004, "mes": 7, "coletado_em": "2026-11-30T16:29:47.047578+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2004, "mes": 8, "coletado_em": "2026-11-30T16:29:48.982448+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2004, "mes": 9, "coletado_em": "2026-11-30T16:29:51.050790+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2004, "mes": 10, "coletado_em": "2026-11-30T16:29:53.047172+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2004, "mes": 11, "coletado_em": "2026-11-30T16:29:55.026333+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2004, "mes": 12, "coletado_em": "2026-11-30T16:29:56.989939+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2005, "mes": 1, "coletado_em": "2026-11-30T16:29:58.920556+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2005, "mes": 2, "coletado_em": "2026-11-30T16:30:01.013919+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2005, "mes": 3, "coletado_em": "2026-11-30T16:30:03.008953+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2005, "mes": 4, "coletado_em": "2026-11-30T16:30:04.995933+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2005, "mes": 5, "coletado_em": "2026-11-30T16:30:09.927273+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2005, "mes": 6, "coletado_em": "2026-11-30T16:30:14.952521+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2005, "mes": 7, "coletado_em": "2026-11-30T16:30:25.380499+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2005, "mes": 8, "coletado_em": "2026-11-30T16:30:31.018412+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2005, "mes": 9, "coletado_em": "2026-11-30T16:30:34.035631+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2005, "mes": 10, "coletado_em": "2026-11-30T16:30:45.869439+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2005, "mes": 11, "coletado_em": "2026-11-30T16:30:48.425335+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2005, "mes": 12, "coletado_em": "2026-11-30T16:30:50.819968+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2006, "mes": 1, "coletado_em": "2026-11-30T16:31:03.450678+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2006, "mes": 2, "coletado_em": "2026-11-30T16:31:07.595756+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2006, "mes": 3, "coletado_em": "2026-11-30T16:31:10.742149+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2006, "mes": 4, "coletado_em": "2026-11-30T16:31:16.152846+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2006, "mes": 5, "coletado_em": "2026-11-30T16:31:19.209935+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2006, "mes": 6, "coletado_em": "2026-11-30T16:31:21.225390+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2006, "mes": 7, "coletado_em": "2026-11-30T16:31:26.312329+00:00", "sucesso": true, "linhas": 12}
+{"fonte": "funceme", "produto": "regioes", "ano": 2006, "mes": 8, "coletado_em": "2026-11-30T16:31:29.670925+00:00", "sucesso": true, "linhas": 12}
+{"acude_id": 21, "nome": "São Pedro Timbaúba", "data_ini": "2002-01-01", "data_fim": "2006-12-30", "coletado_em": "2026-11-30T16:28:56.389397+00:00", "sucesso": true, "linhas": 1734}
+{"acude_id": 21, "nome": "São Pedro Timbaúba", "data_ini": "2006-12-31", "data_fim": "2011-12-29", "coletado_em": "2026-11-30T16:28:59.147861+00:00", "sucesso": true, "linhas": 1768}
+{"acude_id": 21, "nome": "São Pedro Timbaúba", "data_ini": "2011-12-30", "data_fim": "2016-12-27", "coletado_em": "2026-11-30T16:29:01.768363+00:00", "sucesso": true, "linhas": 1824}
+{"acude_id": 21, "nome": "São Pedro Timbaúba", "data_ini": "2016-12-28", "data_fim": "2021-12-26", "coletado_em": "2026-11-30T16:29:04.580650+00:00", "sucesso": true, "linhas": 1821}
+{"acude_id": 21, "nome": "São Pedro Timbaúba", "data_ini": "2021-12-27", "data_fim": "2026-11-30", "coletado_em": "2026-11-30T16:29:08.191339+00:00", "sucesso": true, "linhas": 1794}
+{"acude_id": 22, "nome": "Sobral", "data_ini": "2002-01-01", "data_fim": "2006-12-30", "coletado_em": "2026-11-30T16:29:10.683024+00:00", "sucesso": true, "linhas": 1448}
+{"acude_id": 22, "nome": "Sobral", "data_ini": "2006-12-31", "data_fim": "2011-12-29", "coletado_em": "2026-11-30T16:29:13.156641+00:00", "sucesso": true, "linhas": 1423}
+{"acude_id": 22, "nome": "Sobral", "data_ini": "2011-12-30", "data_fim": "2016-12-27", "coletado_em": "2026-11-30T16:29:15.783633+00:00", "sucesso": true, "linhas": 1825}
+{"acude_id": 22, "nome": "Sobral", "data_ini": "2016-12-28", "data_fim": "2021-12-26", "coletado_em": "2026-11-30T16:29:18.547899+00:00", "sucesso": true, "linhas": 1822}
+{"acude_id": 22, "nome": "Sobral", "data_ini": "2021-12-27", "data_fim": "2026-11-30", "coletado_em": "2026-11-30T16:29:21.174744+00:00", "sucesso": true, "linhas": 1784}
+{"acude_id": 23, "nome": "Thomás Osterne", "data_ini": "2002-01-01", "data_fim": "2006-12-30", "coletado_em": "2026-11-30T16:29:23.911910+00:00", "sucesso": true, "linhas": 1716}
+{"acude_id": 23, "nome": "Thomás Osterne", "data_ini": "2006-12-31", "data_fim": "2011-12-29", "coletado_em": "2026-11-30T16:29:26.419495+00:00", "sucesso": true, "linhas": 1557}
+{"acude_id": 23, "nome": "Thomás Osterne", "data_ini": "2011-12-30", "data_fim": "2016-12-27", "coletado_em": "2026-11-30T16:29:30.332462+00:00", "sucesso": true, "linhas": 1750}
+{"acude_id": 23, "nome": "Thomás Osterne", "data_ini": "2016-12-28", "data_fim": "2021-12-26", "coletado_em": "2026-11-30T16:29:33.053091+00:00", "sucesso": true, "linhas": 1824}
+{"acude_id": 23, "nome": "Thomás Osterne", "data_ini": "2021-12-27", "data_fim": "2026-11-30", "coletado_em": "2026-11-30T16:29:35.690431+00:00", "sucesso": true, "linhas": 1682}
+{"acude_id": 24, "nome": "Trici", "data_ini": "2002-01-01", "data_fim": "2006-12-30", "coletado_em": "2026-11-30T16:29:38.188284+00:00", "sucesso": true, "linhas": 1825}
+{"acude_id": 24, "nome": "Trici", "data_ini": "2006-12-31", "data_fim": "2011-12-29", "coletado_em": "2026-11-30T16:29:40.829247+00:00", "sucesso": true, "linhas": 1723}
+{"acude_id": 24, "nome": "Trici", "data_ini": "2011-12-30", "data_fim": "2016-12-27", "coletado_em": "2026-11-30T16:29:43.467424+00:00", "sucesso": true, "linhas": 1817}
+{"acude_id": 24, "nome": "Trici", "data_ini": "2016-12-28", "data_fim": "2021-12-26", "coletado_em": "2026-11-30T16:29:46.201748+00:00", "sucesso": true, "linhas": 1807}
+{"acude_id": 24, "nome": "Trici", "data_ini": "2021-12-27", "data_fim": "2026-11-30", "coletado_em": "2026-11-30T16:29:48.959807+00:00", "sucesso": true, "linhas": 1743}
+{"acude_id": 26, "nome": "Nova Floresta", "data_ini": "2002-01-01", "data_fim": "2006-12-30", "coletado_em": "2026-11-30T16:29:51.581057+00:00", "sucesso": true, "linhas": 1727}
+{"acude_id": 26, "nome": "Nova Floresta", "data_ini": "2006-12-31", "data_fim": "2011-12-29", "coletado_em": "2026-11-30T16:29:54.076026+00:00", "sucesso": true, "linhas": 1780}
+{"acude_id": 26, "nome": "Nova Floresta", "data_ini": "2011-12-30", "data_fim": "2016-12-27", "coletado_em": "2026-11-30T16:29:56.818956+00:00", "sucesso": true, "linhas": 1825}
+{"acude_id": 26, "nome": "Nova Floresta", "data_ini": "2016-12-28", "data_fim": "2021-12-26", "coletado_em": "2026-11-30T16:29:59.443538+00:00", "sucesso": true, "linhas": 1819}
+{"acude_id": 26, "nome": "Nova Floresta", "data_ini": "2021-12-27", "data_fim": "2026-11-30", "coletado_em": "2026-11-30T16:30:02.066632+00:00", "sucesso": true, "linhas": 1800}
+{"acude_id": 27, "nome": "Poço da Pedra", "data_ini": "2002-01-01", "data_fim": "2006-12-30", "coletado_em": "2026-11-30T16:30:04.821904+00:00", "sucesso": true, "linhas": 1044}
+{"acude_id": 27, "nome": "Poço da Pedra", "data_ini": "2006-12-31", "data_fim": "2011-12-29", "coletado_em": "2026-11-30T16:30:07.426187+00:00", "sucesso": true, "linhas": 1823}
+{"acude_id": 27, "nome": "Poço da Pedra", "data_ini": "2011-12-30", "data_fim": "2016-12-27", "coletado_em": "2026-11-30T16:30:11.506389+00:00", "sucesso": true, "linhas": 1822}
+{"acude_id": 27, "nome": "Poço da Pedra", "data_ini": "2016-12-28", "data_fim": "2021-12-26", "coletado_em": "2026-11-30T16:30:15.539066+00:00", "sucesso": true, "linhas": 1825}
+{"acude_id": 27, "nome": "Poço da Pedra", "data_ini": "2021-12-27", "data_fim": "2026-11-30", "coletado_em": "2026-11-30T16:30:18.156883+00:00", "sucesso": true, "linhas": 1799}
+{"acude_id": 28, "nome": "Joaquim Távora", "data_ini": "2002-01-01", "data_fim": "2006-12-30", "coletado_em": "2026-11-30T16:30:25.252848+00:00", "sucesso": true, "linhas": 1077}
+{"acude_id": 28, "nome": "Joaquim Távora", "data_ini": "2006-12-31", "data_fim": "2011-12-29", "coletado_em": "2026-11-30T16:30:36.291606+00:00", "sucesso": true, "linhas": 1734}
+{"acude_id": 28, "nome": "Joaquim Távora", "data_ini": "2011-12-30", "data_fim": "2016-12-27", "coletado_em": "2026-11-30T16:30:43.481187+00:00", "sucesso": true, "linhas": 1822}
+{"acude_id": 28, "nome": "Joaquim Távora", "data_ini": "2016-12-28", "data_fim": "2021-12-26", "coletado_em": "2026-11-30T16:30:48.558164+00:00", "sucesso": true, "linhas": 1824}
+{"acude_id": 28, "nome": "Joaquim Távora", "data_ini": "2021-12-27", "data_fim": "2026-11-30", "coletado_em": "2026-11-30T16:30:52.111760+00:00", "sucesso": true, "linhas": 1797}
+{"acude_id": 30, "nome": "Ema", "data_ini": "2002-01-01", "data_fim": "2006-12-30", "coletado_em": "2026-11-30T16:30:57.128015+00:00", "sucesso": true, "linhas": 1656}
+{"acude_id": 30, "nome": "Ema", "data_ini": "2006-12-31", "data_fim": "2011-12-29", "coletado_em": "2026-11-30T16:30:59.614973+00:00", "sucesso": true, "linhas": 1822}
+{"acude_id": 30, "nome": "Ema", "data_ini": "2011-12-30", "data_fim": "2016-12-27", "coletado_em": "2026-11-30T16:31:03.000504+00:00", "sucesso": true, "linhas": 1825}
+{"acude_id": 30, "nome": "Ema", "data_ini": "2016-12-28", "data_fim": "2021-12-26", "coletado_em": "2026-11-30T16:31:05.747265+00:00", "sucesso": true, "linhas": 1820}
+{"acude_id": 30, "nome": "Ema", "data_ini": "2021-12-27", "data_fim": "2026-11-30", "coletado_em": "2026-11-30T16:31:10.074504+00:00", "sucesso": true, "linhas": 1799}
+{"acude_id": 31, "nome": "Araras", "data_ini": "2002-01-01", "data_fim": "2006-12-30", "coletado_em": "2026-11-30T16:31:14.261954+00:00", "sucesso": true, "linhas": 1703}
+{"acude_id": 31, "nome": "Araras", "data_ini": "2006-12-31", "data_fim": "2011-12-29", "coletado_em": "2026-11-30T16:31:17.169735+00:00", "sucesso": true, "linhas": 1761}
+{"acude_id": 31, "nome": "Araras", "data_ini": "2011-12-30", "data_fim": "2016-12-27", "coletado_em": "2026-11-30T16:31:20.038857+00:00", "sucesso": true, "linhas": 1825}
+{"acude_id": 31, "nome": "Araras", "data_ini": "2016-12-28", "data_fim": "2021-12-26", "coletado_em": "2026-11-30T16:31:23.169716+00:00", "sucesso": true, "linhas": 1825}
+{"acude_id": 31, "nome": "Araras", "data_ini": "2021-12-27", "data_fim": "2026-11-30", "coletado_em": "2026-11-30T16:31:26.192476+00:00", "sucesso": true, "linhas": 1800}
+{"acude_id": 32, "nome": "Adauto Bezerra", "data_ini": "2002-01-01", "data_fim": "2006-12-30", "coletado_em": "2026-11-30T16:31:33.005832+00:00", "sucesso": true, "linhas": 1074}
+{"acude_id": 32, "nome": "Adauto Bezerra", "data_ini": "2006-12-31", "data_fim": "2011-12-29", "coletado_em": "2026-11-30T16:31:35.632121+00:00", "sucesso": true, "linhas": 1814}

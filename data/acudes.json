@@ -1,0 +1,1298 @@
+[
+  {
+    "id": 1,
+    "nome": "Acaraú Mirim",
+    "municipio": "Massape",
+    "bacia": "Acaraú",
+    "capacidade_hm3": 36.72,
+    "latitude": -3.5058917892,
+    "longitude": -40.278364501
+  },
+  {
+    "id": 2,
+    "nome": "Banabuiú",
+    "municipio": "Banabuiu",
+    "bacia": "Banabuiú",
+    "capacidade_hm3": 1534.0,
+    "latitude": -5.32859467909,
+    "longitude": -38.9223710722
+  },
+  {
+    "id": 3,
+    "nome": "Caxitoré",
+    "municipio": "Umirim",
+    "bacia": "Curu",
+    "capacidade_hm3": 202.0,
+    "latitude": -3.74191444021,
+    "longitude": -39.3553731239
+  },
+  {
+    "id": 4,
+    "nome": "Cedro",
+    "municipio": "Quixada",
+    "bacia": "Banabuiú",
+    "capacidade_hm3": 126.0,
+    "latitude": -4.97772872522,
+    "longitude": -39.0631731394
+  },
+  {
+    "id": 5,
+    "nome": "Edson Queiroz",
+    "municipio": "Santa Quiteria",
+    "bacia": "Acaraú",
+    "capacidade_hm3": 253.25,
+    "latitude": -4.21537241249,
+    "longitude": -40.0665698637
+  },
+  {
+    "id": 7,
+    "nome": "General Sampaio",
+    "municipio": "General Sampaio",
+    "bacia": "Curu",
+    "capacidade_hm3": 322.2,
+    "latitude": -4.06243387754,
+    "longitude": -39.4537367839
+  },
+  {
+    "id": 8,
+    "nome": "Manoel Balbino",
+    "municipio": "Juazeiro Do Norte",
+    "bacia": "Salgado",
+    "capacidade_hm3": 37.18,
+    "latitude": -7.10729145731,
+    "longitude": -39.3292996457
+  },
+  {
+    "id": 9,
+    "nome": "Orós",
+    "municipio": "Oros",
+    "bacia": "Alto Jaguaribe",
+    "capacidade_hm3": 1752.36,
+    "latitude": -6.2381264298,
+    "longitude": -38.9250093577
+  },
+  {
+    "id": 10,
+    "nome": "Patu",
+    "municipio": "Senador Pompeu",
+    "bacia": "Banabuiú",
+    "capacidade_hm3": 65.1,
+    "latitude": -5.58186998208,
+    "longitude": -39.4023005082
+  },
+  {
+    "id": 11,
+    "nome": "Pedras Brancas",
+    "municipio": "Quixada",
+    "bacia": "Banabuiú",
+    "capacidade_hm3": 456.0,
+    "latitude": -5.14985135743,
+    "longitude": -38.8777544386
+  },
+  {
+    "id": 12,
+    "nome": "Pentecoste",
+    "municipio": "Pentecoste",
+    "bacia": "Curu",
+    "capacidade_hm3": 360.0,
+    "latitude": -3.80330004105,
+    "longitude": -39.2616481781
+  },
+  {
+    "id": 13,
+    "nome": "Pompeu Sobrinho",
+    "municipio": "Choro",
+    "bacia": "Metropolitana",
+    "capacidade_hm3": 142.37,
+    "latitude": -4.83834625589,
+    "longitude": -39.1409573634
+  },
+  {
+    "id": 14,
+    "nome": "Prazeres",
+    "municipio": "Barro",
+    "bacia": "Salgado",
+    "capacidade_hm3": 32.5,
+    "latitude": -7.10901972051,
+    "longitude": -38.6829425533
+  },
+  {
+    "id": 15,
+    "nome": "Quixabinha",
+    "municipio": "Mauriti",
+    "bacia": "Salgado",
+    "capacidade_hm3": 31.78,
+    "latitude": -7.501992,
+    "longitude": -38.747302
+  },
+  {
+    "id": 16,
+    "nome": "Quixeramobim",
+    "municipio": "Quixeramobim",
+    "bacia": "Banabuiú",
+    "capacidade_hm3": 7.89,
+    "latitude": -5.19828377485,
+    "longitude": -39.3127774588
+  },
+  {
+    "id": 17,
+    "nome": "Riacho do Sangue",
+    "municipio": "Solonopole",
+    "bacia": "Médio Jaguaribe",
+    "capacidade_hm3": 67.47,
+    "latitude": -5.69373683323,
+    "longitude": -38.9506399185
+  },
+  {
+    "id": 18,
+    "nome": "Salão",
+    "municipio": "Caninde",
+    "bacia": "Curu",
+    "capacidade_hm3": 6.04,
+    "latitude": -4.4069701,
+    "longitude": -39.3111742
+  },
+  {
+    "id": 19,
+    "nome": "Santo Antônio de Russas",
+    "municipio": "Russas",
+    "bacia": "Baixo Jaguaribe",
+    "capacidade_hm3": 25.05,
+    "latitude": -4.85195462398,
+    "longitude": -38.1657398571
+  },
+  {
+    "id": 20,
+    "nome": "São Mateus",
+    "municipio": "Caninde",
+    "bacia": "Curu",
+    "capacidade_hm3": 10.33,
+    "latitude": -4.37069635174,
+    "longitude": -39.3158692024
+  },
+  {
+    "id": 21,
+    "nome": "São Pedro Timbaúba",
+    "municipio": "Miraima",
+    "bacia": "Litoral",
+    "capacidade_hm3": 15.79,
+    "latitude": -3.57161761888,
+    "longitude": -39.9725210698
+  },
+  {
+    "id": 22,
+    "nome": "Sobral",
+    "municipio": "Sobral",
+    "bacia": "Acaraú",
+    "capacidade_hm3": 4.27,
+    "latitude": -3.65705,
+    "longitude": -40.365556
+  },
+  {
+    "id": 23,
+    "nome": "Thomás Osterne",
+    "municipio": "Crato",
+    "bacia": "Salgado",
+    "capacidade_hm3": 28.78,
+    "latitude": -7.09077807818,
+    "longitude": -39.4869088371
+  },
+  {
+    "id": 24,
+    "nome": "Trici",
+    "municipio": "Taua",
+    "bacia": "Alto Jaguaribe",
+    "capacidade_hm3": 12.55,
+    "latitude": -5.91533033329,
+    "longitude": -40.413943243
+  },
+  {
+    "id": 26,
+    "nome": "Nova Floresta",
+    "municipio": "Jaguaribe",
+    "bacia": "Médio Jaguaribe",
+    "capacidade_hm3": 5.19,
+    "latitude": -5.949263,
+    "longitude": -38.907803
+  },
+  {
+    "id": 27,
+    "nome": "Poço da Pedra",
+    "municipio": "Campos Sales",
+    "bacia": "Alto Jaguaribe",
+    "capacidade_hm3": 40.29,
+    "latitude": -6.98372899185,
+    "longitude": -40.3559822646
+  },
+  {
+    "id": 28,
+    "nome": "Joaquim Távora",
+    "municipio": "Jaguaribe",
+    "bacia": "Médio Jaguaribe",
+    "capacidade_hm3": 26.77,
+    "latitude": -5.94905457118,
+    "longitude": -38.8304650715
+  },
+  {
+    "id": 30,
+    "nome": "Ema",
+    "municipio": "Iracema",
+    "bacia": "Médio Jaguaribe",
+    "capacidade_hm3": 10.39,
+    "latitude": -5.77632884496,
+    "longitude": -38.3449743134
+  },
+  {
+    "id": 31,
+    "nome": "Araras",
+    "municipio": "Varjota",
+    "bacia": "Acaraú",
+    "capacidade_hm3": 859.53,
+    "latitude": -4.20951501641,
+    "longitude": -40.4485984244
+  },
+  {
+    "id": 32,
+    "nome": "Adauto Bezerra",
+    "municipio": "Pereiro",
+    "bacia": "Médio Jaguaribe",
+    "capacidade_hm3": 4.79,
+    "latitude": -6.037778,
+    "longitude": -38.447193
+  },
+  {
+    "id": 33,
+    "nome": "Capitão Mor",
+    "municipio": "Pedra Branca",
+    "bacia": "Banabuiú",
+    "capacidade_hm3": 6.0,
+    "latitude": -5.626210128,
+    "longitude": -39.99916198
+  },
+  {
+    "id": 34,
+    "nome": "Cupim",
+    "municipio": "Independencia",
+    "bacia": "Sertões de Crateús",
+    "capacidade_hm3": 6.59,
+    "latitude": -5.3933069733739,
+    "longitude": -40.301177404304
+  },
+  {
+    "id": 36,
+    "nome": "Gomes",
+    "municipio": "Mauriti",
+    "bacia": "Salgado",
+    "capacidade_hm3": 2.39,
+    "latitude": -7.481016,
+    "longitude": -38.73024
+  },
+  {
+    "id": 39,
+    "nome": "São José I",
+    "municipio": "Boa Viagem",
+    "bacia": "Banabuiú",
+    "capacidade_hm3": 2.24,
+    "latitude": -5.195816,
+    "longitude": -39.601225
+  },
+  {
+    "id": 45,
+    "nome": "Amanary",
+    "municipio": "Maranguape",
+    "bacia": "Metropolitana",
+    "capacidade_hm3": 9.34,
+    "latitude": -4.01262168678,
+    "longitude": -38.8837233213
+  },
+  {
+    "id": 47,
+    "nome": "Atalho",
+    "municipio": "Brejo Santo",
+    "bacia": "Salgado",
+    "capacidade_hm3": 72.55,
+    "latitude": -7.641854,
+    "longitude": -38.894554
+  },
+  {
+    "id": 49,
+    "nome": "Ayres de Sousa",
+    "municipio": "Sobral",
+    "bacia": "Acaraú",
+    "capacidade_hm3": 96.8,
+    "latitude": -3.77962049329,
+    "longitude": -40.4978967562
+  },
+  {
+    "id": 50,
+    "nome": "Santo Antônio de Aracatiaçu",
+    "municipio": "Sobral",
+    "bacia": "Litoral",
+    "capacidade_hm3": 28.67,
+    "latitude": -3.88220245137,
+    "longitude": -40.0124731184
+  },
+  {
+    "id": 51,
+    "nome": "Forquilha",
+    "municipio": "Forquilha",
+    "bacia": "Acaraú",
+    "capacidade_hm3": 50.13,
+    "latitude": -3.79604357192,
+    "longitude": -40.2535632298
+  },
+  {
+    "id": 52,
+    "nome": "Jaburu II",
+    "municipio": "Independencia",
+    "bacia": "Sertões de Crateús",
+    "capacidade_hm3": 75.31,
+    "latitude": -5.41692977208,
+    "longitude": -40.4790214295
+  },
+  {
+    "id": 53,
+    "nome": "Carnaubal",
+    "municipio": "Crateus",
+    "bacia": "Sertões de Crateús",
+    "capacidade_hm3": 46.62,
+    "latitude": -5.28008132502,
+    "longitude": -40.668200617
+  },
+  {
+    "id": 54,
+    "nome": "Realejo",
+    "municipio": "Crateus",
+    "bacia": "Sertões de Crateús",
+    "capacidade_hm3": 31.47,
+    "latitude": -5.260969,
+    "longitude": -40.806474
+  },
+  {
+    "id": 56,
+    "nome": "Patos",
+    "municipio": "Sobral",
+    "bacia": "Litoral",
+    "capacidade_hm3": 7.55,
+    "latitude": -3.761444,
+    "longitude": -40.036497
+  },
+  {
+    "id": 58,
+    "nome": "Tucunduba",
+    "municipio": "Senador Sa",
+    "bacia": "Coreaú",
+    "capacidade_hm3": 39.37,
+    "latitude": -3.17959092544,
+    "longitude": -40.4458464533
+  },
+  {
+    "id": 59,
+    "nome": "Farias de Sousa",
+    "municipio": "Nova Russas",
+    "bacia": "Acaraú",
+    "capacidade_hm3": 11.77,
+    "latitude": -4.76698183204,
+    "longitude": -40.5824805724
+  },
+  {
+    "id": 60,
+    "nome": "Diamante",
+    "municipio": "Coreau",
+    "bacia": "Coreaú",
+    "capacidade_hm3": 13.05,
+    "latitude": -3.59921740221,
+    "longitude": -40.8636571293
+  },
+  {
+    "id": 61,
+    "nome": "Mundaú",
+    "municipio": "Uruburetama",
+    "bacia": "Litoral",
+    "capacidade_hm3": 21.3,
+    "latitude": -3.633621,
+    "longitude": -39.516132
+  },
+  {
+    "id": 62,
+    "nome": "Premuoca",
+    "municipio": "Uruoca",
+    "bacia": "Coreaú",
+    "capacidade_hm3": 5.2,
+    "latitude": -3.31937079269,
+    "longitude": -40.554447325
+  },
+  {
+    "id": 63,
+    "nome": "Lima Campos",
+    "municipio": "Ico",
+    "bacia": "Salgado",
+    "capacidade_hm3": 51.17,
+    "latitude": -6.402325,
+    "longitude": -38.956848
+  },
+  {
+    "id": 65,
+    "nome": "Carão",
+    "municipio": "Tamboril",
+    "bacia": "Acaraú",
+    "capacidade_hm3": 18.86,
+    "latitude": -4.81667052184,
+    "longitude": -40.361733153
+  },
+  {
+    "id": 66,
+    "nome": "Sucesso",
+    "municipio": "Tamboril",
+    "bacia": "Sertões de Crateús",
+    "capacidade_hm3": 7.13,
+    "latitude": -4.9552218928,
+    "longitude": -40.5240408341
+  },
+  {
+    "id": 67,
+    "nome": "Poço do Barro",
+    "municipio": "Morada Nova",
+    "bacia": "Banabuiú",
+    "capacidade_hm3": 52.0,
+    "latitude": -5.38257288767,
+    "longitude": -38.4595984652
+  },
+  {
+    "id": 68,
+    "nome": "Quincoé",
+    "municipio": "Acopiara",
+    "bacia": "Alto Jaguaribe",
+    "capacidade_hm3": 4.73,
+    "latitude": -6.084822,
+    "longitude": -39.454306
+  },
+  {
+    "id": 69,
+    "nome": "Jaburu I",
+    "municipio": "Ubajara",
+    "bacia": "Serra da Ibiapaba",
+    "capacidade_hm3": 141.0,
+    "latitude": -3.86508767029,
+    "longitude": -41.1133035668
+  },
+  {
+    "id": 70,
+    "nome": "Várzea da Volta",
+    "municipio": "Moraujo",
+    "bacia": "Coreaú",
+    "capacidade_hm3": 12.5,
+    "latitude": -3.50214320968,
+    "longitude": -40.6146865971
+  },
+  {
+    "id": 74,
+    "nome": "Canafístula",
+    "municipio": "Iracema",
+    "bacia": "Médio Jaguaribe",
+    "capacidade_hm3": 11.86,
+    "latitude": -5.86834198717,
+    "longitude": -38.3179973854
+  },
+  {
+    "id": 75,
+    "nome": "Tatajuba",
+    "municipio": "Ico",
+    "bacia": "Salgado",
+    "capacidade_hm3": 2.72,
+    "latitude": -6.415912,
+    "longitude": -39.08259
+  },
+  {
+    "id": 77,
+    "nome": "Frios",
+    "municipio": "Umirim",
+    "bacia": "Curu",
+    "capacidade_hm3": 33.02,
+    "latitude": -3.69046238001,
+    "longitude": -39.295427951
+  },
+  {
+    "id": 78,
+    "nome": "Acarape do Meio",
+    "municipio": "Redencao",
+    "bacia": "Metropolitana",
+    "capacidade_hm3": 29.28,
+    "latitude": -4.19354599542,
+    "longitude": -38.7993848299
+  },
+  {
+    "id": 79,
+    "nome": "Quandú",
+    "municipio": "Itapipoca",
+    "bacia": "Litoral",
+    "capacidade_hm3": 2.45,
+    "latitude": -3.573526,
+    "longitude": -39.629007
+  },
+  {
+    "id": 80,
+    "nome": "Pacajus",
+    "municipio": "Pacajus",
+    "bacia": "Metropolitana",
+    "capacidade_hm3": 254.95,
+    "latitude": -4.22225681679,
+    "longitude": -38.3838534079
+  },
+  {
+    "id": 81,
+    "nome": "São Vicente",
+    "municipio": "Santana Do Acarau",
+    "bacia": "Acaraú",
+    "capacidade_hm3": 9.84,
+    "latitude": -3.397075,
+    "longitude": -40.263431
+  },
+  {
+    "id": 82,
+    "nome": "Potiretama",
+    "municipio": "Potiretama",
+    "bacia": "Médio Jaguaribe",
+    "capacidade_hm3": 6.38,
+    "latitude": -5.7228775,
+    "longitude": -38.1681776
+  },
+  {
+    "id": 83,
+    "nome": "Arrebita",
+    "municipio": "Forquilha",
+    "bacia": "Acaraú",
+    "capacidade_hm3": 18.53,
+    "latitude": -3.85306388499,
+    "longitude": -40.2707202921
+  },
+  {
+    "id": 84,
+    "nome": "Cipoada",
+    "municipio": "Morada Nova",
+    "bacia": "Banabuiú",
+    "capacidade_hm3": 74.31,
+    "latitude": -5.26185481392,
+    "longitude": -38.6457784847
+  },
+  {
+    "id": 85,
+    "nome": "São José II",
+    "municipio": "Piquet Carneiro",
+    "bacia": "Banabuiú",
+    "capacidade_hm3": 13.18,
+    "latitude": -5.083883,
+    "longitude": -39.305097
+  },
+  {
+    "id": 88,
+    "nome": "Pacoti",
+    "municipio": "Horizonte",
+    "bacia": "Metropolitana",
+    "capacidade_hm3": 371.93,
+    "latitude": -4.03602241472,
+    "longitude": -38.5333114066
+  },
+  {
+    "id": 89,
+    "nome": "Parambu",
+    "municipio": "Parambu",
+    "bacia": "Alto Jaguaribe",
+    "capacidade_hm3": 9.04,
+    "latitude": -6.202115,
+    "longitude": -40.711288
+  },
+  {
+    "id": 90,
+    "nome": "Poço Verde",
+    "municipio": "Itapipoca",
+    "bacia": "Litoral",
+    "capacidade_hm3": 13.34,
+    "latitude": -3.43872126279,
+    "longitude": -39.6295223261
+  },
+  {
+    "id": 92,
+    "nome": "Tejuçuoca",
+    "municipio": "Tejucuoca",
+    "bacia": "Curu",
+    "capacidade_hm3": 27.64,
+    "latitude": -3.97597115391,
+    "longitude": -39.5059762591
+  },
+  {
+    "id": 95,
+    "nome": "Gavião",
+    "municipio": "Pacatuba",
+    "bacia": "Metropolitana",
+    "capacidade_hm3": 33.45,
+    "latitude": -3.905961845,
+    "longitude": -38.5553424
+  },
+  {
+    "id": 96,
+    "nome": "Trapiá II",
+    "municipio": "Pedra Branca",
+    "bacia": "Banabuiú",
+    "capacidade_hm3": 18.0,
+    "latitude": -5.50257888999,
+    "longitude": -39.7366728894
+  },
+  {
+    "id": 97,
+    "nome": "Castro",
+    "municipio": "Itapiuna",
+    "bacia": "Metropolitana",
+    "capacidade_hm3": 62.31,
+    "latitude": -4.56489990367,
+    "longitude": -38.932369564
+  },
+  {
+    "id": 99,
+    "nome": "Serafim Dias",
+    "municipio": "Mombaca",
+    "bacia": "Banabuiú",
+    "capacidade_hm3": 40.94,
+    "latitude": -5.72847965121,
+    "longitude": -39.6472365319
+  },
+  {
+    "id": 110,
+    "nome": "Valério",
+    "municipio": "Altaneira",
+    "bacia": "Alto Jaguaribe",
+    "capacidade_hm3": 1.84,
+    "latitude": -6.967953,
+    "longitude": -39.727293
+  },
+  {
+    "id": 111,
+    "nome": "Tigre",
+    "municipio": "Solonopole",
+    "bacia": "Médio Jaguaribe",
+    "capacidade_hm3": 3.51,
+    "latitude": -5.889177,
+    "longitude": -39.15382
+  },
+  {
+    "id": 112,
+    "nome": "Angicos",
+    "municipio": "Coreau",
+    "bacia": "Coreaú",
+    "capacidade_hm3": 49.05,
+    "latitude": -3.63564653661,
+    "longitude": -40.8204151777
+  },
+  {
+    "id": 117,
+    "nome": "Riachão",
+    "municipio": "Itaitinga",
+    "bacia": "Metropolitana",
+    "capacidade_hm3": 49.81,
+    "latitude": -4.00099902774,
+    "longitude": -38.5231717263
+  },
+  {
+    "id": 119,
+    "nome": "Fogareiro",
+    "municipio": "Quixeramobim",
+    "bacia": "Banabuiú",
+    "capacidade_hm3": 118.0,
+    "latitude": -5.16690241966,
+    "longitude": -39.4913777371
+  },
+  {
+    "id": 121,
+    "nome": "Jerimum",
+    "municipio": "Iraucuba",
+    "bacia": "Curu",
+    "capacidade_hm3": 18.75,
+    "latitude": -3.83753285061,
+    "longitude": -39.6896801289
+  },
+  {
+    "id": 122,
+    "nome": "Trussu",
+    "municipio": "Iguatu",
+    "bacia": "Alto Jaguaribe",
+    "capacidade_hm3": 244.82,
+    "latitude": -6.30829420879,
+    "longitude": -39.433659842
+  },
+  {
+    "id": 126,
+    "nome": "Martinópole",
+    "municipio": "Martinopole",
+    "bacia": "Coreaú",
+    "capacidade_hm3": 24.83,
+    "latitude": -3.23703261442,
+    "longitude": -40.6162092689
+  },
+  {
+    "id": 127,
+    "nome": "Canoas",
+    "municipio": "Assare",
+    "bacia": "Alto Jaguaribe",
+    "capacidade_hm3": 60.64,
+    "latitude": -6.946681,
+    "longitude": -39.941319
+  },
+  {
+    "id": 129,
+    "nome": "Trapiá III",
+    "municipio": "Coreau",
+    "bacia": "Coreaú",
+    "capacidade_hm3": 3.41,
+    "latitude": -3.730804,
+    "longitude": -40.680701
+  },
+  {
+    "id": 130,
+    "nome": "Vieirão",
+    "municipio": "Boa Viagem",
+    "bacia": "Banabuiú",
+    "capacidade_hm3": 22.43,
+    "latitude": -5.15679628805,
+    "longitude": -39.7183924085
+  },
+  {
+    "id": 132,
+    "nome": "Tijuquinha",
+    "municipio": "Baturite",
+    "bacia": "Metropolitana",
+    "capacidade_hm3": 0.5,
+    "latitude": -4.317856,
+    "longitude": -38.894027
+  },
+  {
+    "id": 133,
+    "nome": "Colina",
+    "municipio": "Quiterianopolis",
+    "bacia": "Sertões de Crateús",
+    "capacidade_hm3": 4.84,
+    "latitude": -5.840381,
+    "longitude": -40.712804
+  },
+  {
+    "id": 141,
+    "nome": "São Domingos",
+    "municipio": "Caridade",
+    "bacia": "Curu",
+    "capacidade_hm3": 3.98,
+    "latitude": -4.220286,
+    "longitude": -39.283268
+  },
+  {
+    "id": 147,
+    "nome": "João Luís",
+    "municipio": "Araripe",
+    "bacia": "Alto Jaguaribe",
+    "capacidade_hm3": 6.58,
+    "latitude": -7.080531357019,
+    "longitude": -40.177232052265
+  },
+  {
+    "id": 148,
+    "nome": "Pau Preto",
+    "municipio": "Potengi",
+    "bacia": "Alto Jaguaribe",
+    "capacidade_hm3": 3.31,
+    "latitude": -7.081014,
+    "longitude": -40.084615
+  },
+  {
+    "id": 155,
+    "nome": "Olho d'Água",
+    "municipio": "Varzea Alegre",
+    "bacia": "Salgado",
+    "capacidade_hm3": 19.21,
+    "latitude": -6.78888346631,
+    "longitude": -39.3753014774
+  },
+  {
+    "id": 158,
+    "nome": "Cauhipe",
+    "municipio": "Caucaia",
+    "bacia": "Metropolitana",
+    "capacidade_hm3": 10.95,
+    "latitude": -3.73934463276,
+    "longitude": -38.8683396159
+  },
+  {
+    "id": 159,
+    "nome": "Sitios Novos",
+    "municipio": "Caucaia",
+    "bacia": "Metropolitana",
+    "capacidade_hm3": 127.95,
+    "latitude": -3.77127334573,
+    "longitude": -38.9597828672
+  },
+  {
+    "id": 160,
+    "nome": "Sousa",
+    "municipio": "Caninde",
+    "bacia": "Curu",
+    "capacidade_hm3": 30.84,
+    "latitude": -4.39272804136,
+    "longitude": -39.2825672821
+  },
+  {
+    "id": 161,
+    "nome": "Monsenhor Tabosa",
+    "municipio": "Monsenhor Tabosa",
+    "bacia": "Banabuiú",
+    "capacidade_hm3": 11.23,
+    "latitude": -4.809093,
+    "longitude": -40.012494
+  },
+  {
+    "id": 162,
+    "nome": "Ubaldinho",
+    "municipio": "Cedro",
+    "bacia": "Salgado",
+    "capacidade_hm3": 42.14,
+    "latitude": -6.58385878059,
+    "longitude": -39.2375639263
+  },
+  {
+    "id": 163,
+    "nome": "Barra Velha",
+    "municipio": "Independencia",
+    "bacia": "Sertões de Crateús",
+    "capacidade_hm3": 99.56,
+    "latitude": -5.32157850307443,
+    "longitude": -40.3260736079356
+  },
+  {
+    "id": 166,
+    "nome": "Santa Maria",
+    "municipio": "Erere",
+    "bacia": "Médio Jaguaribe",
+    "capacidade_hm3": 6.72,
+    "latitude": -5.965648,
+    "longitude": -38.276387
+  },
+  {
+    "id": 167,
+    "nome": "Margarida de Morais Queiroz (Pirabibu)",
+    "municipio": "Quixeramobim",
+    "bacia": "Banabuiú",
+    "capacidade_hm3": 74.0,
+    "latitude": -4.98075408108,
+    "longitude": -39.3657924914
+  },
+  {
+    "id": 168,
+    "nome": "Muquém",
+    "municipio": "Carius",
+    "bacia": "Alto Jaguaribe",
+    "capacidade_hm3": 46.55,
+    "latitude": -6.6105731406,
+    "longitude": -39.482342939
+  },
+  {
+    "id": 169,
+    "nome": "Gangorra",
+    "municipio": "Granja",
+    "bacia": "Coreaú",
+    "capacidade_hm3": 54.4,
+    "latitude": -3.16831720221,
+    "longitude": -40.8614034371
+  },
+  {
+    "id": 170,
+    "nome": "Cachoeira",
+    "municipio": "Aurora",
+    "bacia": "Salgado",
+    "capacidade_hm3": 34.33,
+    "latitude": -6.990421,
+    "longitude": -39.017881
+  },
+  {
+    "id": 171,
+    "nome": "Jenipapeiro",
+    "municipio": "Deputado Irapuan Pinheiro",
+    "bacia": "Médio Jaguaribe",
+    "capacidade_hm3": 14.59,
+    "latitude": -5.81315115414,
+    "longitude": -39.2474835705
+  },
+  {
+    "id": 172,
+    "nome": "Flor do Campo",
+    "municipio": "Novo Oriente",
+    "bacia": "Sertões de Crateús",
+    "capacidade_hm3": 107.6,
+    "latitude": -5.57067277258,
+    "longitude": -40.6717961812
+  },
+  {
+    "id": 173,
+    "nome": "Batente",
+    "municipio": "Ocara",
+    "bacia": "Metropolitana",
+    "capacidade_hm3": 47.27,
+    "latitude": -4.651008,
+    "longitude": -38.48875
+  },
+  {
+    "id": 174,
+    "nome": "Rivaldo de Carvalho",
+    "municipio": "Catarina",
+    "bacia": "Alto Jaguaribe",
+    "capacidade_hm3": 20.75,
+    "latitude": -6.27222899396,
+    "longitude": -39.9331061101
+  },
+  {
+    "id": 177,
+    "nome": "Benguê",
+    "municipio": "Aiuaba",
+    "bacia": "Alto Jaguaribe",
+    "capacidade_hm3": 22.29,
+    "latitude": -6.59658743945,
+    "longitude": -40.1392436122
+  },
+  {
+    "id": 179,
+    "nome": "Penedo",
+    "municipio": "Maranguape",
+    "bacia": "Metropolitana",
+    "capacidade_hm3": 2.23,
+    "latitude": -3.970682,
+    "longitude": -38.744555
+  },
+  {
+    "id": 180,
+    "nome": "Itaúna",
+    "municipio": "Granja",
+    "bacia": "Coreaú",
+    "capacidade_hm3": 72.4,
+    "latitude": -3.15241157107,
+    "longitude": -41.1672940639
+  },
+  {
+    "id": 181,
+    "nome": "Rosário",
+    "municipio": "Lavras Da Mangabeira",
+    "bacia": "Salgado",
+    "capacidade_hm3": 47.22,
+    "latitude": -6.88895926968,
+    "longitude": -39.0810678932
+  },
+  {
+    "id": 185,
+    "nome": "São José III",
+    "municipio": "Ipaporanga",
+    "bacia": "Sertões de Crateús",
+    "capacidade_hm3": 9.12,
+    "latitude": -4.897313,
+    "longitude": -40.77043
+  },
+  {
+    "id": 186,
+    "nome": "Riacho da Serra",
+    "municipio": "Alto Santo",
+    "bacia": "Médio Jaguaribe",
+    "capacidade_hm3": 23.25,
+    "latitude": -5.562632,
+    "longitude": -38.325225
+  },
+  {
+    "id": 190,
+    "nome": "São Domingos II",
+    "municipio": "Caririacu",
+    "bacia": "Salgado",
+    "capacidade_hm3": 2.25,
+    "latitude": -7.029354,
+    "longitude": -39.28301
+  },
+  {
+    "id": 191,
+    "nome": "José Barbosa Filho (Umari)",
+    "municipio": "Madalena",
+    "bacia": "Banabuiú",
+    "capacidade_hm3": 30.0,
+    "latitude": -4.809116,
+    "longitude": -39.551388
+  },
+  {
+    "id": 192,
+    "nome": "Pesqueiro",
+    "municipio": "Capistrano",
+    "bacia": "Metropolitana",
+    "capacidade_hm3": 10.54,
+    "latitude": -4.444447,
+    "longitude": -38.961082
+  },
+  {
+    "id": 194,
+    "nome": "Castanhão",
+    "municipio": "Alto Santo",
+    "bacia": "Médio Jaguaribe",
+    "capacidade_hm3": 6700.0,
+    "latitude": -5.48909482144,
+    "longitude": -38.4502293061
+  },
+  {
+    "id": 197,
+    "nome": "Curral Velho",
+    "municipio": "Morada Nova",
+    "bacia": "Banabuiú",
+    "capacidade_hm3": 12.17,
+    "latitude": -5.083883,
+    "longitude": -38.305097
+  },
+  {
+    "id": 199,
+    "nome": "Macacos",
+    "municipio": "Ibaretama",
+    "bacia": "Metropolitana",
+    "capacidade_hm3": 13.2,
+    "latitude": -4.799747,
+    "longitude": -38.709306
+  },
+  {
+    "id": 201,
+    "nome": "Mamoeiro",
+    "municipio": "Antonina Do Norte",
+    "bacia": "Alto Jaguaribe",
+    "capacidade_hm3": 17.64,
+    "latitude": -6.788675,
+    "longitude": -40.0651
+  },
+  {
+    "id": 202,
+    "nome": "Do Batalhão",
+    "municipio": "Crateus",
+    "bacia": "Sertões de Crateús",
+    "capacidade_hm3": 2.77,
+    "latitude": -5.19441,
+    "longitude": -40.65618
+  },
+  {
+    "id": 205,
+    "nome": "Germinal",
+    "municipio": "Pacoti",
+    "bacia": "Metropolitana",
+    "capacidade_hm3": 2.11,
+    "latitude": -4.181292,
+    "longitude": -38.865006
+  },
+  {
+    "id": 208,
+    "nome": "Facundo",
+    "municipio": "Parambu",
+    "bacia": "Alto Jaguaribe",
+    "capacidade_hm3": 1.75,
+    "latitude": -6.304448,
+    "longitude": -40.676041
+  },
+  {
+    "id": 210,
+    "nome": "Gameleira",
+    "municipio": "Itapipoca",
+    "bacia": "Litoral",
+    "capacidade_hm3": 27.92,
+    "latitude": -3.3713896732337,
+    "longitude": -39.492505583781
+  },
+  {
+    "id": 211,
+    "nome": "Itapajé",
+    "municipio": "Itapaje",
+    "bacia": "Curu",
+    "capacidade_hm3": 3.91,
+    "latitude": -3.6743394493979,
+    "longitude": -39.574599028008
+  },
+  {
+    "id": 212,
+    "nome": "Figueiredo",
+    "municipio": "Alto Santo",
+    "bacia": "Médio Jaguaribe",
+    "capacidade_hm3": 497.0,
+    "latitude": -5.6257164369237,
+    "longitude": -38.257198698736
+  },
+  {
+    "id": 213,
+    "nome": "Jenipapo",
+    "municipio": "Meruoca",
+    "bacia": "Acaraú",
+    "capacidade_hm3": 4.94,
+    "latitude": -3.562631,
+    "longitude": -40.441178
+  },
+  {
+    "id": 215,
+    "nome": "Diamantino II",
+    "municipio": "Marco",
+    "bacia": "Coreaú",
+    "capacidade_hm3": 18.04,
+    "latitude": -3.154383,
+    "longitude": -40.364018
+  },
+  {
+    "id": 216,
+    "nome": "Jatobá II",
+    "municipio": "Ipueiras",
+    "bacia": "Acaraú",
+    "capacidade_hm3": 6.24,
+    "latitude": -4.59,
+    "longitude": -40.743
+  },
+  {
+    "id": 217,
+    "nome": "Caldeirões",
+    "municipio": "Saboeiro",
+    "bacia": "Alto Jaguaribe",
+    "capacidade_hm3": 1.24,
+    "latitude": -6.53,
+    "longitude": -39.917
+  },
+  {
+    "id": 220,
+    "nome": "Cocó",
+    "municipio": "Fortaleza",
+    "bacia": "Metropolitana",
+    "capacidade_hm3": 5.1,
+    "latitude": -3.843845,
+    "longitude": -38.534877
+  },
+  {
+    "id": 223,
+    "nome": "Catucinzenta",
+    "municipio": "Aquiraz",
+    "bacia": "Metropolitana",
+    "capacidade_hm3": 22.78,
+    "latitude": -4.02183311314,
+    "longitude": -38.4369544335
+  },
+  {
+    "id": 228,
+    "nome": "Amarelas",
+    "municipio": "Beberibe",
+    "bacia": "Metropolitana",
+    "capacidade_hm3": 47.68,
+    "latitude": -4.45326,
+    "longitude": -38.04188
+  },
+  {
+    "id": 233,
+    "nome": "Santo Antônio",
+    "municipio": "Iracema",
+    "bacia": "Médio Jaguaribe",
+    "capacidade_hm3": 1.19,
+    "latitude": -5.890459,
+    "longitude": -38.411789
+  },
+  {
+    "id": 234,
+    "nome": "Aracoiaba",
+    "municipio": "Aracoiaba",
+    "bacia": "Metropolitana",
+    "capacidade_hm3": 163.42,
+    "latitude": -4.40220028355,
+    "longitude": -38.6957249782
+  },
+  {
+    "id": 235,
+    "nome": "Malcozinhado",
+    "municipio": "Cascavel",
+    "bacia": "Metropolitana",
+    "capacidade_hm3": 38.09,
+    "latitude": -4.10582877875,
+    "longitude": -38.2890791497
+  },
+  {
+    "id": 236,
+    "nome": "Carmina",
+    "municipio": "Catunda",
+    "bacia": "Acaraú",
+    "capacidade_hm3": 13.19,
+    "latitude": -4.66645336177,
+    "longitude": -40.2019816973
+  },
+  {
+    "id": 239,
+    "nome": "Faé",
+    "municipio": "Quixelo",
+    "bacia": "Alto Jaguaribe",
+    "capacidade_hm3": 12.42,
+    "latitude": -6.160069,
+    "longitude": -39.219267
+  },
+  {
+    "id": 240,
+    "nome": "Arneiroz II",
+    "municipio": "Arneiroz",
+    "bacia": "Alto Jaguaribe",
+    "capacidade_hm3": 178.13,
+    "latitude": -6.27146638594,
+    "longitude": -40.220220464
+  },
+  {
+    "id": 244,
+    "nome": "Itapebussu",
+    "municipio": "Maranguape",
+    "bacia": "Metropolitana",
+    "capacidade_hm3": 7.08,
+    "latitude": -4.059148,
+    "longitude": -38.903176
+  },
+  {
+    "id": 254,
+    "nome": "Taquara",
+    "municipio": "Carire",
+    "bacia": "Acaraú",
+    "capacidade_hm3": 330.96,
+    "latitude": -3.896112,
+    "longitude": -40.611118
+  },
+  {
+    "id": 405,
+    "nome": "Melancia",
+    "municipio": "Sao Luis Do Curu",
+    "bacia": "Curu",
+    "capacidade_hm3": 27.36,
+    "latitude": -3.692837,
+    "longitude": -39.216622
+  },
+  {
+    "id": 406,
+    "nome": "Accioly",
+    "municipio": "Guaiuba",
+    "bacia": "Metropolitana",
+    "capacidade_hm3": 0.89,
+    "latitude": -4.033106,
+    "longitude": -38.642134
+  },
+  {
+    "id": 1119,
+    "nome": "Missi",
+    "municipio": "Miraima",
+    "bacia": "Litoral",
+    "capacidade_hm3": 52.48,
+    "latitude": -3.471698,
+    "longitude": -39.858824
+  },
+  {
+    "id": 1120,
+    "nome": "Jenipapeiro II",
+    "municipio": "Baixio",
+    "bacia": "Salgado",
+    "capacidade_hm3": 41.4,
+    "latitude": -6.672764,
+    "longitude": -38.755099
+  },
+  {
+    "id": 1124,
+    "nome": "Maranguapinho",
+    "municipio": "Maranguape",
+    "bacia": "Metropolitana",
+    "capacidade_hm3": 9.35,
+    "latitude": -3.8774,
+    "longitude": -38.6493
+  }
+]
