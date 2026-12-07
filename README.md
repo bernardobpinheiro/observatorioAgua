@@ -4,7 +4,9 @@ Mostra quais bacias do Ceará estão perdendo água mais rápido e estima
 por quanto tempo a água deve durar, a partir de dados públicos de
 nível/volume de 144 açudes e chuva por região hidrográfica.
 
-**[observatorioagua.bernardobpinheiro.github.io](https://bernardobpinheiro.github.io/observatorioAgua/)** _(em breve — ver Fase 7 em `PLANO.md`)_
+**[bernardobpinheiro.github.io/observatorioAgua](https://bernardobpinheiro.github.io/observatorioAgua/)**
+
+![Mapa dos 144 açudes monitorados, coloridos pela faixa oficial de volume](docs/imagens/mapa.png)
 
 **O portal oficial continua sendo a referência.** Este projeto analisa
 dados públicos; não substitui as informações da Cogerh.

@@ -2,15 +2,43 @@
 tabelas em data/processed/ (ver docs/esquema.md). Esta é só a forma de
 saída — a leitura/transformação dos dados brutos já está pronta.
 """
-from datetime import datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 
 import duckdb
 
 FONTE = "Portal Hidrológico (Cogerh/Funceme)"
 
+# Histórico distante não precisa de resolução diária pra mostrar
+# tendência (ritmo de perda, comparação entre anos) — reduz bastante o
+# tamanho dos JSONs do site sem perder o que os gráficos realmente
+# usam. 4 anos cobre o que a comparação entre anos do açude mostra
+# (até 4 anos mais recentes, ver site/src/paginas/PaginaAcude.tsx).
+DIAS_RESOLUCAO_DIARIA = 365 * 4
+INTERVALO_HISTORICO_ANTIGO_DIAS = 7
+
 
 def _agora_iso() -> str:
     return datetime.now(timezone.utc).isoformat()
+
+
+def _desbastar_historico_antigo(serie: list[dict]) -> list[dict]:
+    """Mantém resolução diária nos últimos `DIAS_RESOLUCAO_DIARIA` dias;
+    antes disso, mantém 1 a cada `INTERVALO_HISTORICO_ANTIGO_DIAS` dias.
+    """
+    if not serie:
+        return serie
+    data_corte = date.fromisoformat(serie[-1]["data"]) - timedelta(days=DIAS_RESOLUCAO_DIARIA)
+
+    resultado = []
+    proxima_permitida = None
+    for linha in serie:
+        data_linha = date.fromisoformat(linha["data"])
+        if data_linha >= data_corte:
+            resultado.append(linha)
+        elif proxima_permitida is None or data_linha >= proxima_permitida:
+            resultado.append(linha)
+            proxima_permitida = data_linha + timedelta(days=INTERVALO_HISTORICO_ANTIGO_DIAS)
+    return resultado
 
 
 def gerar_situacao_atual(con: duckdb.DuckDBPyConnection) -> dict:
@@ -74,7 +102,12 @@ def gerar_acude(con: duckdb.DuckDBPyConnection, acude_id: int) -> dict:
         .read_all()
         .to_pylist()
     )
-    return {"fonte": FONTE, "gerado_em": _agora_iso(), "acude": meta[0], "serie": serie}
+    return {
+        "fonte": FONTE,
+        "gerado_em": _agora_iso(),
+        "acude": meta[0],
+        "serie": _desbastar_historico_antigo(serie),
+    }
 
 
 def gerar_bacias(con: duckdb.DuckDBPyConnection) -> dict:
@@ -151,4 +184,9 @@ def gerar_bacia_serie(con: duckdb.DuckDBPyConnection, bacia: str) -> dict:
         .read_all()
         .to_pylist()
     )
-    return {"fonte": FONTE, "gerado_em": _agora_iso(), "bacia": bacia, "serie": serie}
+    return {
+        "fonte": FONTE,
+        "gerado_em": _agora_iso(),
+        "bacia": bacia,
+        "serie": _desbastar_historico_antigo(serie),
+    }

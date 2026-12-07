@@ -73,6 +73,32 @@ class TestGerarAcude(unittest.TestCase):
         with self.assertRaises(ValueError):
             exportar.gerar_acude(con, 999)
 
+    def test_desbasta_historico_antigo_mantendo_recente_diario(self):
+        # 10 anos de dado diário — só os últimos 4 anos (+ um pouco)
+        # devem continuar diários; o resto amostrado a cada 7 dias.
+        medicoes = [
+            {"acude_id": 194, "data": d, "nivel_m": 1.0, "volume_hm3": 1.0,
+             "volume_perc": 50.0, "acima_capacidade": False}
+            for d in _dias_consecutivos("2016-01-01", "2026-01-01")
+        ]
+        con = _conexao([ACUDE_EXEMPLO], medicoes)
+        serie = exportar.gerar_acude(con, 194)["serie"]
+
+        # bem menos linhas que os ~3653 dias originais (4 anos diários
+        # + ~6 anos a cada 7 dias ~= 1460 + 313 linhas)
+        self.assertLess(len(serie), 1800)
+        self.assertGreater(len(serie), 1700)
+        # mas os últimos 14 dias continuam diários, sem buraco
+        datas_recentes = [l["data"] for l in serie[-14:]]
+        self.assertEqual(datas_recentes, [d for d in _dias_consecutivos("2025-12-19", "2026-01-01")])
+
+
+def _dias_consecutivos(data_ini: str, data_fim: str) -> list[str]:
+    from datetime import date, timedelta
+
+    ini, fim = date.fromisoformat(data_ini), date.fromisoformat(data_fim)
+    return [(ini + timedelta(days=i)).isoformat() for i in range((fim - ini).days + 1)]
+
 
 if __name__ == "__main__":
     unittest.main()
