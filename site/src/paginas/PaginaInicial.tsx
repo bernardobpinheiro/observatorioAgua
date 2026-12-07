@@ -1,6 +1,6 @@
 import { CircleMarker, MapContainer, Popup, TileLayer } from "react-leaflet";
 import { Link } from "react-router-dom";
-import { usarDados } from "../usarDados";
+import { caminhoDados, usarDados } from "../usarDados";
 import type { Bacias, SituacaoAtual } from "../tipos";
 import { faixaDoAcude, LEGENDA } from "../faixas";
 import { formatarData, formatarNumero } from "../util";
@@ -9,8 +9,8 @@ import AvisoAtrasado from "../componentes/AvisoAtrasado";
 const CENTRO_CEARA: [number, number] = [-5.2, -39.3];
 
 export default function PaginaInicial() {
-  const estado = usarDados<SituacaoAtual>("/dados/situacao-atual.json");
-  const estadoBacias = usarDados<Bacias>("/dados/bacias.json");
+  const estado = usarDados<SituacaoAtual>(caminhoDados("situacao-atual.json"));
+  const estadoBacias = usarDados<Bacias>(caminhoDados("bacias.json"));
 
   if (estado.status === "carregando") return <p className="carregando">Carregando açudes…</p>;
   if (estado.status === "erro")

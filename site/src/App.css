@@ -124,6 +124,18 @@ main {
   white-space: nowrap;
 }
 
+.rodape {
+  margin-top: 24px;
+  padding: 12px 16px 24px;
+  border-top: 1px solid #e1e0d9;
+  font-size: 12px;
+  color: #898781;
+}
+
+.rodape p {
+  margin: 4px 0;
+}
+
 @media (max-width: 480px) {
   main {
     padding: 8px;

@@ -1,5 +1,5 @@
 import { useParams, Link } from "react-router-dom";
-import { usarDados } from "../usarDados";
+import { caminhoDados, usarDados } from "../usarDados";
 import type { BaciaSerie, Bacias, SituacaoAtual } from "../tipos";
 import { faixaDoAcude } from "../faixas";
 import { diasDesdeEpoch, formatarData, formatarNumero, rotuloDiasDesdeEpoch } from "../util";
@@ -10,9 +10,9 @@ const COR_SERIE_BACIA = "#2a78d6"; // hue sequencial padrão (ver docs/esquema.m
 
 export default function PaginaBacia() {
   const { nome } = useParams<{ nome: string }>();
-  const estadoBacias = usarDados<Bacias>("/dados/bacias.json");
-  const estadoAcudes = usarDados<SituacaoAtual>("/dados/situacao-atual.json");
-  const estadoSerie = usarDados<BaciaSerie>(`/dados/bacias/${encodeURIComponent(nome ?? "")}.json`);
+  const estadoBacias = usarDados<Bacias>(caminhoDados("bacias.json"));
+  const estadoAcudes = usarDados<SituacaoAtual>(caminhoDados("situacao-atual.json"));
+  const estadoSerie = usarDados<BaciaSerie>(caminhoDados(`bacias/${encodeURIComponent(nome ?? "")}.json`));
 
   if (estadoBacias.status === "carregando" || estadoAcudes.status === "carregando")
     return <p className="carregando">Carregando…</p>;

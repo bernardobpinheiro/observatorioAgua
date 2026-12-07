@@ -1,5 +1,5 @@
 import { useParams } from "react-router-dom";
-import { usarDados } from "../usarDados";
+import { caminhoDados, usarDados } from "../usarDados";
 import type { AcudeDetalhe, MedicaoDiaria } from "../tipos";
 import { faixaDoAcude } from "../faixas";
 import { diaDoAno, formatarData, formatarNumero, rotuloDiaDoAno } from "../util";
@@ -29,7 +29,7 @@ function montarSeriesPorAno(serie: MedicaoDiaria[]): SerieGrafico[] {
 
 export default function PaginaAcude() {
   const { id } = useParams<{ id: string }>();
-  const estado = usarDados<AcudeDetalhe>(`/dados/acudes/${id}.json`);
+  const estado = usarDados<AcudeDetalhe>(caminhoDados(`acudes/${id}.json`));
 
   if (estado.status === "carregando") return <p className="carregando">Carregando…</p>;
   if (estado.status === "erro")

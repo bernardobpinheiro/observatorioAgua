@@ -2,11 +2,12 @@ import { BrowserRouter, Link, Route, Routes } from "react-router-dom";
 import PaginaInicial from "./paginas/PaginaInicial";
 import PaginaAcude from "./paginas/PaginaAcude";
 import PaginaBacia from "./paginas/PaginaBacia";
+import Rodape from "./componentes/Rodape";
 import "./App.css";
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <header className="cabecalho">
         <Link to="/" className="titulo">
           Observatório Hídrico do Ceará
@@ -19,6 +20,7 @@ export default function App() {
           <Route path="/bacia/:nome" element={<PaginaBacia />} />
         </Routes>
       </main>
+      <Rodape />
     </BrowserRouter>
   );
 }

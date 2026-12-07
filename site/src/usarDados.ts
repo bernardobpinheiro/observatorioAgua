@@ -5,6 +5,14 @@ type Estado<T> =
   | { status: "erro"; erro: string }
   | { status: "ok"; dados: T };
 
+// GitHub Pages de projeto serve o site num subcaminho
+// (/observatorioAgua/), não na raiz — BASE_URL já reflete o `base` do
+// vite.config.ts, então todo fetch de dado estático passa por aqui em
+// vez de um caminho absoluto fixo começando em "/".
+export function caminhoDados(relativo: string): string {
+  return `${import.meta.env.BASE_URL}dados/${relativo}`;
+}
+
 export function usarDados<T>(caminho: string): Estado<T> {
   const [estado, setEstado] = useState<Estado<T>>({ status: "carregando" });
 
