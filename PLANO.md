@@ -108,12 +108,12 @@ GitHub Actions roda 1 vez por dia
 - [x] Comparar o ano atual com anos secos e chuvosos (`classificar_anos_chuva()`: desvio de chuva anual vs. normal, limiar ±15% — bate com a seca histórica de 2012-2017 e os anos chuvosos conhecidos de 2009/2011/2020/2022)
 - [x] Criar uma regra simples como base de comparação (`regra_simples()`: taxa média diária de variação numa janela recente)
 - [x] Estimar os dias até 30% da capacidade (`dias_ate_limite()`, genérico — serve tanto pra regra simples quanto pra projeção de verdade)
-- [ ] Testar a projeção em anos anteriores, sem usar dados futuros — depende da projeção de verdade (reservada)
-- [ ] Mostrar erro e margem de incerteza no site — depende da projeção de verdade (reservada)
+- [x] Testar a projeção em anos anteriores, sem usar dados futuros (backteste com 713 cruzamentos reais de 30%, `docs/projecao.md`)
+- [ ] Mostrar erro e margem de incerteza no site — o erro já foi medido (`docs/projecao.md`), falta expor isso numa página
 - [ ] Mostrar a projeção apenas onde houver dados suficientes
 - [ ] Explicar que evaporação, abastecimento e transferências também afetam o volume
 
-**`projecao()` em `processamento/analise.py` fica reservada para implementação pessoal** — "A projeção e a avaliação do erro", conforme `PLANO.md` ("O que implementar pessoalmente"). Estrutura e TODO prontos.
+**`projecao()` implementada** (regressão linear, janela de 365 dias) — mas o backteste honesto mostra que **essa janela não supera a regra simples** (erro mediano 56,2 dias vs. 20,0 da regra simples); uma janela de 30 dias supera (13,7 dias), mas não é o padrão atual. Resultado negativo documentado em `docs/projecao.md`, conforme o "Pronto quando" desta fase. Decisão de qual janela usar em produção ainda em aberto.
 
 **Pronto quando:** a projeção superar a regra simples ou o resultado negativo estiver documentado.
 

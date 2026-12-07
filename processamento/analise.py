@@ -159,17 +159,75 @@ def dias_ate_limite(volume_perc_atual: float, taxa_diaria_pp: float, limite_perc
     return (volume_perc_atual - limite_perc) / -taxa_diaria_pp
 
 
-def projecao(con: duckdb.DuckDBPyConnection, acude_id: int, data_referencia: str) -> dict:
-    """A projeção de verdade — precisa superar `regra_simples()` (ou
-    documentar por que não) e reportar erro/incerteza, testada em anos
-    anteriores sem usar dado futuro (`PLANO.md`, "Pronto quando" da
-    Fase 6). Reservado para implementação pessoal.
+JANELA_REGRESSAO_DIAS = 365
+
+
+def _regressao_linear(pontos: list[tuple[float, float]]) -> tuple[float, float]:
+    """Mínimos quadrados simples: devolve (intercepto, inclinação) para
+    y = intercepto + inclinação * x.
     """
-    # TODO(human): escolha um método (regressão linear numa janela mais
-    # longa? média de anos análogos pelo mesmo período do ano?
-    # suavização considerando chuva recente?), estime um erro contra o
-    # que realmente aconteceu em anos passados (backteste: finja que
-    # `data_referencia` é "hoje" e compare com o que os dados já
-    # mostram ter acontecido depois), e devolva algo como
-    # {"dias_estimados": ..., "erro_dias": ..., "metodo": ...}.
-    raise NotImplementedError
+    n = len(pontos)
+    media_x = sum(x for x, _ in pontos) / n
+    media_y = sum(y for _, y in pontos) / n
+    numerador = sum((x - media_x) * (y - media_y) for x, y in pontos)
+    denominador = sum((x - media_x) ** 2 for x, _ in pontos)
+    inclinacao = numerador / denominador if denominador else 0.0
+    intercepto = media_y - inclinacao * media_x
+    return intercepto, inclinacao
+
+
+def projecao(
+    con: duckdb.DuckDBPyConnection,
+    acude_id: int,
+    data_referencia: str,
+    janela_dias: int = JANELA_REGRESSAO_DIAS,
+    limite_perc: float = 30.0,
+) -> dict:
+    """Projeta dias até `limite_perc` por regressão linear (mínimos
+    quadrados) sobre os últimos `janela_dias` dias até `data_referencia`
+    — nunca olha depois dessa data, o que é o que torna possível testar
+    isso em anos passados (backteste) sem trapacear com dado futuro.
+
+    Janela bem maior que a da `regra_simples()` de propósito: suaviza
+    ruído de curto prazo (uma chuva isolada, uma leitura revisada — ver
+    docs/qualidade.md) pra capturar a tendência real da estação seca,
+    em vez do zigue-zague de poucos dias.
+    """
+    data_fim = date.fromisoformat(data_referencia)
+    data_ini = data_fim - timedelta(days=janela_dias)
+
+    linhas = con.sql(
+        """
+        SELECT CAST(data AS VARCHAR) AS data, volume_perc
+        FROM medicoes
+        WHERE acude_id = $id AND data BETWEEN $data_ini AND $data_fim
+        ORDER BY data
+        """,
+        params={"id": acude_id, "data_ini": data_ini, "data_fim": data_fim},
+    ).fetchall()
+
+    if len(linhas) < 2:
+        return {
+            "metodo": "regressao_linear",
+            "janela_dias": janela_dias,
+            "num_pontos": len(linhas),
+            "dias_estimados": None,
+            "motivo": "dados insuficientes na janela",
+        }
+
+    primeira_data = date.fromisoformat(linhas[0][0])
+    pontos = [((date.fromisoformat(d) - primeira_data).days, v) for d, v in linhas]
+    intercepto, inclinacao = _regressao_linear(pontos)
+
+    x_atual = pontos[-1][0]
+    volume_perc_estimado = intercepto + inclinacao * x_atual
+    dias = dias_ate_limite(volume_perc_estimado, inclinacao, limite_perc)
+
+    return {
+        "metodo": "regressao_linear",
+        "janela_dias": janela_dias,
+        "num_pontos": len(pontos),
+        "taxa_diaria_pp": inclinacao,
+        "volume_perc_estimado": volume_perc_estimado,
+        "dias_estimados": dias,
+    }

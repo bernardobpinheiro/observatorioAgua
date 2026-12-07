@@ -110,5 +110,62 @@ class TestDiasAteLimite(unittest.TestCase):
         self.assertIsNone(analise.dias_ate_limite(50.0, 0.0, limite_perc=30.0))
 
 
+class TestRegressaoLinear(unittest.TestCase):
+    def test_reta_perfeita(self):
+        # y = 80 - 0.5x, sem ruído nenhum
+        pontos = [(x, 80.0 - 0.5 * x) for x in range(10)]
+        intercepto, inclinacao = analise._regressao_linear(pontos)
+        self.assertAlmostEqual(intercepto, 80.0)
+        self.assertAlmostEqual(inclinacao, -0.5)
+
+
+def _serie_linear_declinio(acude_id: int, data_ini: str, dias: int, valor_ini: float, taxa: float) -> list[dict]:
+    from datetime import date, timedelta
+
+    inicio = date.fromisoformat(data_ini)
+    return [
+        {
+            "acude_id": acude_id,
+            "data": (inicio + timedelta(days=i)).isoformat(),
+            "volume_hm3": 0.0,
+            "volume_perc": valor_ini + taxa * i,
+        }
+        for i in range(dias)
+    ]
+
+
+class TestProjecao(unittest.TestCase):
+    def test_projeta_dias_ate_limite_numa_tendencia_de_declinio(self):
+        # 100 dias caindo 0.2pp/dia, de 80% (dia 0) até 2026-04-10 (dia 99, 60,2%)
+        medicoes = _serie_linear_declinio(1, "2026-01-01", 100, 80.0, -0.2)
+        con = _conexao_medicoes([ACUDE_A], medicoes)
+
+        resultado = analise.projecao(con, 1, "2026-04-10", janela_dias=365)
+        self.assertEqual(resultado["metodo"], "regressao_linear")
+        self.assertAlmostEqual(resultado["taxa_diaria_pp"], -0.2, places=6)
+        # a 0,2pp/dia, de 60,2% até 30% são 151 dias
+        self.assertAlmostEqual(resultado["dias_estimados"], 151.0, places=3)
+
+    def test_nao_usa_dado_depois_da_data_referencia(self):
+        # mesma serie de declínio, mas com mais 50 dias de dado "futuro"
+        # subindo rápido — se a projeção enxergar isso, o resultado muda
+        medicoes = _serie_linear_declinio(1, "2026-01-01", 100, 80.0, -0.2)
+        medicoes += _serie_linear_declinio(1, "2026-04-11", 50, 59.8, 1.0)
+        con = _conexao_medicoes([ACUDE_A], medicoes)
+
+        resultado = analise.projecao(con, 1, "2026-04-10", janela_dias=365)
+        self.assertAlmostEqual(resultado["taxa_diaria_pp"], -0.2, places=6)
+
+    def test_dados_insuficientes_na_janela(self):
+        medicoes = _serie_linear_declinio(1, "2026-01-01", 1, 80.0, -0.2)
+        con = _conexao_medicoes([ACUDE_A], medicoes)
+        resultado = analise.projecao(con, 1, "2026-01-01", janela_dias=365)
+        self.assertIsNone(resultado["dias_estimados"])
+        self.assertIn("motivo", resultado)
+
+    def test_janela_mais_longa_que_a_da_regra_simples_por_padrao(self):
+        self.assertGreater(analise.JANELA_REGRESSAO_DIAS, 90)
+
+
 if __name__ == "__main__":
     unittest.main()
