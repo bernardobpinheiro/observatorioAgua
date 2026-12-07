@@ -31,23 +31,39 @@ def ler_acudes(caminho_snapshot: Path) -> list[dict]:
     return linhas
 
 
+def _data_fim_do_arquivo(caminho: Path) -> str:
+    """Extrai o `data_fim` do nome `{data_ini}_{data_fim}.json`, pra poder
+    ordenar os blocos do mais antigo pro mais recente. Nomes que não
+    seguem esse padrão (ex.: fixtures de teste) ordenam por último.
+    """
+    partes = caminho.stem.split("_")
+    return partes[-1] if len(partes) == 2 else f"9999-99-99-{caminho.stem}"
+
+
 def ler_medicoes(diretorio_serie: Path, capacidades: dict[int, float]) -> list[dict]:
     """Monta a tabela medicoes a partir de data/raw/portal/serie/{id}/*.json.
 
     `capacidades` é um dict acude_id -> capacidade_hm3 (vem de ler_acudes),
     usado para calcular volume_perc e acima_capacidade.
 
-    Blocos de datas podem se sobrepor (ex.: um teste manual antigo e um
-    bloco da coleta completa cobrindo o mesmo dia) — linhas duplicadas com
-    os mesmos valores são silenciosamente unificadas; valores diferentes
-    para o mesmo açude+data são um erro real, não uma duplicata, e
-    interrompem a leitura em vez de escolher um dos dois arbitrariamente.
+    Blocos de datas podem se sobrepor — tanto por acidente (um teste
+    manual antigo cobrindo o mesmo dia que um bloco da coleta completa)
+    quanto por desenho (a coleta diária re-baixa uma janela de dias
+    recentes todo dia, de propósito, pra se autocurar de falhas).
+
+    Confirmado na prática (Fase 4): a fonte pode revisar um valor já
+    publicado de um dia recente entre uma coleta e outra. Por isso, uma
+    divergência real entre blocos não é tratada como erro fatal — o
+    bloco com o `data_fim` mais recente vence (ele foi baixado depois,
+    então reflete a versão mais atual que a fonte publicou daquele dia).
     """
     vistas: dict[tuple[int, str], dict] = {}
+    revisoes = 0
     for pasta_acude in sorted(p for p in diretorio_serie.iterdir() if p.is_dir()):
         acude_id = int(pasta_acude.name)
         capacidade = capacidades.get(acude_id)
-        for arquivo in sorted(pasta_acude.glob("*.json")):
+        arquivos = sorted(pasta_acude.glob("*.json"), key=_data_fim_do_arquivo)
+        for arquivo in arquivos:
             dados = json.loads(arquivo.read_text(encoding="utf-8"))
             for dia in dados["data"]["list"]:
                 chave = (acude_id, dia["data"])
@@ -65,18 +81,19 @@ def ler_medicoes(diretorio_serie: Path, capacidades: dict[int, float]) -> list[d
                     ),
                 }
                 anterior = vistas.get(chave)
-                if anterior is not None:
-                    if (
-                        anterior["volume_hm3"] != linha["volume_hm3"]
-                        or anterior["nivel_m"] != linha["nivel_m"]
-                    ):
-                        raise ValueError(
-                            f"conflito real para açude {acude_id} em {dia['data']}: "
-                            f"{anterior} != {linha} (blocos de datas discordam, "
-                            "não é uma duplicata inofensiva)"
-                        )
-                    continue
+                if anterior is not None and (
+                    anterior["volume_hm3"] != linha["volume_hm3"]
+                    or anterior["nivel_m"] != linha["nivel_m"]
+                ):
+                    revisoes += 1
+                # sempre sobrescreve: como os arquivos são processados em
+                # ordem de data_fim, o último valor gravado é o mais recente.
                 vistas[chave] = linha
+    if revisoes:
+        print(
+            f"AVISO: {revisoes} leitura(s) de medicoes revisada(s) pela fonte "
+            "entre coletas (valor da coleta mais recente foi usado)"
+        )
     return list(vistas.values())
 
 

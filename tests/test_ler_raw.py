@@ -48,19 +48,46 @@ class TestLerMedicoes(unittest.TestCase):
             medicoes = ler.ler_medicoes(pasta, capacidades={1: 178.13})
             self.assertEqual(len(medicoes), 1)
 
-    def test_levanta_erro_em_conflito_real_entre_blocos(self):
+    def test_conflito_real_entre_blocos_usa_o_valor_do_bloco_mais_recente(self):
+        # a fonte pode revisar um dia recente entre uma coleta diária e
+        # outra — o bloco com data_fim mais recente (nome do arquivo)
+        # é tratado como a versão mais atual, não como erro fatal.
         with tempfile.TemporaryDirectory() as tmp:
             pasta = Path(tmp)
             self._escrever_serie(
-                pasta, 1, "bloco1.json",
+                pasta, 1, "2025-12-20_2026-01-01.json",
                 [{"data": "2026-01-01", "nivel": 90.0, "volume": 150.0, "volume_perc": 84.0}],
             )
             self._escrever_serie(
-                pasta, 1, "bloco2.json",
+                pasta, 1, "2025-12-25_2026-01-05.json",
                 [{"data": "2026-01-01", "nivel": 91.0, "volume": 151.0, "volume_perc": 84.5}],
             )
-            with self.assertRaises(ValueError):
-                ler.ler_medicoes(pasta, capacidades={1: 178.13})
+            medicoes = ler.ler_medicoes(pasta, capacidades={1: 178.13})
+            self.assertEqual(len(medicoes), 1)
+            self.assertEqual(medicoes[0]["nivel_m"], 91.0)
+            self.assertEqual(medicoes[0]["volume_hm3"], 151.0)
+
+    def test_ordena_pelo_data_fim_nao_pela_ordem_alfabetica_do_nome_inteiro(self):
+        # Bloco largo (Jan a Abr) vs. bloco estreito dentro dele (só
+        # Março): por ordem alfabética do nome inteiro (que compara
+        # data_ini primeiro), o largo vem antes do estreito. Mas pelo
+        # data_fim, é o estreito que termina antes. Se a função usasse
+        # ordem alfabética simples, o valor do bloco largo "venceria"
+        # por engano; usando data_fim, é o valor do bloco largo que
+        # deve vencer mesmo assim — porque ele é o único cujo data_fim
+        # é realmente o mais recente dos dois.
+        with tempfile.TemporaryDirectory() as tmp:
+            pasta = Path(tmp)
+            self._escrever_serie(
+                pasta, 1, "2026-01-01_2026-04-01.json",  # data_fim mais recente
+                [{"data": "2026-02-01", "nivel": 99.0, "volume": 999.0, "volume_perc": 99.0}],
+            )
+            self._escrever_serie(
+                pasta, 1, "2026-03-01_2026-03-10.json",  # data_fim mais antigo
+                [{"data": "2026-02-01", "nivel": 1.0, "volume": 1.0, "volume_perc": 1.0}],
+            )
+            medicoes = ler.ler_medicoes(pasta, capacidades={1: 178.13})
+            self.assertEqual(medicoes[0]["nivel_m"], 99.0)
 
 
 class TestLerChuvaMensal(unittest.TestCase):
