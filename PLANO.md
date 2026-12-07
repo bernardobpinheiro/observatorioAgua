@@ -119,15 +119,15 @@ GitHub Actions roda 1 vez por dia
 
 ## Fase 7: Publicação e portfólio (3 a 4 h)
 
-- [ ] Tornar o repositório público
-- [ ] Publicar o site no GitHub Pages pelo GitHub Actions
-- [ ] Mostrar no site a data da última atualização
-- [ ] Escrever o README com link, arquitetura, decisões e limitações
-- [ ] Explicar por que uma arquitetura estática foi suficiente
-- [ ] Citar Cogerh, Funceme e ANA, e explicar a frequência de atualização
-- [ ] Pedir para três pessoas testarem e corrigir os principais problemas
-- [ ] Escrever um artigo curto com os principais achados
-- [ ] Adicionar o projeto ao currículo com números reais
+- [ ] Tornar o repositório público — **pendente de confirmação sua**, não fiz sem perguntar
+- [x] Publicar o site no GitHub Pages pelo GitHub Actions (`.github/workflows/publicar-site.yml` pronto; só funciona de verdade depois do repositório ser público e o Pages habilitado em Settings)
+- [x] Mostrar no site a data da última atualização (`Rodape.tsx`, em todas as páginas)
+- [x] Escrever o README com link, arquitetura, decisões e limitações (`README.md`)
+- [x] Explicar por que uma arquitetura estática foi suficiente (`README.md`)
+- [x] Citar Cogerh, Funceme e ANA, e explicar a frequência de atualização (`README.md`)
+- [ ] Pedir para três pessoas testarem e corrigir os principais problemas — ação pessoal, não posso fazer por você
+- [ ] Escrever um artigo curto com os principais achados — reservado ("As conclusões publicadas no site", `PLANO.md`)
+- [ ] Adicionar o projeto ao currículo com números reais — ação pessoal (já sugeri o texto antes nesta conversa)
 
 **Pronto quando:** uma pessoa de fora conseguir entender e usar o projeto sem sua ajuda.
 
