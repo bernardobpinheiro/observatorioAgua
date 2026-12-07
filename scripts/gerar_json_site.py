@@ -33,3 +33,7 @@ if __name__ == "__main__":
             json.dumps(dados, ensure_ascii=False), encoding="utf-8"
         )
     print(f"acudes/: {len(ids)} arquivos ({len(ids)} açudes com série completa)")
+
+    bacias = exportar.gerar_bacias(con)
+    (SAIDA / "bacias.json").write_text(json.dumps(bacias, ensure_ascii=False), encoding="utf-8")
+    print(f"bacias.json: {len(bacias['bacias'])} bacias")

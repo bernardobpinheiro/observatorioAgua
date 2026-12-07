@@ -85,7 +85,31 @@ def gerar_bacias(con: duckdb.DuckDBPyConnection) -> dict:
     Deixado para implementação pessoal — ver PLANO.md, "O que
     implementar pessoalmente": "O cálculo por bacia".
     """
-    # TODO(human): para cada bacia, some capacidade_hm3 e o volume_hm3
-    # mais recente de cada açude dela, e calcule
-    # volume_total / capacidade_total * 100.
-    raise NotImplementedError
+    bacias = (
+        con.sql(
+            """
+            WITH ultima AS (
+                SELECT acude_id, max(data) AS data FROM medicoes GROUP BY acude_id
+            ),
+            situacao AS (
+                SELECT a.bacia, a.capacidade_hm3, m.volume_hm3
+                FROM acudes a
+                JOIN ultima u ON u.acude_id = a.id
+                JOIN medicoes m ON m.acude_id = a.id AND m.data = u.data
+            )
+            SELECT
+                bacia,
+                count(*) AS num_acudes,
+                sum(capacidade_hm3) AS capacidade_total_hm3,
+                sum(volume_hm3) AS volume_total_hm3,
+                sum(volume_hm3) / sum(capacidade_hm3) * 100 AS volume_perc
+            FROM situacao
+            GROUP BY bacia
+            ORDER BY bacia
+            """
+        )
+        .arrow()
+        .read_all()
+        .to_pylist()
+    )
+    return {"fonte": FONTE, "gerado_em": _agora_iso(), "bacias": bacias}
