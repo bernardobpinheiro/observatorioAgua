@@ -114,6 +114,27 @@ em dois formatos diferentes por fonte — esta tabela normaliza os dois).
 - `data/raw/`: exatamente o que está hoje — JSON original de cada resposta da API, sem alteração, é a fonte de verdade e de auditoria.
 - `data/processed/`: os Parquet acima, gerados *a partir* de `data/raw/` por um script de transformação (próximo passo, ainda não escrito). Rodar esse script de novo sempre reconstrói `data/processed/` do zero a partir de `data/raw/` — ele nunca edita o raw.
 
+## Faixas oficiais de volume (Fase 5)
+
+Legenda "Volume Armazenado (%)" publicada na própria página inicial do
+Portal Hidrológico (`https://www.hidro.ce.gov.br/`), usada no mapa da
+Fase 5 em vez de inventar faixas próprias:
+
+| Faixa | Rótulo oficial | Cor (ícone da fonte) |
+|---|---|---|
+| 0 – 10% | muito crítica | cinza |
+| 10,1 – 30% | crítica | vermelho |
+| 30,1 – 50% | alerta | amarelo |
+| 50,1 – 70% | confortável | verde |
+| 70,1 – 100% | muito confortável | azul |
+| vertendo (sangrando) | — | roxo |
+
+A fonte só dá o nome do ícone, não o código de cor exato (hex/RGB) —
+isso fica para decidir na hora de montar o mapa. Dois pontos
+independentes corroboram o meio da escala: a Resolução CONERH nº 3/2020
+usa os mesmos cortes para "alerta de escassez hídrica" (30-50%) e
+"nível confortável" (50-70%).
+
 ## Duas decisões para você confirmar
 
 1. **`acima_capacidade` substituindo `sangrando`** — é a melhor forma que encontrei de preservar a mesma informação sem ter o campo original, mas é uma decisão minha, não algo que já estava escrito em `SPEC.md`. Faz sentido pra você?
