@@ -12,7 +12,7 @@
 GitHub Actions roda 1 vez por dia
 → baixa e valida os dados
 → atualiza os arquivos Parquet
-→ gera JSONs para o site
+→ gera JSONs parsima o site
 → publica o site estático no GitHub Pages
 ```
 
@@ -92,13 +92,15 @@ GitHub Actions roda 1 vez por dia
 
 ## Fase 5: Dados do site e interface (7 a 9 h)
 
-- [ ] Gerar `situacao-atual.json`, um JSON por açude e um JSON por bacia
-- [ ] Incluir fonte e data da última atualização nos JSONs
-- [ ] Criar o mapa com as faixas oficiais de volume
+- [x] Gerar `situacao-atual.json`, um JSON por açude e um JSON por bacia (`processamento/exportar.py` + `scripts/gerar_json_site.py` → `site/public/dados/`: `situacao-atual.json`, `acudes/{id}.json`, `bacias.json`)
+- [x] Incluir fonte e data da última atualização nos JSONs (`fonte` + `gerado_em` nos três)
+- [ ] Criar o mapa com as faixas oficiais de volume (faixas já pesquisadas e documentadas em `docs/esquema.md` — muito crítica/crítica/alerta/confortável/muito confortável/vertendo; mapa em si ainda não existe)
 - [ ] Criar a página do açude, com histórico e comparação entre anos
 - [ ] Criar a página da bacia, com ritmo de perda de água
 - [ ] Tratar carregamento, falta de dados e dados atrasados
 - [ ] Testar no celular e rodar `/verify`
+
+**Ainda não existe o projeto React/Vite em si** — por enquanto só a camada de dados (`site/public/dados/`) que ele vai consumir.
 
 **Pronto quando:** uma pessoa conseguir responder pelo site como está um açude e sua bacia.
 
