@@ -2042,3 +2042,147 @@
 {"acude_id": 1119, "nome": "Missi", "data_ini": "2026-11-25", "data_fim": "2026-12-05", "coletado_em": "2026-12-05T10:07:51.874717+00:00", "sucesso": true, "linhas": 10}
 {"acude_id": 1120, "nome": "Jenipapeiro II", "data_ini": "2026-11-25", "data_fim": "2026-12-05", "coletado_em": "2026-12-05T10:07:55.213909+00:00", "sucesso": true, "linhas": 10}
 {"acude_id": 1124, "nome": "Maranguapinho", "data_ini": "2026-11-25", "data_fim": "2026-12-05", "coletado_em": "2026-12-05T10:07:58.535263+00:00", "sucesso": true, "linhas": 10}
+{"acude_id": 1, "nome": "Acaraú Mirim", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:06:30.061784+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 2, "nome": "Banabuiú", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:06:32.982814+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 3, "nome": "Caxitoré", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:06:35.857382+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 4, "nome": "Cedro", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:06:38.028255+00:00", "sucesso": true, "linhas": 0}
+{"acude_id": 5, "nome": "Edson Queiroz", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:06:41.997264+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 7, "nome": "General Sampaio", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:06:46.214147+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 8, "nome": "Manoel Balbino", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:06:49.977296+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 9, "nome": "Orós", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:06:54.120281+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 10, "nome": "Patu", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:06:57.405975+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 11, "nome": "Pedras Brancas", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:07:01.329157+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 12, "nome": "Pentecoste", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:07:05.742758+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 13, "nome": "Pompeu Sobrinho", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:07:10.173755+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 14, "nome": "Prazeres", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:07:13.945868+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 15, "nome": "Quixabinha", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:07:17.751347+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 16, "nome": "Quixeramobim", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:07:21.966545+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 17, "nome": "Riacho do Sangue", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:07:25.188436+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 18, "nome": "Salão", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:07:36.539173+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 19, "nome": "Santo Antônio de Russas", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:07:40.419539+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 20, "nome": "São Mateus", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:07:44.936897+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 21, "nome": "São Pedro Timbaúba", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:07:49.059108+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 22, "nome": "Sobral", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:07:53.389607+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 23, "nome": "Thomás Osterne", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:07:57.004583+00:00", "sucesso": true, "linhas": 9}
+{"acude_id": 24, "nome": "Trici", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:07:59.552457+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 26, "nome": "Nova Floresta", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:08:03.135617+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 27, "nome": "Poço da Pedra", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:08:07.621896+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 28, "nome": "Joaquim Távora", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:08:11.264537+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 30, "nome": "Ema", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:08:17.892247+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 31, "nome": "Araras", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:08:21.611343+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 32, "nome": "Adauto Bezerra", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:08:24.178918+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 33, "nome": "Capitão Mor", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:08:29.590612+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 34, "nome": "Cupim", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:08:34.060059+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 36, "nome": "Gomes", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:08:37.917167+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 39, "nome": "São José I", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:08:41.443956+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 45, "nome": "Amanary", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:08:44.673763+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 47, "nome": "Atalho", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:08:48.277828+00:00", "sucesso": true, "linhas": 8}
+{"acude_id": 49, "nome": "Ayres de Sousa", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:08:51.545253+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 50, "nome": "Santo Antônio de Aracatiaçu", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:08:57.016623+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 51, "nome": "Forquilha", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:09:01.684978+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 52, "nome": "Jaburu II", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:09:05.514777+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 53, "nome": "Carnaubal", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:09:09.605678+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 54, "nome": "Realejo", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:09:19.994443+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 56, "nome": "Patos", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:10:09.245455+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 58, "nome": "Tucunduba", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:10:16.356921+00:00", "sucesso": true, "linhas": 0}
+{"acude_id": 59, "nome": "Farias de Sousa", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:10:19.802645+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 60, "nome": "Diamante", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:10:22.461017+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 61, "nome": "Mundaú", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:10:30.756850+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 62, "nome": "Premuoca", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:10:56.068450+00:00", "sucesso": true, "linhas": 0}
+{"acude_id": 63, "nome": "Lima Campos", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:11:01.427047+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 65, "nome": "Carão", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:11:19.189359+00:00", "sucesso": true, "linhas": 0}
+{"acude_id": 66, "nome": "Sucesso", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:11:22.722625+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 67, "nome": "Poço do Barro", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:11:24.885782+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 68, "nome": "Quincoé", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:11:28.492484+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 69, "nome": "Jaburu I", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:11:31.680590+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 70, "nome": "Várzea da Volta", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:11:34.875998+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 74, "nome": "Canafístula", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:11:38.120062+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 75, "nome": "Tatajuba", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:11:41.327913+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 77, "nome": "Frios", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:11:44.536084+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 78, "nome": "Acarape do Meio", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:11:47.771221+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 79, "nome": "Quandú", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:11:51.519746+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 80, "nome": "Pacajus", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:11:55.427048+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 81, "nome": "São Vicente", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:12:00.859232+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 82, "nome": "Potiretama", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:12:06.355670+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 83, "nome": "Arrebita", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:12:10.201765+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 84, "nome": "Cipoada", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:12:14.147837+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 85, "nome": "São José II", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:12:21.417686+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 88, "nome": "Pacoti", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:12:24.614331+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 89, "nome": "Parambu", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:12:27.820897+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 90, "nome": "Poço Verde", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:12:31.107580+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 92, "nome": "Tejuçuoca", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:12:33.281660+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 95, "nome": "Gavião", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:12:37.220082+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 96, "nome": "Trapiá II", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:12:42.680516+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 97, "nome": "Castro", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:12:46.657725+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 99, "nome": "Serafim Dias", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:12:50.578734+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 110, "nome": "Valério", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:12:56.058903+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 111, "nome": "Tigre", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:12:59.253322+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 112, "nome": "Angicos", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:13:03.162560+00:00", "sucesso": true, "linhas": 10}
+{"acude_id": 117, "nome": "Riachão", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:13:07.029105+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 119, "nome": "Fogareiro", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:13:10.948886+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 121, "nome": "Jerimum", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:13:15.099603+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 122, "nome": "Trussu", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:13:18.311438+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 126, "nome": "Martinópole", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:13:22.218661+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 127, "nome": "Canoas", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:13:25.401852+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 129, "nome": "Trapiá III", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:13:28.606811+00:00", "sucesso": true, "linhas": 0}
+{"acude_id": 130, "nome": "Vieirão", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:13:31.815200+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 132, "nome": "Tijuquinha", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:13:37.230194+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 133, "nome": "Colina", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:13:41.680802+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 141, "nome": "São Domingos", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:13:44.852279+00:00", "sucesso": true, "linhas": 8}
+{"acude_id": 147, "nome": "João Luís", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:13:50.309988+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 148, "nome": "Pau Preto", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:13:57.287068+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 155, "nome": "Olho d'Água", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:14:00.736346+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 158, "nome": "Cauhipe", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:14:02.898461+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 159, "nome": "Sitios Novos", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:14:06.114948+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 160, "nome": "Sousa", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:14:09.332060+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 161, "nome": "Monsenhor Tabosa", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:14:12.511481+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 162, "nome": "Ubaldinho", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:14:15.724707+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 163, "nome": "Barra Velha", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:14:18.972251+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 166, "nome": "Santa Maria", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:14:22.323541+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 167, "nome": "Margarida de Morais Queiroz (Pirabibu)", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:14:25.931396+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 168, "nome": "Muquém", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:14:29.207597+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 169, "nome": "Gangorra", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:14:32.450660+00:00", "sucesso": true, "linhas": 9}
+{"acude_id": 170, "nome": "Cachoeira", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:14:35.719966+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 171, "nome": "Jenipapeiro", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:14:39.066684+00:00", "sucesso": true, "linhas": 10}
+{"acude_id": 172, "nome": "Flor do Campo", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:14:42.290884+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 173, "nome": "Batente", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:14:45.532274+00:00", "sucesso": true, "linhas": 6}
+{"acude_id": 174, "nome": "Rivaldo de Carvalho", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:14:51.161618+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 177, "nome": "Benguê", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:14:54.354592+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 179, "nome": "Penedo", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:14:57.581990+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 180, "nome": "Itaúna", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:15:00.775291+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 181, "nome": "Rosário", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:15:04.021654+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 185, "nome": "São José III", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:15:07.274289+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 186, "nome": "Riacho da Serra", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:15:10.509006+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 190, "nome": "São Domingos II", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:15:13.839182+00:00", "sucesso": true, "linhas": 10}
+{"acude_id": 191, "nome": "José Barbosa Filho (Umari)", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:15:17.048213+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 192, "nome": "Pesqueiro", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:15:20.345622+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 194, "nome": "Castanhão", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:15:23.727712+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 197, "nome": "Curral Velho", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:15:26.931731+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 199, "nome": "Macacos", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:15:30.173712+00:00", "sucesso": true, "linhas": 10}
+{"acude_id": 201, "nome": "Mamoeiro", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:15:33.350063+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 202, "nome": "Do Batalhão", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:15:36.535904+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 205, "nome": "Germinal", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:15:39.755902+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 208, "nome": "Facundo", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:15:43.015860+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 210, "nome": "Gameleira", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:15:46.269735+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 211, "nome": "Itapajé", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:15:49.545387+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 212, "nome": "Figueiredo", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:15:53.736529+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 213, "nome": "Jenipapo", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:15:57.846567+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 215, "nome": "Diamantino II", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:16:03.290613+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 216, "nome": "Jatobá II", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:16:07.545536+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 217, "nome": "Caldeirões", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:16:10.782679+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 220, "nome": "Cocó", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:16:13.723355+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 223, "nome": "Catucinzenta", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:16:17.040264+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 228, "nome": "Amarelas", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:16:20.959644+00:00", "sucesso": true, "linhas": 10}
+{"acude_id": 233, "nome": "Santo Antônio", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:16:24.882937+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 234, "nome": "Aracoiaba", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:16:28.053794+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 235, "nome": "Malcozinhado", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:16:31.827708+00:00", "sucesso": true, "linhas": 9}
+{"acude_id": 236, "nome": "Carmina", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:16:35.631713+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 239, "nome": "Faé", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:16:38.808253+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 240, "nome": "Arneiroz II", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:16:42.002675+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 244, "nome": "Itapebussu", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:16:45.280487+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 254, "nome": "Taquara", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:16:49.189235+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 405, "nome": "Melancia", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:16:52.443881+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 406, "nome": "Accioly", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:16:55.663079+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 1119, "nome": "Missi", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:16:59.788629+00:00", "sucesso": true, "linhas": 11}
+{"acude_id": 1120, "nome": "Jenipapeiro II", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:17:03.003719+00:00", "sucesso": true, "linhas": 10}
+{"acude_id": 1124, "nome": "Maranguapinho", "data_ini": "2026-11-27", "data_fim": "2026-12-07", "coletado_em": "2026-12-07T15:17:06.218018+00:00", "sucesso": true, "linhas": 11}
