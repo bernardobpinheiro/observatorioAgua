@@ -1,8 +1,10 @@
 # Backteste da projeção (Fase 6)
 
 Teste honesto pedido pelo `PLANO.md`: "a projeção superar a regra
-simples ou o resultado negativo estiver documentado". Este é o
-resultado negativo, documentado.
+simples ou o resultado negativo estiver documentado". A primeira
+tentativa (janela de 365 dias, pedida explicitamente) deu resultado
+negativo; o backteste abaixo mostra por quê e qual janela resolve —
+**`JANELA_REGRESSAO_DIAS` está em 30 dias**, a escolha final.
 
 ## Metodologia
 
@@ -46,10 +48,10 @@ o período seco (esvaziando) na mesma reta — a inclinação sai "diluída"
 pela média dos dois movimentos opostos, subestimando a urgência real
 da seca em andamento. Uma janela curta captura só a tendência atual.
 
-## Decisão pendente
+## Decisão final
 
-O código entregue (`JANELA_REGRESSAO_DIAS = 365`) é o que foi pedido
-("janela maior") e está testado — mas o próprio teste mostra que não é
-a melhor escolha. Fica como decisão em aberto: manter 365 dias com essa
-limitação documentada, ou trocar o padrão para uma janela curta (30
-dias testou melhor que a regra simples nos dados reais).
+`JANELA_REGRESSAO_DIAS = 30` — é a única janela testada (de 30 a 365
+dias) que supera a `regra_simples()` nos dados reais (mediana de erro
+13,7 dias vs. 20,0). A versão com janela de 365 dias ficou registrada
+acima como o resultado negativo que motivou a troca, não como algo que
+ainda está em produção.

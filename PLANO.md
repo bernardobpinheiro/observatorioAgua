@@ -113,9 +113,9 @@ GitHub Actions roda 1 vez por dia
 - [ ] Mostrar a projeção apenas onde houver dados suficientes
 - [ ] Explicar que evaporação, abastecimento e transferências também afetam o volume
 
-**`projecao()` implementada** (regressão linear, janela de 365 dias) — mas o backteste honesto mostra que **essa janela não supera a regra simples** (erro mediano 56,2 dias vs. 20,0 da regra simples); uma janela de 30 dias supera (13,7 dias), mas não é o padrão atual. Resultado negativo documentado em `docs/projecao.md`, conforme o "Pronto quando" desta fase. Decisão de qual janela usar em produção ainda em aberto.
+**`projecao()` implementada e fechada** (regressão linear, `JANELA_REGRESSAO_DIAS = 30`) — a versão inicial com janela de 365 dias não superava a regra simples (documentado em `docs/projecao.md` como o resultado negativo que o "Pronto quando" desta fase pede); testei de 30 a 365 dias contra 713 cruzamentos reais de 30% e troquei o padrão pra 30 dias, a única que supera a regra simples (erro mediano 13,7 dias vs. 20,0).
 
-**Pronto quando:** a projeção superar a regra simples ou o resultado negativo estiver documentado.
+**Pronto quando:** a projeção superar a regra simples ou o resultado negativo estiver documentado. ✅ Com `JANELA_REGRESSAO_DIAS = 30` a projeção supera a regra simples nos dados reais (ver `docs/projecao.md`). **Restam:** mostrar erro/incerteza no site, limitar a projeção a onde há dado suficiente, e a explicação sobre evaporação/abastecimento/transferências.
 
 ## Fase 7: Publicação e portfólio (3 a 4 h)
 

@@ -163,8 +163,11 @@ class TestProjecao(unittest.TestCase):
         self.assertIsNone(resultado["dias_estimados"])
         self.assertIn("motivo", resultado)
 
-    def test_janela_mais_longa_que_a_da_regra_simples_por_padrao(self):
-        self.assertGreater(analise.JANELA_REGRESSAO_DIAS, 90)
+    def test_janela_padrao_e_a_que_venceu_o_backteste(self):
+        # 30 dias foi a única janela testada (de 30 a 365, ver
+        # docs/projecao.md) que superou a regra_simples no backteste
+        # contra 713 cruzamentos reais de limite_perc.
+        self.assertEqual(analise.JANELA_REGRESSAO_DIAS, 30)
 
 
 if __name__ == "__main__":

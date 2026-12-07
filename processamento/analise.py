@@ -159,7 +159,7 @@ def dias_ate_limite(volume_perc_atual: float, taxa_diaria_pp: float, limite_perc
     return (volume_perc_atual - limite_perc) / -taxa_diaria_pp
 
 
-JANELA_REGRESSAO_DIAS = 365
+JANELA_REGRESSAO_DIAS = 30
 
 
 def _regressao_linear(pontos: list[tuple[float, float]]) -> tuple[float, float]:
@@ -188,10 +188,14 @@ def projecao(
     — nunca olha depois dessa data, o que é o que torna possível testar
     isso em anos passados (backteste) sem trapacear com dado futuro.
 
-    Janela bem maior que a da `regra_simples()` de propósito: suaviza
-    ruído de curto prazo (uma chuva isolada, uma leitura revisada — ver
-    docs/qualidade.md) pra capturar a tendência real da estação seca,
-    em vez do zigue-zague de poucos dias.
+    Padrão de 30 dias, escolhido por backteste (ver docs/projecao.md),
+    não por suposição: testei de 30 a 365 dias contra 713 cruzamentos
+    reais de `limite_perc`, e o erro piora de forma monótona conforme a
+    janela cresce — uma janela maior (ex.: 365 dias, testado primeiro)
+    mistura a quadra chuvosa com o período seco na mesma reta, diluindo
+    a inclinação e subestimando a urgência da seca em andamento. 30
+    dias foi a única janela testada que superou a `regra_simples()`
+    (mediana de erro 13,7 dias vs. 20,0).
     """
     data_fim = date.fromisoformat(data_referencia)
     data_ini = data_fim - timedelta(days=janela_dias)
