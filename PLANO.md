@@ -104,14 +104,16 @@ GitHub Actions roda 1 vez por dia
 
 ## Fase 6: Análise e projeção (6 a 8 h)
 
-- [ ] Medir a perda de água por açude e bacia no período seco
-- [ ] Comparar o ano atual com anos secos e chuvosos
-- [ ] Criar uma regra simples como base de comparação
-- [ ] Estimar os dias até 30% da capacidade
-- [ ] Testar a projeção em anos anteriores, sem usar dados futuros
-- [ ] Mostrar erro e margem de incerteza no site
+- [x] Medir a perda de água por açude e bacia no período seco (`processamento/analise.py::perda_periodo_seco[_por_bacia]` — fim de junho a fim de dezembro, usa a leitura mais próxima quando falta a data exata)
+- [x] Comparar o ano atual com anos secos e chuvosos (`classificar_anos_chuva()`: desvio de chuva anual vs. normal, limiar ±15% — bate com a seca histórica de 2012-2017 e os anos chuvosos conhecidos de 2009/2011/2020/2022)
+- [x] Criar uma regra simples como base de comparação (`regra_simples()`: taxa média diária de variação numa janela recente)
+- [x] Estimar os dias até 30% da capacidade (`dias_ate_limite()`, genérico — serve tanto pra regra simples quanto pra projeção de verdade)
+- [ ] Testar a projeção em anos anteriores, sem usar dados futuros — depende da projeção de verdade (reservada)
+- [ ] Mostrar erro e margem de incerteza no site — depende da projeção de verdade (reservada)
 - [ ] Mostrar a projeção apenas onde houver dados suficientes
 - [ ] Explicar que evaporação, abastecimento e transferências também afetam o volume
+
+**`projecao()` em `processamento/analise.py` fica reservada para implementação pessoal** — "A projeção e a avaliação do erro", conforme `PLANO.md` ("O que implementar pessoalmente"). Estrutura e TODO prontos.
 
 **Pronto quando:** a projeção superar a regra simples ou o resultado negativo estiver documentado.
 
