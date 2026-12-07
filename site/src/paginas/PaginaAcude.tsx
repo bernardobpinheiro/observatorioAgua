@@ -1,9 +1,31 @@
 import { useParams } from "react-router-dom";
 import { usarDados } from "../usarDados";
-import type { AcudeDetalhe } from "../tipos";
+import type { AcudeDetalhe, MedicaoDiaria } from "../tipos";
 import { faixaDoAcude } from "../faixas";
-import { formatarData, formatarNumero } from "../util";
+import { diaDoAno, formatarData, formatarNumero, rotuloDiaDoAno } from "../util";
 import AvisoAtrasado from "../componentes/AvisoAtrasado";
+import GraficoLinha, { type SerieGrafico } from "../componentes/GraficoLinha";
+
+// Claro -> escuro, mais antigo -> mais recente (rampa ordinal de um hue
+// só, validada com a skill dataviz — ver docs/esquema.md).
+const PALETA_ANOS = ["#86b6ef", "#5598e7", "#2a78d6", "#1c5cab"];
+
+function montarSeriesPorAno(serie: MedicaoDiaria[]): SerieGrafico[] {
+  const porAno = new Map<number, { x: number; y: number }[]>();
+  for (const m of serie) {
+    const ano = Number(m.data.slice(0, 4));
+    const pontos = porAno.get(ano) ?? [];
+    pontos.push({ x: diaDoAno(m.data), y: m.volume_perc });
+    porAno.set(ano, pontos);
+  }
+  const ultimosAnos = [...porAno.keys()].sort((a, b) => a - b).slice(-4);
+  return ultimosAnos.map((ano, i) => ({
+    id: String(ano),
+    rotulo: String(ano),
+    cor: PALETA_ANOS[PALETA_ANOS.length - ultimosAnos.length + i],
+    pontos: porAno.get(ano)!,
+  }));
+}
 
 export default function PaginaAcude() {
   const { id } = useParams<{ id: string }>();
@@ -19,6 +41,7 @@ export default function PaginaAcude() {
   const ultima = serie[serie.length - 1];
   const faixa = faixaDoAcude(ultima.volume_perc, ultima.acima_capacidade);
   const recentes = serie.slice(-14).reverse();
+  const seriesPorAno = montarSeriesPorAno(serie);
 
   return (
     <div>
@@ -36,8 +59,14 @@ export default function PaginaAcude() {
         {formatarNumero(acude.capacidade_hm3)} hm³
       </p>
 
-      {/* TODO: gráfico de histórico com comparação entre anos — próxima etapa,
-          seguindo a skill dataviz (escolha de forma, marcas, interação). */}
+      <h2>Comparação entre anos</h2>
+      <GraficoLinha
+        series={seriesPorAno}
+        formatarX={rotuloDiaDoAno}
+        formatarY={(y) => `${formatarNumero(y, 0)}%`}
+        yMin={0}
+        yMax={100}
+      />
 
       <h2>Últimos 14 dias</h2>
       <table className="tabela-serie">

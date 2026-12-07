@@ -113,3 +113,42 @@ def gerar_bacias(con: duckdb.DuckDBPyConnection) -> dict:
         .to_pylist()
     )
     return {"fonte": FONTE, "gerado_em": _agora_iso(), "bacias": bacias}
+
+
+def gerar_bacia_serie(con: duckdb.DuckDBPyConnection, bacia: str) -> dict:
+    """Série histórica agregada de uma bacia — usado no ritmo de perda
+    de água na página da bacia (Fase 5).
+
+    Mesma regra de `gerar_bacias`, estendida pra todas as datas: em cada
+    dia, soma volume e capacidade só dos açudes que **têm medição
+    naquele dia** (não todos os açudes da bacia) — senão um dia em que
+    metade dos açudes está em lacuna (ver `docs/qualidade.md`) entraria
+    com a capacidade inteira no denominador e um volume incompleto no
+    numerador, subestimando o percentual artificialmente. `num_acudes`
+    por linha deixa isso auditável: um dia com poucos açudes reportando
+    é um sinal de que aquele ponto é menos confiável, não um erro.
+    """
+    if not con.sql("SELECT 1 FROM acudes WHERE bacia = $b LIMIT 1", params={"b": bacia}).fetchall():
+        raise ValueError(f"bacia '{bacia}' não encontrada em acudes")
+
+    serie = (
+        con.sql(
+            """
+            SELECT
+                CAST(m.data AS VARCHAR) AS data,
+                count(*) AS num_acudes,
+                sum(a.capacidade_hm3) AS capacidade_total_hm3,
+                sum(m.volume_hm3) AS volume_total_hm3,
+                sum(m.volume_hm3) / sum(a.capacidade_hm3) * 100 AS volume_perc
+            FROM medicoes m JOIN acudes a ON a.id = m.acude_id
+            WHERE a.bacia = $bacia
+            GROUP BY m.data
+            ORDER BY m.data
+            """,
+            params={"bacia": bacia},
+        )
+        .arrow()
+        .read_all()
+        .to_pylist()
+    )
+    return {"fonte": FONTE, "gerado_em": _agora_iso(), "bacia": bacia, "serie": serie}

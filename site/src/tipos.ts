@@ -58,3 +58,18 @@ export interface Bacias {
   gerado_em: string;
   bacias: BaciaSituacao[];
 }
+
+export interface BaciaMedicaoDiaria {
+  data: string;
+  num_acudes: number;
+  capacidade_total_hm3: number;
+  volume_total_hm3: number;
+  volume_perc: number;
+}
+
+export interface BaciaSerie {
+  fonte: string;
+  gerado_em: string;
+  bacia: string;
+  serie: BaciaMedicaoDiaria[];
+}

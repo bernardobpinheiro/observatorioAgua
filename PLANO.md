@@ -95,12 +95,12 @@ GitHub Actions roda 1 vez por dia
 - [x] Gerar `situacao-atual.json`, um JSON por açude e um JSON por bacia (`processamento/exportar.py` + `scripts/gerar_json_site.py` → `site/public/dados/`: `situacao-atual.json`, `acudes/{id}.json`, `bacias.json`)
 - [x] Incluir fonte e data da última atualização nos JSONs (`fonte` + `gerado_em` nos três)
 - [x] Criar o mapa com as faixas oficiais de volume (`site/`: React + Vite + react-leaflet + OpenStreetMap; cores validadas contra daltonismo com a skill `dataviz`, ver `docs/esquema.md`)
-- [~] Criar a página do açude, com histórico e comparação entre anos — metadados + últimos 14 dias prontos; **falta o gráfico** de histórico/comparação entre anos (`PaginaAcude.tsx` tem o TODO)
-- [~] Criar a página da bacia, com ritmo de perda de água — situação atual + lista de açudes prontos; **falta o ritmo de perda** (precisa de série histórica por bacia, que ainda não existe)
+- [x] Criar a página do açude, com histórico e comparação entre anos (`GraficoLinha.tsx`: até 4 anos sobrepostos por dia-do-ano, rampa ordinal de azul validada pela skill `dataviz`, crosshair + tooltip)
+- [x] Criar a página da bacia, com ritmo de perda de água (`gerar_bacia_serie()` em `processamento/exportar.py` + gráfico de série única; soma só os açudes com medição naquele dia, não todos os da bacia — ver docstring)
 - [x] Tratar carregamento, falta de dados e dados atrasados (`usarDados.ts` + `AvisoAtrasado.tsx`, mesmo limiar de 2 dias da Fase 4)
 - [~] Testar no celular — verificado com Playwright em viewport de celular (390×844), renderiza bem; **`/verify` não existe neste projeto** (não é um comando configurado), então não rodei nada com esse nome
 
-**Pronto quando:** uma pessoa conseguir responder pelo site como está um açude e sua bacia.
+**Pronto quando:** uma pessoa conseguir responder pelo site como está um açude e sua bacia. ✅ As três páginas respondem isso agora (mapa com faixa oficial, histórico do açude com comparação entre anos, ritmo de perda da bacia).
 
 ## Fase 6: Análise e projeção (6 a 8 h)
 

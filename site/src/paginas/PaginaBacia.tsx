@@ -1,14 +1,18 @@
 import { useParams, Link } from "react-router-dom";
 import { usarDados } from "../usarDados";
-import type { Bacias, SituacaoAtual } from "../tipos";
+import type { BaciaSerie, Bacias, SituacaoAtual } from "../tipos";
 import { faixaDoAcude } from "../faixas";
-import { formatarData, formatarNumero } from "../util";
+import { diasDesdeEpoch, formatarData, formatarNumero, rotuloDiasDesdeEpoch } from "../util";
 import AvisoAtrasado from "../componentes/AvisoAtrasado";
+import GraficoLinha from "../componentes/GraficoLinha";
+
+const COR_SERIE_BACIA = "#2a78d6"; // hue sequencial padrão (ver docs/esquema.md) — série única, sem legenda
 
 export default function PaginaBacia() {
   const { nome } = useParams<{ nome: string }>();
   const estadoBacias = usarDados<Bacias>("/dados/bacias.json");
   const estadoAcudes = usarDados<SituacaoAtual>("/dados/situacao-atual.json");
+  const estadoSerie = usarDados<BaciaSerie>(`/dados/bacias/${encodeURIComponent(nome ?? "")}.json`);
 
   if (estadoBacias.status === "carregando" || estadoAcudes.status === "carregando")
     return <p className="carregando">Carregando…</p>;
@@ -34,8 +38,28 @@ export default function PaginaBacia() {
         de {formatarNumero(bacia.capacidade_total_hm3)} hm³, em {bacia.num_acudes} açudes
       </p>
 
-      {/* TODO: ritmo de perda de água (série histórica agregada da bacia) —
-          Fase 6 vai precisar de uma série por bacia, ainda não gerada. */}
+      <h2>Ritmo de perda de água</h2>
+      {estadoSerie.status === "carregando" && <p className="carregando">Carregando série…</p>}
+      {estadoSerie.status === "erro" && <p className="erro">{estadoSerie.erro}</p>}
+      {estadoSerie.status === "ok" && estadoSerie.dados.serie.length > 0 && (
+        <GraficoLinha
+          series={[
+            {
+              id: "bacia",
+              rotulo: bacia.bacia,
+              cor: COR_SERIE_BACIA,
+              pontos: estadoSerie.dados.serie.map((m) => ({
+                x: diasDesdeEpoch(m.data),
+                y: m.volume_perc,
+              })),
+            },
+          ]}
+          formatarX={rotuloDiasDesdeEpoch}
+          formatarY={(y) => `${formatarNumero(y, 0)}%`}
+          yMin={0}
+          yMax={100}
+        />
+      )}
 
       <h2>Açudes da bacia</h2>
       <table className="tabela-serie">

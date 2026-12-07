@@ -37,3 +37,17 @@ if __name__ == "__main__":
     bacias = exportar.gerar_bacias(con)
     (SAIDA / "bacias.json").write_text(json.dumps(bacias, ensure_ascii=False), encoding="utf-8")
     print(f"bacias.json: {len(bacias['bacias'])} bacias")
+
+    pasta_bacias = SAIDA / "bacias"
+    pasta_bacias.mkdir(exist_ok=True)
+    nomes_bacias = [b["bacia"] for b in bacias["bacias"]]
+    for nome in nomes_bacias:
+        dados = exportar.gerar_bacia_serie(con, nome)
+        # Nome do arquivo = o nome da bacia tal qual (acentos, espaço).
+        # O site busca com encodeURIComponent(nome) — é a URL que fica
+        # codificada, o arquivo em disco continua com o nome real; o
+        # servidor decodifica a URL antes de procurar o arquivo.
+        (pasta_bacias / f"{nome}.json").write_text(
+            json.dumps(dados, ensure_ascii=False), encoding="utf-8"
+        )
+    print(f"bacias/: {len(nomes_bacias)} arquivos (série histórica completa)")

@@ -77,6 +77,53 @@ main {
   border-bottom: 1px solid #e1e0d9;
 }
 
+.legenda-grafico {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 0 0 8px;
+  font-size: 13px;
+}
+
+.legenda-grafico li {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.linha-legenda {
+  display: inline-block;
+  width: 14px;
+  height: 2px;
+  border-radius: 1px;
+}
+
+.tooltip-grafico {
+  background: #f9f9f7;
+  border: 1px solid #e1e0d9;
+  border-radius: 6px;
+  padding: 6px 10px;
+  margin-bottom: 8px;
+  font-size: 13px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 12px;
+  min-height: 20px;
+}
+
+.tooltip-data {
+  color: #52514e;
+}
+
+.tooltip-linha {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+}
+
 @media (max-width: 480px) {
   main {
     padding: 8px;
