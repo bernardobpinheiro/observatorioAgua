@@ -1,0 +1,37 @@
+:root {
+  font: 16px/145% system-ui, "Segoe UI", Roboto, sans-serif;
+  color: #0b0b0b;
+  background: #fcfcfb;
+  /* Modo escuro ainda não tem as cores do mapa validadas (ver
+     docs/esquema.md) — fixo em claro de propósito, não omissão. */
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+h1 {
+  font-size: 28px;
+  margin: 16px 0 8px;
+}
+
+h2 {
+  font-size: 18px;
+  margin: 16px 0 8px;
+}
+
+p {
+  margin: 8px 0;
+}
+
+a {
+  color: #2a78d6;
+}

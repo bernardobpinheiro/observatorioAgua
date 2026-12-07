@@ -94,13 +94,11 @@ GitHub Actions roda 1 vez por dia
 
 - [x] Gerar `situacao-atual.json`, um JSON por açude e um JSON por bacia (`processamento/exportar.py` + `scripts/gerar_json_site.py` → `site/public/dados/`: `situacao-atual.json`, `acudes/{id}.json`, `bacias.json`)
 - [x] Incluir fonte e data da última atualização nos JSONs (`fonte` + `gerado_em` nos três)
-- [ ] Criar o mapa com as faixas oficiais de volume (faixas já pesquisadas e documentadas em `docs/esquema.md` — muito crítica/crítica/alerta/confortável/muito confortável/vertendo; mapa em si ainda não existe)
-- [ ] Criar a página do açude, com histórico e comparação entre anos
-- [ ] Criar a página da bacia, com ritmo de perda de água
-- [ ] Tratar carregamento, falta de dados e dados atrasados
-- [ ] Testar no celular e rodar `/verify`
-
-**Ainda não existe o projeto React/Vite em si** — por enquanto só a camada de dados (`site/public/dados/`) que ele vai consumir.
+- [x] Criar o mapa com as faixas oficiais de volume (`site/`: React + Vite + react-leaflet + OpenStreetMap; cores validadas contra daltonismo com a skill `dataviz`, ver `docs/esquema.md`)
+- [~] Criar a página do açude, com histórico e comparação entre anos — metadados + últimos 14 dias prontos; **falta o gráfico** de histórico/comparação entre anos (`PaginaAcude.tsx` tem o TODO)
+- [~] Criar a página da bacia, com ritmo de perda de água — situação atual + lista de açudes prontos; **falta o ritmo de perda** (precisa de série histórica por bacia, que ainda não existe)
+- [x] Tratar carregamento, falta de dados e dados atrasados (`usarDados.ts` + `AvisoAtrasado.tsx`, mesmo limiar de 2 dias da Fase 4)
+- [~] Testar no celular — verificado com Playwright em viewport de celular (390×844), renderiza bem; **`/verify` não existe neste projeto** (não é um comando configurado), então não rodei nada com esse nome
 
 **Pronto quando:** uma pessoa conseguir responder pelo site como está um açude e sua bacia.
 

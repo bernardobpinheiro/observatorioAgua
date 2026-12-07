@@ -129,11 +129,38 @@ Fase 5 em vez de inventar faixas próprias:
 | 70,1 – 100% | muito confortável | azul |
 | vertendo (sangrando) | — | roxo |
 
-A fonte só dá o nome do ícone, não o código de cor exato (hex/RGB) —
-isso fica para decidir na hora de montar o mapa. Dois pontos
-independentes corroboram o meio da escala: a Resolução CONERH nº 3/2020
-usa os mesmos cortes para "alerta de escassez hídrica" (30-50%) e
-"nível confortável" (50-70%).
+A fonte só dá o nome do ícone, não o código de cor exato (hex/RGB).
+Dois pontos independentes corroboram o meio da escala: a Resolução
+CONERH nº 3/2020 usa os mesmos cortes para "alerta de escassez
+hídrica" (30-50%) e "nível confortável" (50-70%).
+
+**Cores escolhidas** (validadas com a skill `dataviz`, modo claro,
+`--pairs all` — mapa é um caso onde qualquer dois marcadores podem
+ficar vizinhos):
+
+| Faixa | Cor |
+|---|---|
+| crítica (10,1-30%) | `#e34948` |
+| alerta (30,1-50%) | `#eda100` |
+| confortável (50,1-70%) | `#008300` |
+| muito confortável (70,1-100%) | `#2a78d6` |
+
+Passa todos os checks de distinção para daltonismo nessas 4. Duas
+exceções documentadas, sempre acompanhadas de rótulo de texto (nunca só
+a cor, seguindo a mitigação da própria skill):
+
+- **muito crítica (0-10%):** cinza, igual a fonte usa — falha o piso de
+  "croma" do validador (cinza não tem saturação suficiente pra fazer
+  trabalho de identidade visual sozinho), por isso o rótulo é
+  obrigatório, não decorativo.
+- **vertendo:** tratado como selo/ícone sobreposto, não como uma 5ª cor
+  de marcador concorrendo com as outras 4 — testado par a par, violeta
+  e azul não se distinguem bem o suficiente pra conviver como cores de
+  marcador equivalentes.
+
+**Pendência:** as mesmas 4 cores em modo escuro **não passaram** no
+validador (verde e amarelo próximos demais) — como o `PLANO.md` não
+pede modo escuro agora, isso fica para quando/se ele for implementado.
 
 ## Duas decisões para você confirmar
 
